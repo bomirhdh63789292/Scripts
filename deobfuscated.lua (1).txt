@@ -1,0 +1,8329 @@
+-- This file was generated at discord.gg/syncrypt
+
+local unpack_ = unpack or table.unpack
+local tostring_ = tostring
+local identifyexecutor_ = identifyexecutor
+local t1 = {
+	value1 = identifyexecutor_,
+	value2 = tostring_,
+	value3 = tostring_
+}
+
+if identifyexecutor_ then
+	t1.value1 = identifyexecutor()
+end
+
+identifyexecutor_ = t1.value1
+tostring_ = t1.value3
+identifyexecutor_ = not t1.value1 and (getexecutorname and getexecutorname() or "") or identifyexecutor_
+tostring_ = t1.value2
+identifyexecutor_ = tostring_(identifyexecutor_)
+t1.value2 = identifyexecutor_:find("Solara")
+
+local value2 = t1.value2
+
+if not t1.value2 then
+	t1.value1 = tostring_
+	t1.value2 = identifyexecutor_:find("Xeno") or identifyexecutor_:find("WRD")
+	value2 = t1.value2
+	identifyexecutor_ = t1.value1
+end
+
+if value2 then
+	game:GetService("Players").LocalPlayer:Kick("Please switch to a modern executor: Zynova, Real, Potassium, Madium")
+
+	return
+end
+
+value2 = getgenv().VerifySosiskomras
+t1.value2 = type(value2)
+
+if t1.value2 ~= "function" then
+	return
+end
+
+t1.value2 = math.random(100000, 999999)
+value2 = game.GameId + 2
+identifyexecutor_ = t1.value2
+value2 = bit32.bxor(value2, identifyexecutor_) * 3 + 52
+value2 = tostring(value2)
+t1.value3 = getgenv
+t1.value1 = value2
+t1.value3 = t1.value3().VerifySosiskomras(t1.value2)
+
+if t1.value3 ~= t1.value1 then
+	return
+end
+
+local t2 = {
+	value1 = getgenv().SosiskomrasFonts
+}
+
+value2 = getgenv().SosiskomrasImages or {}
+t1.value3 = "LocalPlayer"
+t1.value5 = 88
+t1.value1 = "Players"
+t1.value6 = 90
+t2.value2 = game:GetService("Players")
+t2.value3 = t2.value2.LocalPlayer
+t2.value3:WaitForChild("PlayerGui")
+t2.value4 = game:GetService("CoreGui")
+t1.value7 = 65
+t1.value8 = 20
+t1.value9 = 95
+t2.value5 = game:GetService("UserInputService")
+identifyexecutor_ = game
+t1.value10 = 58
+t2.value6 = identifyexecutor_:GetService("TweenService")
+identifyexecutor_ = game
+t1.value11 = 42
+t1.value12 = 230
+t1.value13 = 38
+tostring_ = identifyexecutor_.GetService
+t1.value4 = 135
+t2.value7 = tostring_(identifyexecutor_, "RunService")
+identifyexecutor_ = game
+t1.value14 = 255
+t2.value8 = identifyexecutor_:GetService("VirtualUser")
+t2.value9 = workspace.CurrentCamera
+t2.value10 = game:GetService("HttpService")
+identifyexecutor_ = game
+t1.value15 = 230
+t1.value16 = 76
+t2.value11 = identifyexecutor_:GetService("TeleportService")
+t1.value17 = Color3
+t1.value18 = 160
+t1.value17 = t1.value17.fromRGB(0, 255, 200)
+t1.value20 = Color3.fromRGB(0, t1.value18, 120)
+t1.value18 = Color3.fromRGB(0, 130, t1.value9)
+t1.value2 = Color3.fromRGB
+t1.value9 = 18
+identifyexecutor_ = t1.value2(t1.value9, 48, 42)
+tostring_ = Color3.fromRGB(26, 38, t1.value11)
+t1.value11 = "Color3"
+t1.value9 = "TealBorder"
+t1.value2 = "TealMuted"
+
+local Color3_ = Color3
+
+t1.value11 = "fromRGB"
+t1.value21 = Color3_.fromRGB
+t1.value11 = 45
+Color3_ = t1.value21(t1.value11, t1.value10, 56)
+t1.value10 = Color3.fromRGB(70, 95, t1.value6)
+t1.value6 = "Color3"
+t1.value11 = "Black"
+t1.value19 = Color3.fromRGB(0, 0, 0)
+
+local color3 = Color3.fromRGB(16, 17, t1.value8)
+
+t1.value6 = "DeepSlate"
+t1.value8 = "Color3"
+
+local color32 = Color3.fromRGB
+
+t1.value8 = 21
+color32 = color32(t1.value8, 24, 28)
+
+local color33 = Color3.fromRGB(24, 27, 31)
+
+t1.value8 = "DarkGray"
+
+local color34 = Color3.fromRGB(26, 26, 26)
+local color35 = Color3.fromRGB(28, 30, 32)
+local color36 = Color3.fromRGB(34, 36, t1.value13)
+
+t1.value13 = "Color3"
+
+local color37 = Color3.fromRGB(33, 37, 44)
+local color38 = Color3.fromRGB(45, 47, 53)
+local color39 = Color3.fromRGB(46, 53, 64)
+
+t1.value2 = Color3.fromRGB(45, 45, 45)
+
+local color310 = Color3.fromRGB(48, 54, t1.value7)
+local color311 = Color3.fromRGB
+
+t1.value7 = 68
+color311 = color311(t1.value7, t1.value16, t1.value5)
+t1.value16 = Color3.fromRGB(255, t1.value14, 255)
+t1.value14 = Color3.fromRGB(220, t1.value15, t1.value12)
+t1.value5 = "Silver"
+t1.value12 = "Color3"
+t1.value15 = Color3.fromRGB(180, 190, 190)
+t1.value12 = Color3.fromRGB
+t1.value21 = 155
+t1.value9 = t1.value12(t1.value21, 165, 170)
+t1.value12 = "DimGray"
+
+local color312 = Color3.fromRGB(130, t1.value4, 145)
+
+t2.value12 = {
+	CyanAccent = t1.value17,
+	Green = t1.value20,
+	GreenDark = t1.value18,
+	TealActive = identifyexecutor_,
+	TealMuted = tostring_,
+	TealBorder = Color3_,
+	TealBorderLight = t1.value10,
+	Black = t1.value19,
+	Obsidian = color3,
+	DeepSlate = color32,
+	DarkSlate = color33,
+	DarkGray = color34,
+	Charcoal = color35,
+	Gunmetal = color36,
+	SlateBlue = color37,
+	SteelGray = color38,
+	SteelBlue = color39,
+	NeutralBorder = t1.value2,
+	SlateBorder = color310,
+	LightSlateBorder = color311,
+	White = t1.value16,
+	IceWhite = t1.value14,
+	Silver = t1.value15,
+	MutedSilver = t1.value9,
+	DimGray = color312
+}
+t1.value21 = 480
+t1.value20 = 140
+t1.value4 = 45
+t1.value2 = "Instance"
+color312 = Instance.new("ScreenGui")
+t1.value11 = 0
+t1.value9 = "Instance"
+t1.value2 = color312
+t1.value2.ResetOnSpawn = false
+t1.value2.DisplayOrder = 1999999
+t1.value2.Parent = t2.value4
+
+local function v20(p1, p2)
+	local u21 = false
+	local Position = nil
+	local Position2 = nil
+
+	p1.InputBegan:Connect(function(input)
+		if not (input.UserInputType == Enum.UserInputType.MouseButton1 and true or input.UserInputType == Enum.UserInputType.Touch) then
+			return
+		end
+
+		u21 = true
+		Position = input.Position
+		Position2 = p2.Position
+	end)
+	t2.value5.InputChanged:Connect(function(input)
+		local v24 = u21
+
+		if v24 then
+			v24 = input.UserInputType == Enum.UserInputType.MouseMovement and true or input.UserInputType == Enum.UserInputType.Touch
+		end
+
+		if not v24 then
+			return
+		end
+
+		local v25 = input.Position - Position
+
+		p2.Position = UDim2.new(Position2.X.Scale, Position2.X.Offset + v25.X, Position2.Y.Scale, Position2.Y.Offset + v25.Y)
+	end)
+	t2.value5.InputEnded:Connect(function(input)
+		if not (input.UserInputType == Enum.UserInputType.MouseButton1 and true or input.UserInputType == Enum.UserInputType.Touch) then
+			return
+		end
+
+		u21 = false
+	end)
+end
+
+t2.value13 = Instance.new("Frame")
+color312 = t2.value13
+t1.value21 = UDim2.new(0, t1.value21, t1.value11, 320)
+color312.Size = t1.value21
+color312 = t2.value13
+t1.value11 = 0.5
+t1.value21 = Vector2.new(0.5, t1.value11)
+color312.AnchorPoint = t1.value21
+t1.value11 = 0
+color312 = t2.value13
+t1.value21 = UDim2.new(0.5, t1.value11, 0.5, 0)
+color312.Position = t1.value21
+t1.value10 = 1
+t1.value11 = 1
+color312 = t2.value12.Gunmetal
+t2.value13.BackgroundColor3 = color312
+t1.value6 = 28
+t2.value13.BorderSizePixel = 0
+t2.value13.BackgroundTransparency = 0
+t2.value13.ClipsDescendants = true
+t2.value13.Parent = t1.value2
+color312 = t2.value13
+color311 = Instance.new("UICorner")
+color311.CornerRadius = UDim.new(0, 10)
+color311.Parent = color312
+color312 = Instance.new("Frame")
+t1.value21 = UDim2
+t1.value21 = t1.value21.new(0, t1.value11, t1.value10, 0)
+color312.Size = t1.value21
+t1.value21 = UDim2
+t1.value17 = nil
+t1.value10 = 0
+t1.value11 = 0
+t1.value21 = t1.value21.new(0, t1.value20, t1.value11, t1.value10)
+color312.Position = t1.value21
+color312.BackgroundColor3 = t2.value12.NeutralBorder
+t1.value19 = 14
+color312.BorderSizePixel = 0
+color312.ZIndex = 15
+color312.Parent = t2.value13
+color312 = Instance.new("Frame")
+color311 = UDim2
+t1.value21 = color312
+t1.value11 = "new"
+color312 = color311.new(1, -(t1.value20 - t1.value19), 0, t1.value4)
+t1.value21.Size = color312
+color312 = UDim2
+t1.value11 = "new"
+color312 = color312.new(0, t1.value20 - 14, 0, 0)
+t1.value21.Position = color312
+color312 = t2.value12.DarkGray
+t1.value21.BackgroundColor3 = color312
+t1.value21.BorderSizePixel = 0
+t1.value21.Parent = t2.value13
+t1.value10 = "UDim"
+t1.value21.ZIndex = 10
+color312 = Instance.new("UIPadding")
+t1.value11 = UDim
+t1.value10 = "new"
+t1.value11 = t1.value11.new(0, 15)
+color312.PaddingLeft = t1.value11
+t1.value10 = "UDim"
+t1.value11 = UDim.new(0, 15)
+color312.PaddingRight = t1.value11
+color312.Parent = t1.value21
+color312 = t1.value21
+color311 = Instance.new("UICorner")
+color311.CornerRadius = UDim.new(0, 10)
+color311.Parent = color312
+color312 = Instance
+t1.value11 = "new"
+t2.value14 = color312.new("Frame")
+color312 = t2.value14
+t1.value10 = UDim2.new
+t1.value19 = 0
+t1.value8 = "UDim2"
+t1.value15 = t1.value10(t1.value19, t1.value6, 0, 28)
+color312.Size = t1.value15
+color312 = t2.value14
+t1.value10 = UDim2.new
+t1.value6 = -36
+t1.value19 = 1
+t1.value15 = t1.value10(t1.value19, t1.value6, 0.5, -14)
+color312.Position = t1.value15
+t1.value19 = "DeepSlate"
+t1.value10 = t2.value12.DeepSlate
+t2.value14.BackgroundColor3 = t1.value10
+t2.value14.BorderSizePixel = 0
+t1.value10 = 11
+t2.value14.ZIndex = t1.value10
+t2.value14.Parent = t1.value21
+color312 = t2.value14
+color311 = Instance.new("UICorner")
+color311.CornerRadius = UDim.new(0, 14)
+color311.Parent = color312
+t2.value15 = Instance.new("UIStroke")
+t1.value15 = Enum.ApplyStrokeMode.Border
+t2.value15.ApplyStrokeMode = t1.value15
+t1.value19 = t2.value12
+t1.value6 = "NeutralBorder"
+t1.value15 = t1.value19.NeutralBorder
+t2.value15.Color = t1.value15
+t2.value15.Thickness = 1
+t2.value15.Parent = t2.value14
+
+function t1.value15(p3)
+	local Frame = Instance.new("Frame")
+
+	Frame.Size = UDim2.new(0, 14, 0, 2)
+	Frame.AnchorPoint = Vector2.new(0.5, 0.5)
+	Frame.Position = UDim2.fromScale(0.5, 0.5)
+	Frame.BackgroundColor3 = t2.value12.CyanAccent
+	Frame.BorderSizePixel = 0
+	Frame.Rotation = p3
+	Frame.ZIndex = 12
+	Frame.Parent = t2.value14
+
+	local UICorner = Instance.new("UICorner")
+
+	UICorner.CornerRadius = UDim.new(0, 1)
+	UICorner.Parent = Frame
+
+	return Frame
+end
+
+t2.value16 = t1.value15(45)
+t2.value17 = t1.value15(-45)
+t2.value14.MouseEnter:Connect(function()
+	local value6 = t2.value6
+	local value14 = t2.value14
+	local TweenInfo_ = TweenInfo
+
+	value6.Create(value6, value14, TweenInfo_.new(0.18), {
+		BackgroundColor3 = t2.value12.TealActive
+	}):Play()
+	t2.value6:Create(t2.value15, TweenInfo.new(0.18), {
+		Color = t2.value12.CyanAccent
+	}):Play()
+end)
+color312 = t2.value14.MouseLeave
+color312.Connect(color312, function()
+	t2.value6:Create(t2.value14, TweenInfo.new(0.18), {
+		BackgroundColor3 = t2.value12.DeepSlate
+	}):Play()
+	t2.value6:Create(t2.value15, TweenInfo.new(0.18), {
+		Color = t2.value12.NeutralBorder
+	}):Play()
+end)
+t2.value18 = Instance.new("Frame")
+t2.value18.Size = UDim2.new(0, 0, 0, 24)
+color312 = t2.value18
+t1.value8 = "Vector2"
+color311 = Vector2.new
+t1.value8 = 1
+color312.AnchorPoint = color311(t1.value8, 0.5)
+t1.value8 = "UDim2"
+t2.value18.Position = UDim2.new(1, -44, 0.5, 0)
+t2.value18.BackgroundTransparency = 1
+color312 = Enum.AutomaticSize.X
+t2.value18.AutomaticSize = color312
+t2.value18.ZIndex = 11
+t2.value18.Parent = t1.value21
+color312 = Instance.new("UIListLayout")
+color312.FillDirection = Enum.FillDirection.Horizontal
+color311 = Enum.VerticalAlignment
+t1.value8 = "Center"
+color312.VerticalAlignment = color311.Center
+color311 = UDim
+t1.value8 = "new"
+color312.Padding = color311.new(0, 8)
+color312.Parent = t2.value18
+color312 = function(p4)
+	local Frame = Instance.new("Frame")
+
+	Frame.Size = UDim2.new(0, 0, 0, 26)
+	Frame.AutomaticSize = Enum.AutomaticSize.X
+	Frame.BackgroundColor3 = t2.value12.DeepSlate
+	Frame.BorderSizePixel = 0
+	Frame.ZIndex = 11
+	Frame.Parent = t2.value18
+
+	local UICorner = Instance.new("UICorner")
+
+	UICorner.CornerRadius = UDim.new(0.5, 0)
+	UICorner.Parent = Frame
+
+	local UIStroke = Instance.new("UIStroke")
+
+	UIStroke.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+	UIStroke.Color = t2.value12.NeutralBorder
+	UIStroke.Thickness = 1
+	UIStroke.Parent = Frame
+
+	local UIPadding = Instance.new("UIPadding")
+
+	UIPadding.PaddingLeft = UDim.new(0, 10)
+	UIPadding.PaddingRight = UDim.new(0, 10)
+	UIPadding.Parent = Frame
+
+	local UIListLayout = Instance.new("UIListLayout")
+
+	UIListLayout.FillDirection = Enum.FillDirection.Horizontal
+	UIListLayout.VerticalAlignment = Enum.VerticalAlignment.Center
+	UIListLayout.Padding = UDim.new(0, 6)
+	UIListLayout.Parent = Frame
+
+	local Frame2 = Instance.new("Frame")
+
+	Frame2.Size = UDim2.new(0, 6, 0, 6)
+	Frame2.BackgroundColor3 = t2.value12.CyanAccent
+	Frame2.BorderSizePixel = 0
+	Frame2.ZIndex = 12
+	Frame2.Parent = Frame
+
+	local UICorner2 = Instance.new("UICorner")
+
+	UICorner2.CornerRadius = UDim.new(1, 0)
+	UICorner2.Parent = Frame2
+
+	local TextLabel = Instance.new("TextLabel")
+
+	TextLabel.Size = UDim2.new(0, 0, 1, 0)
+	TextLabel.AutomaticSize = Enum.AutomaticSize.X
+	TextLabel.BackgroundTransparency = 1
+	TextLabel.Text = p4
+	TextLabel.TextColor3 = t2.value12.White
+	TextLabel.FontFace = t2.value1.SemiBold
+	TextLabel.TextSize = 12
+	TextLabel.ZIndex = 12
+	TextLabel.Parent = Frame
+
+	return TextLabel
+end
+t2.value19 = color312("FPS: 0")
+t2.value20 = color312("Ping: 0")
+t2.value21 = {
+	lastUpdate = 0,
+	frameCount = 0,
+	updateInterval = 3
+}
+t2.value7.Heartbeat:Connect(function(dt)
+	local frameCount = t2.value21.frameCount
+
+	t2.value21.frameCount = frameCount + 1
+	t2.value21.lastUpdate = t2.value21.lastUpdate + dt
+
+	if not (t2.value21.lastUpdate >= t2.value21.updateInterval) then
+		return
+	end
+
+	local v40 = t2.value21.frameCount / t2.value21.lastUpdate
+	local fps = math.floor(v40)
+	local v42 = t2.value3:GetNetworkPing() * 1000
+	local ping = math.floor(v42)
+
+	t2.value19.Text = "FPS: " .. fps
+
+	local text = "Ping: " .. ping
+
+	t2.value20.Text = text
+	t2.value21.lastUpdate = 0
+	t2.value21.frameCount = 0
+end)
+v20(t1.value21, t2.value13)
+t2.value22 = Instance.new("ScrollingFrame")
+t2.value22.Position = UDim2.new(0, 0, 0, 0)
+color312 = t2.value22
+t1.value15 = UDim2.new
+color312.Size = t1.value15(0, t1.value20, 1, 0)
+t1.value15 = t2.value12.DarkGray
+t2.value22.BackgroundColor3 = t1.value15
+t2.value22.ScrollBarThickness = 0
+t2.value22.BorderSizePixel = 0
+t1.value15 = Enum.AutomaticSize.Y
+t2.value22.AutomaticCanvasSize = t1.value15
+color312 = t2.value22
+t1.value15 = UDim2.new
+color312.CanvasSize = t1.value15(0, 0, 0, 0)
+t1.value15 = Enum.ScrollingDirection.Y
+t2.value22.ScrollingDirection = t1.value15
+t2.value22.Parent = t2.value13
+color312 = t2.value22
+color311 = Instance.new("UICorner")
+color311.CornerRadius = UDim.new(0, 10)
+color311.Parent = color312
+color312 = Instance.new("Frame")
+color311 = UDim2
+t1.value15 = color312
+color312 = color311.new(1, 0, 0, 50)
+t1.value15.Size = color312
+t1.value15.BackgroundTransparency = 1
+t1.value15.LayoutOrder = -1
+t1.value15.Parent = t2.value22
+t2.value23 = Instance.new("ImageLabel")
+t2.value23.Size = UDim2.new(0, 70, 0, 70)
+t1.value13 = 0.5
+t2.value23.AnchorPoint = Vector2.new(0.5, 0.5)
+t2.value23.Position = UDim2.new(0, 10, t1.value13, -8)
+t1.value13 = "Enum"
+t2.value23.BackgroundTransparency = 1
+color312 = t2.value23
+color312.Image = value2.Logo or ""
+color311 = t2.value12.CyanAccent
+t2.value23.ImageColor3 = color311
+color311 = Enum.ScaleType.Fit
+t2.value23.ScaleType = color311
+t2.value23.ZIndex = 3
+t2.value23.Parent = t1.value15
+t2.value24 = Instance.new("TextLabel")
+t1.value13 = "UDim2"
+t2.value24.Size = UDim2.new(1, -40, 0, 20)
+color311 = t2.value24
+t1.value13 = "Vector2"
+t1.value21 = Vector2.new
+t1.value13 = 0
+color311.AnchorPoint = t1.value21(t1.value13, 0.5)
+t2.value24.Position = UDim2.new(0, 26, 0.5, -15)
+t2.value24.BackgroundTransparency = 1
+t1.value13 = "CyanAccent"
+t2.value24.Text = "Sosiskomras Hub"
+t1.value21 = t2.value12.CyanAccent
+t2.value24.TextColor3 = t1.value21
+t1.value13 = "ExtraBold"
+t1.value21 = t2.value1.ExtraBold
+t2.value24.FontFace = t1.value21
+t2.value24.TextSize = 11
+t1.value21 = Enum.TextXAlignment.Left
+t2.value24.TextXAlignment = t1.value21
+color311 = Enum.TextYAlignment
+t1.value13 = "Center"
+t1.value21 = color311.Center
+t2.value24.TextYAlignment = t1.value21
+t2.value24.Parent = t1.value15
+color311 = Instance.new("TextLabel")
+color310 = UDim2
+t1.value13 = "new"
+color311.Size = color310.new(1, -40, 0, 16)
+t1.value13 = "Vector2"
+color311.AnchorPoint = Vector2.new(0, 0.5)
+t1.value13 = "UDim2"
+color311.Position = UDim2.new(0, 26, 0.5, 1)
+color311.BackgroundTransparency = 1
+t1.value13 = "Medium"
+color311.Text = "Place name"
+t1.value21 = t2.value1.Medium
+color311.FontFace = t1.value21
+t1.value13 = "DimGray"
+color311.TextSize = 10
+t1.value21 = t2.value12.DimGray
+color311.TextColor3 = t1.value21
+t1.value21 = Enum.TextXAlignment.Left
+color311.TextXAlignment = t1.value21
+t1.value21 = Enum.TextYAlignment.Center
+color311.TextYAlignment = t1.value21
+color311.Parent = t1.value15
+t1.value21 = Instance.new("Frame")
+t1.value13 = UDim2.new(1, 20, 0, 1)
+t1.value21.Size = t1.value13
+t1.value13 = UDim2
+t1.value13 = t1.value13.new(0, -10, 1, -5)
+t1.value21.Position = t1.value13
+color310 = t2.value12.NeutralBorder
+t1.value21.BackgroundColor3 = color310
+t1.value21.BorderSizePixel = 0
+t1.value21.Parent = t1.value15
+v20(t2.value22, t2.value13)
+t2.value25 = Instance.new("ScrollingFrame")
+t2.value25.Size = UDim2.new(1, -t1.value20, 1, -t1.value4)
+t2.value25.Position = UDim2.new(0, t1.value20, 0, t1.value4)
+t2.value25.BackgroundTransparency = 1
+t2.value25.ScrollBarThickness = 2
+t2.value25.BorderSizePixel = 0
+color310 = Enum.AutomaticSize.Y
+t2.value25.AutomaticCanvasSize = color310
+t2.value25.CanvasSize = UDim2.new(0, 0, 0, 0)
+color310 = Enum.ScrollingDirection.Y
+t2.value25.ScrollingDirection = color310
+t2.value25.ScrollingEnabled = false
+t2.value25.Parent = t2.value13
+color310 = Instance.new("UIPadding")
+color310.PaddingTop = UDim.new(0, 20)
+color310.PaddingBottom = UDim.new(0, 20)
+color310.PaddingLeft = UDim.new(0, 10)
+color310.PaddingRight = UDim.new(0, 10)
+color310.Parent = t2.value22
+color310 = Instance.new("UIListLayout")
+color310.FillDirection = Enum.FillDirection.Vertical
+color310.SortOrder = Enum.SortOrder.LayoutOrder
+color310.Padding = UDim.new(0, 7)
+color310.Parent = t2.value22
+t2.value26 = {}
+t2.value27 = nil
+t2.value28 = nil
+t2.value29 = nil
+t2.value30 = nil
+t2.value31 = nil
+t2.value32 = nil
+t2.value33 = {}
+t2.value34 = 0
+t2.value35 = 0
+t2.value36 = {}
+t2.value37 = nil
+
+local function v45(p5, p6, p7)
+	if t2.value32 == "Theme" and true or t2.value32 == "Config" then
+		return
+	end
+
+	local t3 = { t2.value28 or "Global" }
+
+	if t2.value32 then
+		local value32 = t2.value32
+
+		table.insert(t3, value32)
+	end
+
+	local value30 = t2.value30
+
+	if value30 then
+		value30 = t2.value30 ~= ""
+	end
+
+	if not value30 then
+		table.insert(t3, p5 .. ":" .. tostring(p6 or "Element"))
+		v60 = table.concat(t3, "/")
+		v61 = v60
+		v62 = 1
+
+		while t2.value33[v60] do
+			v62 = v62 + 1
+			v60 = v61 .. "_" .. v62
+		end
+
+		t2.value33[v60] = {
+			Type = p5,
+			Controller = p7
+		}
+
+		return
+	end
+
+	local value302 = t2.value30
+
+	table.insert(t3, value302)
+	table.insert(t3, p5 .. ":" .. tostring(p6 or "Element"))
+
+	local v50 = table.concat(t3, "/")
+	local v51 = v50
+	local n1 = 1
+
+	while t2.value33[v50] do
+		n1 = n1 + 1
+		v50 = v51 .. "_" .. n1
+	end
+
+	t2.value33[v50] = {
+		Type = p5,
+		Controller = p7
+	}
+end
+
+function t1.value15(p8)
+	t2.value28 = p8
+	t2.value29 = nil
+	t2.value30 = nil
+	t2.value31 = nil
+	t2.value32 = nil
+
+	local Frame = Instance.new("Frame")
+
+	Frame.Size = UDim2.new(1, 0, 1, 0)
+	Frame.BackgroundTransparency = 1
+	Frame.Visible = false
+	Frame.Parent = t2.value25
+
+	local Frame2 = Instance.new("Frame")
+
+	Frame2.Size = UDim2.new(1, 0, 0, 0)
+	Frame2.BackgroundTransparency = 1
+	Frame2.AutomaticSize = Enum.AutomaticSize.Y
+	Frame2.Parent = Frame
+
+	local UIPadding = Instance.new("UIPadding")
+
+	UIPadding.PaddingTop = UDim.new(0, 10)
+	UIPadding.PaddingBottom = UDim.new(0, 20)
+	UIPadding.PaddingLeft = UDim.new(0, 15)
+	UIPadding.PaddingRight = UDim.new(0, 15)
+	UIPadding.Parent = Frame2
+
+	local UIListLayout = Instance.new("UIListLayout")
+
+	UIListLayout.FillDirection = Enum.FillDirection.Vertical
+	UIListLayout.SortOrder = Enum.SortOrder.LayoutOrder
+	UIListLayout.Padding = UDim.new(0, 10)
+	UIListLayout.Parent = Frame2
+	t2.value26[p8] = {
+		frame = Frame,
+		content = Frame2,
+		layout = UIListLayout
+	}
+	UIListLayout:GetPropertyChangedSignal("AbsoluteContentSize"):Connect(function()
+		local v57 = UIListLayout.AbsoluteContentSize.Y + 10 + 20
+		local Y = t2.value25.AbsoluteSize.Y
+
+		t2.value25.ScrollingEnabled = Y < v57
+		t2.value25.CanvasSize = UDim2.new(0, 0, 0, v57)
+	end)
+
+	return Frame2
+end
+function t2.value38(p9)
+	if not t2.value26[p9] then
+		for _, v in pairs(t2.value26) do
+			v.frame.Visible = false
+		end
+
+		t2.value27 = nil
+		t2.value25.ScrollingEnabled = false
+		t2.value25.CanvasSize = UDim2.new(0, 0, 0, 0)
+
+		return
+	end
+
+	for k, v in pairs(t2.value26) do
+		v.frame.Visible = k == p9
+	end
+
+	t2.value27 = t2.value26[p9]
+	t2.value28 = p9
+
+	for _, v in ipairs(t2.value36) do
+		local Label = v:FindFirstChild("Label")
+		local v66
+
+		if Label then
+			v66 = Label.Text == p9
+		else
+			v66 = Label
+		end
+
+		if v66 then
+			local value37 = t2.value37
+
+			if value37 then
+				value37 = t2.value37 ~= v
+			end
+
+			if value37 then
+				local value6 = t2.value6
+				local value372 = t2.value37
+				local tweenInfo = TweenInfo.new(0.2)
+				local t4 = {
+					BackgroundColor3 = t2.value12.DarkSlate
+				}
+
+				value6.Create(value6, value372, tweenInfo, t4):Play()
+
+				local ActiveLine = t2.value37:FindFirstChild("ActiveLine")
+
+				if ActiveLine then
+					t2.value6:Create(ActiveLine, TweenInfo.new(0.2), {
+						BackgroundTransparency = 1
+					}):Play()
+				end
+
+				local Icon = t2.value37:FindFirstChild("Icon")
+
+				if Icon then
+					local value62 = t2.value6
+					local tweenInfo2 = TweenInfo.new(0.2)
+					local value12 = t2.value12
+
+					value62.Create(value62, Icon, tweenInfo2, {
+						ImageColor3 = value12.Silver
+					}):Play()
+				end
+
+				local Label2 = t2.value37:FindFirstChild("Label")
+
+				if Label2 then
+					t2.value6:Create(Label2, TweenInfo.new(0.2), {
+						TextColor3 = t2.value12.Silver
+					}):Play()
+				end
+
+				local Stroke = t2.value37:FindFirstChild("Stroke")
+
+				if Stroke then
+					local value62 = t2.value6
+					local tweenInfo2 = TweenInfo.new(0.2)
+
+					value62.Create(value62, Stroke, tweenInfo2, {
+						Color = t2.value12.TealBorder
+					}):Play()
+				end
+			end
+
+			local value6 = t2.value6
+			local tweenInfo = TweenInfo.new(0.2)
+			local t5 = {
+				BackgroundColor3 = t2.value12.TealActive
+			}
+
+			value6.Create(value6, v, tweenInfo, t5):Play()
+
+			local ActiveLine = v:FindFirstChild("ActiveLine")
+
+			if ActiveLine then
+				t2.value6:Create(ActiveLine, TweenInfo.new(0.2), {
+					BackgroundTransparency = 0
+				}):Play()
+			end
+
+			local Icon = v:FindFirstChild("Icon")
+
+			if Icon then
+				t2.value6:Create(Icon, TweenInfo.new(0.2), {
+					ImageColor3 = t2.value12.CyanAccent
+				}):Play()
+			end
+
+			local value62 = t2.value6
+			local tweenInfoNew = TweenInfo.new
+
+			value62.Create(value62, Label, tweenInfoNew(0.2), {
+				TextColor3 = t2.value12.White
+			}):Play()
+
+			local Stroke = v:FindFirstChild("Stroke")
+
+			if Stroke then
+				t2.value6:Create(Stroke, TweenInfo.new(0.2), {
+					Color = t2.value12.CyanAccent
+				}):Play()
+			end
+
+			t2.value37 = v
+
+			break
+		end
+	end
+
+	task.defer(function()
+		local value27 = t2.value27
+
+		if value27 then
+			value27 = t2.value27.layout
+		end
+
+		if not value27 then
+			return
+		end
+
+		local v90 = t2.value27.layout.AbsoluteContentSize.Y + 30
+		local Y = t2.value25.AbsoluteSize.Y
+
+		t2.value25.CanvasSize = UDim2.new(0, 0, 0, v90)
+		t2.value25.ScrollingEnabled = Y < v90
+	end)
+end
+function t1.value21(p10, p11)
+	local v92 = nil
+
+	t2.value31 = v92
+	t2.value29 = nil
+	t2.value34 = t2.value34 + 1
+
+	local Frame = Instance.new("Frame")
+
+	Frame.Size = UDim2.new(1, 0, 0, 36)
+	Frame.BackgroundColor3 = t2.value12.DeepSlate
+	Frame.BorderSizePixel = 0
+	Frame.LayoutOrder = t2.value34
+
+	local value27 = t2.value27
+
+	if value27 then
+		value27 = t2.value27.content
+	end
+
+	Frame.Parent = value27 or nil
+
+	local UICorner = Instance.new("UICorner")
+
+	UICorner.CornerRadius = UDim.new(0, 8)
+	UICorner.Parent = Frame
+
+	local UIStroke = Instance.new("UIStroke")
+
+	UIStroke.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+	UIStroke.Color = t2.value12.TealBorder
+	UIStroke.Thickness = 1
+	UIStroke.Parent = Frame
+
+	local UIListLayout = Instance.new("UIListLayout")
+
+	UIListLayout.FillDirection = Enum.FillDirection.Horizontal
+	UIListLayout.HorizontalAlignment = Enum.HorizontalAlignment.Center
+	UIListLayout.VerticalAlignment = Enum.VerticalAlignment.Center
+	UIListLayout.SortOrder = Enum.SortOrder.LayoutOrder
+	UIListLayout.Padding = UDim.new(0, 4)
+	UIListLayout.Parent = Frame
+
+	local v98 = #p10
+	local v99 = 1 / v98
+	local v100 = -math.ceil(((v98 - 1) * 4 + 10) / v98)
+	local t6 = {}
+	local t7 = {}
+	local u103 = nil
+
+	for _, v in ipairs(p10) do
+		t2.value34 = t2.value34 + 1
+
+		local Frame2 = Instance.new("Frame")
+
+		Frame2.Size = UDim2.new(1, 0, 0, 0)
+		Frame2.BackgroundTransparency = 1
+		Frame2.AutomaticSize = Enum.AutomaticSize.Y
+		Frame2.LayoutOrder = t2.value34
+		Frame2.Visible = v == p11
+
+		local value272 = t2.value27
+
+		if value272 then
+			value272 = t2.value27.content
+		end
+
+		Frame2.Parent = value272 or nil
+
+		local UIListLayout2 = Instance.new("UIListLayout")
+
+		UIListLayout2.SortOrder = Enum.SortOrder.LayoutOrder
+		UIListLayout2.Padding = UDim.new(0, 10)
+		UIListLayout2.Parent = Frame2
+		t6[v] = Frame2
+	end
+
+	local function v109(p12)
+		for k, v in pairs(t6) do
+			v.Visible = k == p12
+		end
+
+		local v112 = t7[p12]
+		local v113 = u103
+
+		if v113 then
+			v113 = u103 ~= v112
+		end
+
+		if v113 then
+			t2.value6:Create(u103.frame, TweenInfo.new(0.18), {
+				BackgroundColor3 = t2.value12.DeepSlate,
+				BackgroundTransparency = 1
+			}):Play()
+
+			local value6 = t2.value6
+			local label = u103.label
+			local tweenInfoNew = TweenInfo.new
+
+			value6.Create(value6, label, tweenInfoNew(0.18), {
+				TextColor3 = t2.value12.MutedSilver
+			}):Play()
+			t2.value6:Create(u103.stroke, TweenInfo.new(0.18), {
+				Transparency = 1
+			}):Play()
+		end
+
+		if v112 then
+			u103 = v112
+			t2.value6:Create(v112.frame, TweenInfo.new(0.18), {
+				BackgroundColor3 = t2.value12.TealActive,
+				BackgroundTransparency = 0
+			}):Play()
+
+			local value6 = t2.value6
+			local label = v112.label
+			local tweenInfo = TweenInfo.new(0.18)
+
+			value6.Create(value6, label, tweenInfo, {
+				TextColor3 = t2.value12.CyanAccent
+			}):Play()
+			t2.value6:Create(v112.stroke, TweenInfo.new(0.18), {
+				Transparency = 0
+			}):Play()
+		end
+
+		task.defer(function()
+			local value272 = t2.value27
+
+			if value272 then
+				value272 = t2.value27.layout
+			end
+
+			if not value272 then
+				return
+			end
+
+			local Y = t2.value27.layout.AbsoluteContentSize.Y
+			local AbsoluteSize = t2.value25.AbsoluteSize
+			local v123 = Y + 10 + 20
+			local Y2 = AbsoluteSize.Y
+
+			t2.value25.ScrollingEnabled = Y2 < v123
+			t2.value25.CanvasSize = UDim2.new(0, 0, 0, v123)
+		end)
+	end
+
+	local t8 = {}
+
+	for i, v in ipairs(p10) do
+		local Frame2 = Instance.new("Frame")
+
+		Frame2.Size = UDim2.new(v99, v100, 0, 28)
+		Frame2.BackgroundColor3 = t2.value12.TealActive
+		Frame2.BackgroundTransparency = v == p11 and 0 or 1
+		Frame2.BorderSizePixel = 0
+		Frame2.LayoutOrder = i
+		Frame2.Parent = Frame
+
+		local UICorner2 = Instance.new("UICorner")
+
+		UICorner2.CornerRadius = UDim.new(0, 6)
+		UICorner2.Parent = Frame2
+
+		local UIStroke2 = Instance.new("UIStroke")
+
+		UIStroke2.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+		UIStroke2.Color = t2.value12.CyanAccent
+		UIStroke2.Thickness = 1
+		UIStroke2.Transparency = v == p11 and 0 or 1
+		UIStroke2.Parent = Frame2
+
+		local TextLabel = Instance.new("TextLabel")
+
+		TextLabel.Size = UDim2.fromScale(1, 1)
+		TextLabel.BackgroundTransparency = 1
+		TextLabel.Text = v
+
+		local CyanAccent
+
+		if v == p11 then
+			CyanAccent = t2.value12.CyanAccent
+		else
+			CyanAccent = false
+		end
+
+		TextLabel.TextColor3 = CyanAccent or t2.value12.MutedSilver
+		TextLabel.FontFace = t2.value1.Bold
+		TextLabel.TextSize = 12
+		TextLabel.Parent = Frame2
+
+		local TextButton = Instance.new("TextButton")
+
+		TextButton.Size = UDim2.fromScale(1, 1)
+		TextButton.BackgroundTransparency = 1
+		TextButton.Text = ""
+		TextButton.Parent = Frame2
+
+		local t9 = {
+			frame = Frame2,
+			label = TextLabel,
+			stroke = UIStroke2
+		}
+
+		t7[v] = t9
+
+		if v == p11 then
+			u103 = t9
+		end
+
+		local function v135()
+			if u103 == t9 then
+				return
+			end
+
+			local value6 = t2.value6
+			local v137 = TextLabel
+			local tweenInfo = TweenInfo.new(0.15)
+			local t10 = {
+				TextColor3 = t2.value12.IceWhite
+			}
+
+			value6.Create(value6, v137, tweenInfo, t10):Play()
+		end
+
+		TextButton.MouseEnter:Connect(v135)
+		TextButton.MouseLeave:Connect(function()
+			if u103 == t9 then
+				return
+			end
+
+			local value6 = t2.value6
+			local v141 = TextLabel
+			local TweenInfo_ = TweenInfo
+
+			value6.Create(value6, v141, TweenInfo_.new(0.15), {
+				TextColor3 = t2.value12.MutedSilver
+			}):Play()
+		end)
+		TextButton.MouseButton1Click:Connect(function()
+			v109(v)
+		end)
+	end
+
+	function t8.Set(_, p13)
+		t2.value32 = p13
+		t2.value31 = t6[p13]
+	end
+
+	t8:Set(p11)
+
+	return t8
+end
+function t2.value39(p14)
+	t2.value34 = t2.value34 + 1
+
+	local Frame = Instance.new("Frame")
+
+	Frame.Size = UDim2.new(1, 0, 0, 0)
+	Frame.BackgroundColor3 = t2.value12.Charcoal
+	Frame.BorderSizePixel = 0
+	Frame.AutomaticSize = Enum.AutomaticSize.Y
+	Frame.LayoutOrder = t2.value34
+	Frame.Parent = t2.value31 or (t2.value27 and t2.value27.content or nil)
+
+	local UICorner = Instance.new("UICorner")
+
+	UICorner.CornerRadius = UDim.new(0, 8)
+	UICorner.Parent = Frame
+
+	local UIStroke = Instance.new("UIStroke")
+
+	UIStroke.Color = t2.value12.NeutralBorder
+	UIStroke.Thickness = 1
+	UIStroke.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+	UIStroke.Parent = Frame
+
+	local UIPadding = Instance.new("UIPadding")
+
+	UIPadding.PaddingTop = UDim.new(0, 12)
+	UIPadding.PaddingBottom = UDim.new(0, 12)
+	UIPadding.PaddingLeft = UDim.new(0, 12)
+	UIPadding.PaddingRight = UDim.new(0, 12)
+	UIPadding.Parent = Frame
+
+	local UIListLayout = Instance.new("UIListLayout")
+
+	UIListLayout.SortOrder = Enum.SortOrder.LayoutOrder
+	UIListLayout.Padding = UDim.new(0, 8)
+	UIListLayout.Parent = Frame
+
+	local v148
+
+	if p14 then
+		v148 = p14 ~= ""
+	else
+		v148 = p14
+	end
+
+	if not v148 then
+		t2.value29 = Frame
+		t2.value30 = p14
+
+		return Frame
+	end
+
+	local TextLabel = Instance.new("TextLabel")
+
+	TextLabel.Size = UDim2.new(1, 0, 0, 18)
+	TextLabel.BackgroundTransparency = 1
+	TextLabel.Text = string.upper(p14)
+	TextLabel.TextColor3 = t2.value12.CyanAccent
+	TextLabel.FontFace = t2.value1.Bold
+	TextLabel.TextSize = 12
+	TextLabel.TextXAlignment = Enum.TextXAlignment.Left
+	TextLabel.LayoutOrder = -1
+	TextLabel.Parent = Frame
+	t2.value29 = Frame
+	t2.value30 = p14
+
+	return Frame
+end
+function t1.value4(p15, p16, p17)
+	local value35 = not p17
+
+	if value35 then
+		value35 = t2.value35 + 1
+		t2.value35 = value35
+	end
+
+	local Frame = Instance.new("Frame")
+
+	Frame.Size = UDim2.new(1, 0, 0, 38)
+	Frame.BackgroundColor3 = t2.value12.DarkSlate
+	Frame.BorderSizePixel = 0
+	Frame.LayoutOrder = p17 or t2.value35
+	Frame.Parent = t2.value22
+
+	local UICorner = Instance.new("UICorner")
+
+	UICorner.CornerRadius = UDim.new(0, 8)
+	UICorner.Parent = Frame
+
+	local UIStroke = Instance.new("UIStroke")
+
+	UIStroke.Name = "Stroke"
+	UIStroke.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+	UIStroke.Color = t2.value12.TealBorder
+	UIStroke.Thickness = 1
+	UIStroke.Transparency = 0
+	UIStroke.Parent = Frame
+
+	local Frame2 = Instance.new("Frame")
+
+	Frame2.Size = UDim2.new(0, 3, 1, -10)
+	Frame2.Position = UDim2.new(0, 6, 0, 5)
+	Frame2.BackgroundColor3 = t2.value12.CyanAccent
+	Frame2.BorderSizePixel = 0
+	Frame2.BackgroundTransparency = 1
+	Frame2.Name = "ActiveLine"
+	Frame2.Parent = Frame
+
+	local UICorner2 = Instance.new("UICorner")
+
+	UICorner2.CornerRadius = UDim.new(1, 0)
+	UICorner2.Parent = Frame2
+
+	local ImageLabel = Instance.new("ImageLabel")
+
+	ImageLabel.Name = "Icon"
+	ImageLabel.Size = UDim2.new(0, 18, 0, 18)
+	ImageLabel.Position = UDim2.new(0, 16, 0.5, -9)
+	ImageLabel.BackgroundTransparency = 1
+	ImageLabel.Image = p16 or ""
+	ImageLabel.ImageColor3 = t2.value12.Silver
+	ImageLabel.Parent = Frame
+
+	local TextLabel = Instance.new("TextLabel")
+
+	TextLabel.Name = "Label"
+	TextLabel.Size = UDim2.new(1, -44, 1, 0)
+	TextLabel.Position = UDim2.new(0, 42, 0, 0)
+	TextLabel.BackgroundTransparency = 1
+	TextLabel.Text = p15
+	TextLabel.TextColor3 = t2.value12.Silver
+	TextLabel.FontFace = t2.value1.SemiBold
+	TextLabel.TextSize = 13
+	TextLabel.TextXAlignment = Enum.TextXAlignment.Left
+	TextLabel.Parent = Frame
+
+	local value36 = t2.value36
+
+	table.insert(value36, Frame)
+	Frame.MouseEnter:Connect(function()
+		if t2.value37 == Frame then
+			return
+		end
+
+		local value6 = t2.value6
+		local v160 = Frame
+		local tweenInfo = TweenInfo.new(0.15)
+		local t11 = {
+			BackgroundColor3 = t2.value12.TealMuted
+		}
+
+		value6.Create(value6, v160, tweenInfo, t11):Play()
+		t2.value6:Create(ImageLabel, TweenInfo.new(0.15), {
+			ImageColor3 = t2.value12.IceWhite
+		}):Play()
+
+		local value62 = t2.value6
+		local v164 = TextLabel
+		local tweenInfo2 = TweenInfo.new(0.15)
+		local t12 = {
+			TextColor3 = t2.value12.IceWhite
+		}
+
+		value62.Create(value62, v164, tweenInfo2, t12):Play()
+		t2.value6:Create(UIStroke, TweenInfo.new(0.15), {
+			Color = t2.value12.TealBorderLight
+		}):Play()
+	end)
+	Frame.MouseLeave:Connect(function()
+		if t2.value37 == Frame then
+			return
+		end
+
+		local value6 = t2.value6
+		local v168 = Frame
+		local TweenInfo_ = TweenInfo
+
+		value6.Create(value6, v168, TweenInfo_.new(0.15), {
+			BackgroundColor3 = t2.value12.DarkSlate
+		}):Play()
+		t2.value6:Create(ImageLabel, TweenInfo.new(0.15), {
+			ImageColor3 = t2.value12.Silver
+		}):Play()
+
+		local tweenInfoNew = TweenInfo.new
+
+		t2.value6:Create(TextLabel, tweenInfoNew(0.15), {
+			TextColor3 = t2.value12.Silver
+		}):Play()
+		t2.value6:Create(UIStroke, TweenInfo.new(0.15), {
+			Color = t2.value12.TealBorder
+		}):Play()
+	end)
+	Frame.InputBegan:Connect(function(input)
+		if not (input.UserInputType == Enum.UserInputType.MouseButton1 and true or input.UserInputType == Enum.UserInputType.Touch) then
+			return
+		end
+
+		local v171 = p15
+
+		t2.value38(v171)
+	end)
+
+	return Frame
+end
+function t2.value40(p18, p19, p20)
+	t2.value34 = t2.value34 + 1
+
+	local Frame = Instance.new("Frame")
+
+	Frame.Size = UDim2.new(1, 0, 0, 44)
+	Frame.BackgroundColor3 = t2.value12.SlateBlue
+	Frame.BorderSizePixel = 0
+	Frame.LayoutOrder = t2.value34
+
+	local value29
+
+	if t2.value29 then
+		value29 = t2.value29
+	elseif t2.value31 then
+		value29 = t2.value31
+	else
+		value29 = t2.value27 and t2.value27.content or nil
+	end
+
+	Frame.Parent = value29
+
+	local UICorner = Instance.new("UICorner")
+
+	UICorner.CornerRadius = UDim.new(0, 8)
+	UICorner.Parent = Frame
+
+	local UIStroke = Instance.new("UIStroke")
+
+	UIStroke.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+	UIStroke.Color = t2.value12.LightSlateBorder
+	UIStroke.Thickness = 1.2
+	UIStroke.Parent = Frame
+
+	local TextLabel = Instance.new("TextLabel")
+	local uDim2
+
+	if p20 then
+		uDim2 = UDim2.new(1, -28, 1, 0)
+	else
+		uDim2 = p20
+	end
+
+	TextLabel.Size = uDim2 or UDim2.new(1, -110, 1, 0)
+	TextLabel.Position = UDim2.new(0, 14, 0, 0)
+	TextLabel.BackgroundTransparency = 1
+	TextLabel.Text = p18
+	TextLabel.TextColor3 = t2.value12.White
+	TextLabel.FontFace = t2.value1.Bold
+	TextLabel.TextSize = 13
+	TextLabel.TextXAlignment = Enum.TextXAlignment.Left
+	TextLabel.Parent = Frame
+
+	local u178 = nil
+	local Frame2, TextLabel2
+
+	if p20 then
+		Frame2 = nil
+		TextLabel2 = nil
+	else
+		Frame2 = Instance.new("Frame")
+		Frame2.Size = UDim2.new(0, 84, 0, 28)
+		Frame2.Position = UDim2.new(1, -94, 0.5, -14)
+		Frame2.BackgroundColor3 = t2.value12.SteelBlue
+		Frame2.BorderSizePixel = 0
+		Frame2.Parent = Frame
+
+		local UICorner2 = Instance.new("UICorner")
+
+		UICorner2.CornerRadius = UDim.new(0, 6)
+		UICorner2.Parent = Frame2
+
+		local UIStroke2 = Instance.new("UIStroke")
+
+		UIStroke2.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+		UIStroke2.Color = t2.value12.LightSlateBorder
+		UIStroke2.Thickness = 1
+		UIStroke2.Parent = Frame2
+		TextLabel2 = Instance.new("TextLabel")
+		TextLabel2.Size = UDim2.fromScale(1, 1)
+		TextLabel2.BackgroundTransparency = 1
+		TextLabel2.Text = "Run"
+		TextLabel2.TextColor3 = t2.value12.CyanAccent
+		TextLabel2.FontFace = t2.value1.Bold
+		TextLabel2.TextSize = 11
+		TextLabel2.Parent = Frame2
+	end
+
+	local TextButton = Instance.new("TextButton")
+
+	TextButton.Size = UDim2.fromScale(1, 1)
+	TextButton.BackgroundTransparency = 1
+	TextButton.Text = ""
+
+	local function v184()
+		if p20 then
+			v213 = t2.value6
+			v214 = Frame
+			v215 = TweenInfo.new(0.2)
+			v216 = {
+				BackgroundColor3 = t2.value12.SteelBlue
+			}
+			v213.Create(v213, v214, v215, v216):Play()
+			v217 = t2.value6
+			v218 = UIStroke
+			v219 = TweenInfo.new(0.2)
+			v220 = {
+				Color = t2.value12.CyanAccent
+			}
+			v217.Create(v217, v218, v219, v220):Play()
+
+			return
+		end
+
+		local value6 = t2.value6
+		local v186 = Frame2
+		local TweenInfo_ = TweenInfo
+
+		value6.Create(value6, v186, TweenInfo_.new(0.2), {
+			BackgroundColor3 = t2.value12.CyanAccent
+		}):Play()
+
+		local value62 = t2.value6
+		local v189 = TextLabel2
+		local tweenInfo = TweenInfo.new(0.2)
+		local t13 = {
+			TextColor3 = t2.value12.Black
+		}
+
+		value62.Create(value62, v189, tweenInfo, t13):Play()
+
+		local value63 = t2.value6
+		local v193 = Frame
+		local tweenInfo2 = TweenInfo.new(0.2)
+		local t14 = {
+			BackgroundColor3 = t2.value12.SteelBlue
+		}
+
+		value63.Create(value63, v193, tweenInfo2, t14):Play()
+
+		local value64 = t2.value6
+		local v197 = UIStroke
+		local tweenInfo3 = TweenInfo.new(0.2)
+		local t15 = {
+			Color = t2.value12.CyanAccent
+		}
+
+		value64.Create(value64, v197, tweenInfo3, t15):Play()
+	end
+
+	TextButton.Parent = Frame
+	TextButton.MouseEnter:Connect(v184)
+
+	local function v200()
+		if p20 then
+			t2.value6:Create(Frame, TweenInfo.new(0.2), {
+				BackgroundColor3 = t2.value12.SlateBlue
+			}):Play()
+			v229 = t2.value6
+			v230 = UIStroke
+			v231 = TweenInfo.new(0.2)
+			v232 = {
+				Color = t2.value12.LightSlateBorder
+			}
+			v229.Create(v229, v230, v231, v232):Play()
+
+			return
+		end
+
+		local value6 = t2.value6
+		local v202 = Frame2
+		local tweenInfo = TweenInfo.new(0.2)
+		local t16 = {
+			BackgroundColor3 = t2.value12.SteelBlue
+		}
+
+		value6.Create(value6, v202, tweenInfo, t16):Play()
+
+		local value62 = t2.value6
+		local v206 = TextLabel2
+		local TweenInfo_ = TweenInfo
+
+		value62.Create(value62, v206, TweenInfo_.new(0.2), {
+			TextColor3 = t2.value12.CyanAccent
+		}):Play()
+		t2.value6:Create(Frame, TweenInfo.new(0.2), {
+			BackgroundColor3 = t2.value12.SlateBlue
+		}):Play()
+
+		local value63 = t2.value6
+		local v209 = UIStroke
+		local tweenInfo2 = TweenInfo.new(0.2)
+		local t17 = {
+			Color = t2.value12.LightSlateBorder
+		}
+
+		value63.Create(value63, v209, tweenInfo2, t17):Play()
+	end
+
+	TextButton.MouseLeave:Connect(v200)
+	TextButton.Activated:Connect(function()
+		if p19 then
+			p19()
+		end
+
+		if p20 or u178 then
+			return
+		end
+
+		u178 = true
+		TextLabel2.Text = "Executed"
+		task.delay(1.5, function()
+			TextLabel2.Text = "Run"
+			u178 = false
+		end)
+	end)
+
+	return Frame
+end
+function t2.value41(p21, p22)
+	t2.value34 = t2.value34 + 1
+
+	local Frame = Instance.new("Frame")
+
+	Frame.Size = UDim2.new(1, 0, 0, 34)
+	Frame.BackgroundTransparency = 1
+	Frame.LayoutOrder = t2.value34
+
+	local value29
+
+	if t2.value29 then
+		value29 = t2.value29
+	elseif t2.value31 then
+		value29 = t2.value31
+	else
+		value29 = t2.value27 and t2.value27.content or nil
+	end
+
+	Frame.Parent = value29
+
+	local TextLabel = Instance.new("TextLabel")
+
+	TextLabel.Size = UDim2.new(1, -70, 1, 0)
+	TextLabel.Position = UDim2.new(0, 0, 0, 0)
+	TextLabel.BackgroundTransparency = 1
+	TextLabel.Text = p21
+	TextLabel.TextColor3 = t2.value12.White
+	TextLabel.FontFace = t2.value1.SemiBold
+	TextLabel.TextSize = 13
+	TextLabel.TextXAlignment = Enum.TextXAlignment.Left
+	TextLabel.Parent = Frame
+
+	local Frame2 = Instance.new("Frame")
+
+	Frame2.Size = UDim2.new(0, 56, 0, 24)
+	Frame2.Position = UDim2.new(1, -56, 0.5, -12)
+	Frame2.BackgroundColor3 = t2.value12.SteelGray
+	Frame2.BorderSizePixel = 0
+	Frame2.ClipsDescendants = true
+	Frame2.Parent = Frame
+
+	local UICorner = Instance.new("UICorner")
+
+	UICorner.CornerRadius = UDim.new(0, 6)
+	UICorner.Parent = Frame2
+
+	local UIStroke = Instance.new("UIStroke")
+
+	UIStroke.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+	UIStroke.Color = t2.value12.NeutralBorder
+	UIStroke.Thickness = 1
+	UIStroke.Parent = Frame2
+
+	local TextLabel2 = Instance.new("TextLabel")
+
+	TextLabel2.Size = UDim2.new(0, 26, 1, 0)
+	TextLabel2.Position = UDim2.new(0, 2, 0, 0)
+	TextLabel2.BackgroundTransparency = 1
+	TextLabel2.Text = "ON"
+	TextLabel2.TextColor3 = t2.value12.CyanAccent
+	TextLabel2.FontFace = t2.value1.Bold
+	TextLabel2.TextSize = 10
+	TextLabel2.ZIndex = 1
+	TextLabel2.Parent = Frame2
+
+	local TextLabel3 = Instance.new("TextLabel")
+
+	TextLabel3.Size = UDim2.new(0, 26, 1, 0)
+	TextLabel3.Position = UDim2.new(1, -28, 0, 0)
+	TextLabel3.BackgroundTransparency = 1
+	TextLabel3.Text = "OFF"
+	TextLabel3.TextColor3 = t2.value12.DimGray
+	TextLabel3.FontFace = t2.value1.Bold
+	TextLabel3.TextSize = 10
+	TextLabel3.ZIndex = 1
+	TextLabel3.Parent = Frame2
+
+	local Frame3 = Instance.new("Frame")
+
+	Frame3.Size = UDim2.new(0, 26, 0, 20)
+	Frame3.Position = UDim2.new(0, 2, 0.5, -10)
+	Frame3.BackgroundColor3 = t2.value12.LightSlateBorder
+	Frame3.BorderSizePixel = 0
+	Frame3.ZIndex = 2
+	Frame3.Parent = Frame2
+
+	local UICorner2 = Instance.new("UICorner")
+
+	UICorner2.CornerRadius = UDim.new(0, 4)
+	UICorner2.Parent = Frame3
+
+	local UIStroke2 = Instance.new("UIStroke")
+
+	UIStroke2.Color = t2.value12.Black
+	UIStroke2.Transparency = 0.6
+	UIStroke2.Thickness = 1
+	UIStroke2.Parent = Frame3
+
+	local u223 = false
+
+	local function v224()
+		if u223 then
+			local tweenInfoNew = TweenInfo.new
+			local Quart = Enum.EasingStyle.Quart
+			local Enum_ = Enum
+
+			t2.value6:Create(Frame2, tweenInfoNew(0.22, Quart, Enum_.EasingDirection.Out), {
+				BackgroundColor3 = t2.value12.TealActive
+			}):Play()
+			t2.value6:Create(UIStroke, TweenInfo.new(0.22, Enum.EasingStyle.Quart, Enum.EasingDirection.Out), {
+				Color = t2.value12.CyanAccent
+			}):Play()
+			t2.value6:Create(Frame3, TweenInfo.new(0.25, Enum.EasingStyle.Quart, Enum.EasingDirection.Out), {
+				Position = UDim2.new(1, -28, 0.5, -10),
+				BackgroundColor3 = t2.value12.CyanAccent
+			}):Play()
+		else
+			local tweenInfoNew = TweenInfo.new
+			local Quart = Enum.EasingStyle.Quart
+			local EasingDirection = Enum.EasingDirection
+
+			t2.value6:Create(Frame2, tweenInfoNew(0.22, Quart, EasingDirection.Out), {
+				BackgroundColor3 = t2.value12.SteelGray
+			}):Play()
+			t2.value6:Create(UIStroke, TweenInfo.new(0.22, Enum.EasingStyle.Quart, Enum.EasingDirection.Out), {
+				Color = t2.value12.NeutralBorder
+			}):Play()
+
+			local value6 = t2.value6
+			local v233 = Frame3
+			local tweenInfo = TweenInfo.new(0.25, Enum.EasingStyle.Quart, Enum.EasingDirection.Out)
+			local UDim2_ = UDim2
+
+			value6.Create(value6, v233, tweenInfo, {
+				Position = UDim2_.new(0, 2, 0.5, -10),
+				BackgroundColor3 = t2.value12.LightSlateBorder
+			}):Play()
+		end
+	end
+
+	Frame2.InputBegan:Connect(function(input)
+		if not (input.UserInputType == Enum.UserInputType.MouseButton1 and true or input.UserInputType == Enum.UserInputType.Touch) then
+			return
+		end
+
+		u223 = not u223
+		v224()
+
+		if not p22 then
+			return
+		end
+
+		p22(u223)
+	end)
+	Frame2.MouseEnter:Connect(function()
+		if u223 then
+			return
+		end
+
+		t2.value6:Create(Frame2, TweenInfo.new(0.18), {
+			BackgroundColor3 = t2.value12.SteelBlue
+		}):Play()
+	end)
+	Frame2.MouseLeave:Connect(function()
+		if u223 then
+			return
+		end
+
+		local value6 = t2.value6
+		local v236 = Frame2
+		local tweenInfo = TweenInfo.new(0.18)
+		local t18 = {
+			BackgroundColor3 = t2.value12.SteelGray
+		}
+
+		value6.Create(value6, v236, tweenInfo, t18):Play()
+	end)
+	v224()
+
+	local t19 = {
+		Get = function(_)
+			return u223
+		end,
+		Set = function(_, p23, p24)
+			local v240 = p23 == true
+
+			if u223 == v240 then
+				return
+			end
+
+			local v241 = not p24
+
+			u223 = v240
+			v224()
+
+			if v241 then
+				v241 = p22
+			end
+
+			if not v241 then
+				return
+			end
+
+			p22(u223)
+		end
+	}
+
+	v45("Toggle", p21, t19)
+
+	return t19
+end
+function t2.value42(p25)
+	local value34 = t2.value34 + 1
+
+	t2.value34 = value34
+
+	local v243 = p25 or {}
+	local Text = v243.Text or "Dropdown"
+	local List = v243.List or {}
+	local Default = v243.Default
+	local Callback = v243.Callback or function() end
+	local Multi = v243.Multi or false
+	local n2 = 34
+	local u250 = false
+	local u251 = nil
+	local t20 = {}
+	local Frame = Instance.new("Frame")
+	local n3 = 0
+
+	Frame.Size = UDim2.new(1, 0, 0, n2)
+	Frame.BackgroundTransparency = 1
+	Frame.ClipsDescendants = true
+	Frame.LayoutOrder = t2.value34
+
+	local value29
+
+	if t2.value29 then
+		value29 = t2.value29
+	elseif t2.value31 then
+		value29 = t2.value31
+	else
+		value29 = t2.value27 and t2.value27.content or nil
+	end
+
+	Frame.Parent = value29
+
+	local Frame2 = Instance.new("Frame")
+
+	Frame2.Size = UDim2.new(1, 0, 0, n2)
+	Frame2.BackgroundColor3 = t2.value12.SteelGray
+	Frame2.BorderSizePixel = 0
+	Frame2.Parent = Frame
+
+	local UICorner = Instance.new("UICorner")
+
+	UICorner.CornerRadius = UDim.new(0, 8)
+	UICorner.Parent = Frame2
+
+	local UIStroke = Instance.new("UIStroke")
+
+	UIStroke.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+	UIStroke.Color = t2.value12.NeutralBorder
+	UIStroke.Thickness = 1
+	UIStroke.Parent = Frame2
+
+	local TextLabel = Instance.new("TextLabel")
+
+	TextLabel.Size = UDim2.new(1, -120, 0, n2)
+	TextLabel.Position = UDim2.new(0, 12, 0, 0)
+	TextLabel.BackgroundTransparency = 1
+	TextLabel.Text = Text
+	TextLabel.TextColor3 = t2.value12.White
+	TextLabel.FontFace = t2.value1.SemiBold
+	TextLabel.TextSize = 14
+	TextLabel.TextXAlignment = Enum.TextXAlignment.Left
+	TextLabel.Parent = Frame2
+
+	local TextLabel2 = Instance.new("TextLabel")
+
+	TextLabel2.Size = UDim2.new(1, -24, n3, n2)
+	TextLabel2.Position = UDim2.new(0, 12, 0, 0)
+	TextLabel2.BackgroundTransparency = 1
+	TextLabel2.Text = ""
+	TextLabel2.TextColor3 = t2.value12.Silver
+	TextLabel2.FontFace = t2.value1.SemiBold
+	TextLabel2.TextSize = 13
+	TextLabel2.TextXAlignment = Enum.TextXAlignment.Right
+	TextLabel2.Parent = Frame2
+
+	local TextButton = Instance.new("TextButton")
+
+	TextButton.Size = UDim2.new(1, 0, 0, n2)
+	TextButton.BackgroundTransparency = 1
+	TextButton.Text = ""
+	TextButton.Parent = Frame2
+
+	local Frame3 = Instance.new("Frame")
+
+	Frame3.Size = UDim2.new(1, 0, 0, 0)
+	Frame3.Position = UDim2.new(0, 0, 0, n2)
+	Frame3.BackgroundColor3 = t2.value12.DeepSlate
+	Frame3.BorderSizePixel = 0
+	Frame3.ClipsDescendants = true
+	Frame3.Parent = Frame2
+
+	local UICorner2 = Instance.new("UICorner")
+
+	UICorner2.CornerRadius = UDim.new(0, 8)
+	UICorner2.Parent = Frame3
+
+	local UIListLayout = Instance.new("UIListLayout")
+
+	UIListLayout.SortOrder = Enum.SortOrder.LayoutOrder
+	UIListLayout.Padding = UDim.new(0, 4)
+	UIListLayout.Parent = Frame3
+
+	local UIPadding = Instance.new("UIPadding")
+
+	UIPadding.PaddingLeft = UDim.new(0, 6)
+	UIPadding.PaddingRight = UDim.new(0, 6)
+	UIPadding.PaddingTop = UDim.new(0, 6)
+	UIPadding.PaddingBottom = UDim.new(0, 6)
+
+	local function v266()
+		if Multi then
+			local n4 = 0
+
+			for _, v in ipairs(t20) do
+				if table.find(List, v) then
+					n4 = n4 + 1
+				end
+			end
+
+			if n4 == 0 then
+				TextLabel2.Text = "Select"
+				TextLabel2.TextColor3 = t2.value12.Silver
+
+				return
+			else
+				TextLabel2.Text = string.format("%d selected", n4)
+				TextLabel2.TextColor3 = t2.value12.White
+
+				return
+			end
+		end
+
+		local v270 = u251
+		local v271
+
+		if not v270 then
+			if v270 then
+				v271 = u251
+				TextLabel2.Text = tostring(v271)
+				TextLabel2.TextColor3 = t2.value12.White
+			else
+				TextLabel2.Text = "Select"
+				TextLabel2.TextColor3 = t2.value12.Silver
+			end
+
+			return
+		end
+
+		if u251 == "" then
+			v270 = false
+		else
+			v270 = table.find(List, u251)
+		end
+
+		if v270 then
+			v271 = u251
+			TextLabel2.Text = tostring(v271)
+			TextLabel2.TextColor3 = t2.value12.White
+		else
+			TextLabel2.Text = "Select"
+			TextLabel2.TextColor3 = t2.value12.Silver
+		end
+	end
+	local function v272(p26)
+		u250 = p26
+
+		local v273 = #List * 32 + 12
+		local v274 = u250
+
+		if not v274 then
+			v302 = v274 or n2
+			v303 = t2.value6
+			v304 = Frame
+			v305 = TweenInfo.new(0.22, Enum.EasingStyle.Quart, Enum.EasingDirection.Out)
+			v306 = UDim2
+			v303.Create(v303, v304, v305, {
+				Size = v306.new(1, 0, 0, v302)
+			}):Play()
+			v307 = t2.value6
+			v308 = Frame3
+			v309 = TweenInfo.new(0.22, Enum.EasingStyle.Quart, Enum.EasingDirection.Out)
+			v310 = {
+				Size = UDim2.new(1, 0, 0, u250 and v273 and v273 or 0)
+			}
+			v307.Create(v307, v308, v309, v310):Play()
+
+			return
+		end
+
+		v274 = n2 + v273
+
+		local v275 = v274 or n2
+		local value6 = t2.value6
+		local v277 = Frame
+		local tweenInfo = TweenInfo.new(0.22, Enum.EasingStyle.Quart, Enum.EasingDirection.Out)
+		local UDim2_ = UDim2
+
+		value6.Create(value6, v277, tweenInfo, {
+			Size = UDim2_.new(1, 0, 0, v275)
+		}):Play()
+
+		local value62 = t2.value6
+		local v281 = Frame3
+		local tweenInfo2 = TweenInfo.new(0.22, Enum.EasingStyle.Quart, Enum.EasingDirection.Out)
+		local t21 = {
+			Size = UDim2.new(1, 0, 0, u250 and v273 and v273 or 0)
+		}
+
+		value62.Create(value62, v281, tweenInfo2, t21):Play()
+	end
+
+	UIPadding.Parent = Frame3
+
+	local t22 = {}
+
+	local function v285(p27)
+		local frame = p27.frame
+		local text = p27.text
+		local dotIndicator = p27.dotIndicator
+		local v289 = Multi
+
+		if not v289 then
+			if v289 or u251 == text then
+				frame.BackgroundColor3 = t2.value12.TealActive
+				frame.BackgroundTransparency = 0
+				dotIndicator.Visible = true
+			else
+				frame.BackgroundColor3 = t2.value12.SteelGray
+				frame.BackgroundTransparency = 0.5
+				dotIndicator.Visible = false
+			end
+
+			return
+		end
+
+		v289 = table.find(t20, text)
+
+		if v289 or u251 == text then
+			frame.BackgroundColor3 = t2.value12.TealActive
+			frame.BackgroundTransparency = 0
+			dotIndicator.Visible = true
+		else
+			frame.BackgroundColor3 = t2.value12.SteelGray
+			frame.BackgroundTransparency = 0.5
+			dotIndicator.Visible = false
+		end
+	end
+	local function v290(p28)
+		if Multi then
+			local v291 = table.find(t20, p28)
+
+			if v291 then
+				table.remove(t20, v291)
+			else
+				local v292 = t20
+
+				table.insert(v292, p28)
+			end
+
+			v266()
+			Callback(table.clone(t20))
+		else
+			u251 = p28
+			v266()
+			Callback(p28)
+		end
+
+		for _, v in ipairs(t22) do
+			v285(v)
+		end
+	end
+
+	local v295 = nil
+
+	local function v296(p29)
+		local Frame4 = Instance.new("Frame")
+
+		Frame4.Size = UDim2.new(1, 0, 0, 28)
+		Frame4.BackgroundColor3 = t2.value12.SteelGray
+		Frame4.BackgroundTransparency = 0.5
+		Frame4.BorderSizePixel = 0
+		Frame4.Parent = Frame3
+
+		local UICorner3 = Instance.new("UICorner")
+
+		UICorner3.CornerRadius = UDim.new(0, 6)
+		UICorner3.Parent = Frame4
+
+		local Frame5 = Instance.new("Frame")
+
+		Frame5.Size = UDim2.new(0, 6, 0, 6)
+		Frame5.AnchorPoint = Vector2.new(0, 0.5)
+		Frame5.Position = UDim2.new(0, 10, 0.5, 0)
+		Frame5.BackgroundColor3 = t2.value12.CyanAccent
+		Frame5.BorderSizePixel = 0
+		Frame5.Visible = false
+		Frame5.Parent = Frame4
+
+		local UICorner4 = Instance.new("UICorner")
+
+		UICorner4.CornerRadius = UDim.new(1, 0)
+		UICorner4.Parent = Frame5
+
+		local TextLabel3 = Instance.new("TextLabel")
+
+		TextLabel3.Size = UDim2.new(1, -34, 1, 0)
+		TextLabel3.Position = UDim2.new(0, 24, 0, 0)
+		TextLabel3.BackgroundTransparency = 1
+		TextLabel3.Text = p29
+		TextLabel3.TextColor3 = t2.value12.White
+		TextLabel3.FontFace = t2.value1.SemiBold
+		TextLabel3.TextSize = 13
+		TextLabel3.TextXAlignment = Enum.TextXAlignment.Left
+		TextLabel3.Parent = Frame4
+
+		local TextButton2 = Instance.new("TextButton")
+
+		TextButton2.Size = UDim2.fromScale(1, 1)
+		TextButton2.BackgroundTransparency = 1
+		TextButton2.Text = ""
+		TextButton2.Parent = Frame4
+
+		local t23 = {
+			frame = Frame4,
+			text = p29,
+			dotIndicator = Frame5
+		}
+
+		TextButton2.MouseEnter:Connect(function()
+			if Multi and table.find(t20, p29) or u251 == p29 then
+				return
+			end
+
+			Frame4.BackgroundColor3 = t2.value12.LightSlateBorder
+			Frame4.BackgroundTransparency = 0.2
+		end)
+
+		local function v311()
+			local v312 = Multi
+
+			if v312 then
+				v312 = table.find(t20, p29)
+			end
+
+			if v312 or u251 == p29 then
+				return
+			end
+
+			Frame4.BackgroundColor3 = t2.value12.SteelGray
+			Frame4.BackgroundTransparency = 0.5
+		end
+
+		TextButton2.MouseLeave:Connect(v311)
+		TextButton2.MouseButton1Click:Connect(function()
+			v295(p29)
+		end)
+
+		local v313 = t22
+
+		table.insert(v313, t23)
+		v285(t23)
+	end
+
+	v295 = v290
+
+	for _, v in ipairs(List) do
+		v296(v)
+	end
+
+	if Default == nil then
+		v266()
+	else
+		if Multi then
+			local v314
+
+			if typeof(Default) == "table" then
+				v314 = Default
+			else
+				v314 = false
+			end
+
+			t20 = {}
+
+			for _, v in ipairs(v314 or { Default }) do
+				local v315 = table.find(List, v)
+
+				if v315 then
+					v315 = not table.find(t20, v)
+				end
+
+				if v315 then
+					table.insert(t20, v)
+				end
+			end
+		elseif table.find(List, Default) then
+			u251 = Default
+		else
+			u251 = nil
+		end
+
+		v266()
+
+		for _, v in ipairs(t22) do
+			v285(v)
+		end
+
+		local v316
+
+		if Multi then
+			v316 = table.clone(t20)
+		else
+			v316 = Multi
+		end
+
+		Callback(v316 or u251)
+	end
+
+	local function v317()
+		v272(not u250)
+	end
+
+	TextButton.MouseButton1Click:Connect(v317)
+
+	local t24 = {
+		Get = function(_)
+			return Multi and table.clone(t20) or u251
+		end,
+		Set = function(_, p30, p31)
+			local n5 = 9770230
+
+			if Multi then
+				local v319 = typeof(p30) == "table" and p30 and p30 or { p30 }
+
+				n5 = {}
+				t20 = n5
+
+				for _, v in ipairs(v319) do
+					local v322 = table.find(List, v)
+
+					if v322 then
+						v322 = not table.find(t20, v)
+					end
+
+					if v322 then
+						local v323 = t20
+
+						table.insert(v323, v)
+					end
+				end
+			elseif table.find(List, p30) then
+				u251 = p30
+			else
+				u251 = nil
+			end
+
+			v266()
+
+			for _, v in ipairs(t22) do
+				v285(v)
+			end
+
+			if p31 then
+				return
+			end
+
+			local v326 = Callback
+			local v327 = Multi
+
+			if v327 then
+				v327 = table.clone(t20)
+			end
+
+			v326(v327 or u251)
+		end,
+		Clear = function(_)
+			t20 = {}
+			u251 = nil
+			List = {}
+			u250 = false
+
+			for _, v in ipairs(t22) do
+				v.frame:Destroy()
+			end
+
+			t22 = {}
+			v266()
+			Frame.Size = UDim2.new(1, 0, 0, n2)
+			Frame3.Size = UDim2.new(1, 0, 0, 0)
+		end,
+		Add = function(_, p32)
+			for _, v in ipairs(p32) do
+				local v332 = List
+
+				table.insert(v332, v)
+				v296(v)
+			end
+
+			local v333 = #List * 32 + 12
+
+			if not u250 then
+				return
+			end
+
+			Frame.Size = UDim2.new(1, 0, 0, n2 + v333)
+			Frame3.Size = UDim2.new(1, 0, 0, v333)
+		end
+	}
+
+	v45("Dropdown", Text, t24)
+
+	return t24
+end
+function t1.value20(p33)
+	t2.value34 = t2.value34 + 1
+
+	local v334 = p33 or {}
+	local Text = v334.Text or "Slider"
+	local Min = v334.Min or 0
+	local Max = v334.Max or 100
+	local Default = v334.Default or Min
+	local Callback = v334.Callback or function() end
+	local u340 = math.floor(unpack_({ (math.clamp(Default, Min, Max)) }))
+	local u341 = false
+	local Frame = Instance.new("Frame")
+
+	Frame.Size = UDim2.new(1, 0, 0, 64)
+	Frame.BackgroundColor3 = t2.value12.SteelGray
+	Frame.BorderSizePixel = 0
+	Frame.LayoutOrder = t2.value34
+
+	local value29
+
+	if t2.value29 then
+		value29 = t2.value29
+	elseif t2.value31 then
+		value29 = t2.value31
+	else
+		value29 = t2.value27 and t2.value27.content or nil
+	end
+
+	Frame.Parent = value29
+
+	local UICorner = Instance.new("UICorner")
+
+	UICorner.CornerRadius = UDim.new(0, 8)
+	UICorner.Parent = Frame
+
+	local Frame2 = Instance.new("Frame")
+
+	Frame2.Size = UDim2.new(1, 0, 0, 34)
+	Frame2.BackgroundTransparency = 1
+	Frame2.Parent = Frame
+
+	local TextLabel = Instance.new("TextLabel")
+
+	TextLabel.Size = UDim2.new(1, -100, 1, 0)
+	TextLabel.Position = UDim2.new(0, 12, 0, 0)
+	TextLabel.BackgroundTransparency = 1
+	TextLabel.Text = Text
+	TextLabel.TextColor3 = t2.value12.White
+	TextLabel.FontFace = t2.value1.SemiBold
+	TextLabel.TextSize = 14
+	TextLabel.TextXAlignment = Enum.TextXAlignment.Left
+	TextLabel.Parent = Frame2
+
+	local TextBox = Instance.new("TextBox")
+
+	TextBox.Size = UDim2.new(0, 60, 0, 22)
+	TextBox.Position = UDim2.new(1, -72, 0.5, -11)
+	TextBox.BackgroundColor3 = t2.value12.DarkSlate
+	TextBox.TextColor3 = t2.value12.Silver
+	TextBox.FontFace = t2.value1.SemiBold
+	TextBox.TextSize = 12
+	TextBox.Text = tostring(u340)
+	TextBox.ClearTextOnFocus = false
+	TextBox.Parent = Frame2
+
+	local UICorner2 = Instance.new("UICorner")
+
+	UICorner2.CornerRadius = UDim.new(0, 4)
+	UICorner2.Parent = TextBox
+
+	local Frame3 = Instance.new("Frame")
+
+	Frame3.Size = UDim2.new(1, -24, 0, 20)
+	Frame3.Position = UDim2.new(0, 12, 0, 34)
+	Frame3.BackgroundColor3 = t2.value12.DarkSlate
+	Frame3.BorderSizePixel = 0
+	Frame3.Parent = Frame
+
+	local UICorner3 = Instance.new("UICorner")
+
+	UICorner3.CornerRadius = UDim.new(0, 4)
+	UICorner3.Parent = Frame3
+
+	local Frame4 = Instance.new("Frame")
+
+	Frame4.Size = UDim2.new((u340 - Min) / (Max - Min), 0, 1, 0)
+	Frame4.BackgroundColor3 = t2.value12.CyanAccent
+	Frame4.BorderSizePixel = 0
+	Frame4.Parent = Frame3
+
+	local UICorner4 = Instance.new("UICorner")
+
+	UICorner4.CornerRadius = UDim.new(0, 4)
+	UICorner4.Parent = Frame4
+
+	local Frame5 = Instance.new("Frame")
+
+	Frame5.Size = UDim2.new(0, 10, 1, 4)
+	Frame5.AnchorPoint = Vector2.new(0.5, 0.5)
+	Frame5.Position = UDim2.new((u340 - Min) / (Max - Min), 0, 0.5, 0)
+	Frame5.BackgroundColor3 = t2.value12.White
+	Frame5.Parent = Frame3
+
+	local UICorner5 = Instance.new("UICorner")
+
+	UICorner5.CornerRadius = UDim.new(0, 2)
+	UICorner5.Parent = Frame5
+
+	local UIStroke = Instance.new("UIStroke")
+
+	UIStroke.Color = t2.value12.Black
+	UIStroke.Parent = Frame5
+
+	local function v356(p34, p35)
+		u340 = math.floor(math.clamp(p34, Min, Max))
+
+		local v357 = Max == Min and 0 or (u340 - Min) / (Max - Min)
+
+		if p35 then
+			local tweenInfoNew = TweenInfo.new
+			local Quart = Enum.EasingStyle.Quart
+			local Out = Enum.EasingDirection.Out
+
+			t2.value6:Create(Frame4, tweenInfoNew(0.2, Quart, Out), {
+				Size = UDim2.new(v357, 0, 1, 0)
+			}):Play()
+
+			local value6 = t2.value6
+			local v362 = Frame5
+			local tweenInfo = TweenInfo.new(0.2, Enum.EasingStyle.Quart, Enum.EasingDirection.Out)
+			local UDim2_ = UDim2
+
+			value6.Create(value6, v362, tweenInfo, {
+				Position = UDim2_.new(v357, 0, 0.5, 0)
+			}):Play()
+		else
+			Frame4.Size = UDim2.new(v357, 0, 1, 0)
+			Frame5.Position = UDim2.new(v357, 0, 0.5, 0)
+		end
+
+		local v365 = u340
+
+		TextBox.Text = tostring(v365)
+		Callback(u340)
+	end
+
+	TextBox.FocusLost:Connect(function()
+		local match = TextBox.Text:match("-?%d+")
+		local v367 = tonumber(match)
+
+		if v367 then
+			v356(v367, true)
+		else
+			local v368 = u340
+
+			TextBox.Text = tostring(v368)
+		end
+	end)
+
+	local function v369(p36)
+		local v370 = (p36.Position.X - Frame3.AbsolutePosition.X) / Frame3.AbsoluteSize.X
+		local v371 = math.clamp(v370, 0, 1)
+
+		Frame4.Size = UDim2.new(v371, 0, 1, 0)
+		Frame5.Position = UDim2.new(v371, 0, 0.5, 0)
+
+		local v372 = Min + (Max - Min) * v371
+		local v373 = math.floor(v372)
+
+		if u340 == v373 then
+			return
+		end
+
+		u340 = v373
+
+		local v374 = u340
+
+		TextBox.Text = tostring(v374)
+		Callback(u340)
+	end
+
+	Frame3.InputBegan:Connect(function(input)
+		if not (input.UserInputType == Enum.UserInputType.MouseButton1 and true or input.UserInputType == Enum.UserInputType.Touch) then
+			return
+		end
+
+		u341 = true
+		v369(input)
+	end)
+	t2.value5.InputEnded:Connect(function(input)
+		local v375
+
+		if input.UserInputType == Enum.UserInputType.MouseButton1 then
+			v375 = true
+		elseif input.UserInputType == Enum.UserInputType.Touch then
+			v375 = u341
+		else
+			v375 = false
+		end
+
+		if not v375 then
+			return
+		end
+
+		u341 = false
+		v356(u340, true)
+	end)
+	t2.value5.InputChanged:Connect(function(input)
+		local v376 = u341
+
+		if v376 then
+			v376 = input.UserInputType == Enum.UserInputType.MouseMovement and true or input.UserInputType == Enum.UserInputType.Touch
+		end
+
+		if not v376 then
+			return
+		end
+
+		v369(input)
+	end)
+
+	local t25 = {
+		Get = function(_)
+			return u340
+		end,
+		Set = function(_, p37)
+			v356(p37, true)
+		end
+	}
+
+	v356(u340, false)
+	v45("Slider", Text, t25)
+
+	return t25
+end
+function t2.value43(p38)
+	t2.value34 = t2.value34 + 1
+
+	local v378 = p38 or {}
+	local Text = v378.Text or "Input"
+	local Placeholder = v378.Placeholder or "Enter text..."
+	local Default = v378.Default or ""
+	local Callback = v378.Callback or function() end
+	local text = tostring(Default)
+	local Frame = Instance.new("Frame")
+
+	Frame.Size = UDim2.new(1, 0, 0, 38)
+	Frame.BackgroundColor3 = t2.value12.SteelGray
+	Frame.BorderSizePixel = 0
+	Frame.LayoutOrder = t2.value34
+
+	local value29
+
+	if t2.value29 then
+		value29 = t2.value29
+	elseif t2.value31 then
+		value29 = t2.value31
+	else
+		value29 = t2.value27 and t2.value27.content or nil
+	end
+
+	Frame.Parent = value29
+
+	local UICorner = Instance.new("UICorner")
+
+	UICorner.CornerRadius = UDim.new(0, 8)
+	UICorner.Parent = Frame
+
+	local UIStroke = Instance.new("UIStroke")
+
+	UIStroke.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+	UIStroke.Color = t2.value12.NeutralBorder
+	UIStroke.Thickness = 1
+	UIStroke.Parent = Frame
+
+	local TextLabel = Instance.new("TextLabel")
+
+	TextLabel.Size = UDim2.new(1, -170, 1, 0)
+	TextLabel.Position = UDim2.new(0, 12, 0, 0)
+	TextLabel.BackgroundTransparency = 1
+	TextLabel.Text = Text
+	TextLabel.TextColor3 = t2.value12.White
+	TextLabel.FontFace = t2.value1.SemiBold
+	TextLabel.TextSize = 14
+	TextLabel.TextXAlignment = Enum.TextXAlignment.Left
+	TextLabel.Parent = Frame
+
+	local Frame2 = Instance.new("Frame")
+
+	Frame2.Size = UDim2.new(0, 146, 0, 24)
+	Frame2.Position = UDim2.new(1, -154, 0.5, -12)
+	Frame2.BackgroundColor3 = t2.value12.DarkSlate
+	Frame2.BorderSizePixel = 0
+	Frame2.ClipsDescendants = true
+	Frame2.Parent = Frame
+
+	local UICorner2 = Instance.new("UICorner")
+
+	UICorner2.CornerRadius = UDim.new(0, 6)
+	UICorner2.Parent = Frame2
+
+	local UIStroke2 = Instance.new("UIStroke")
+
+	UIStroke2.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+	UIStroke2.Color = t2.value12.NeutralBorder
+	UIStroke2.Thickness = 1
+	UIStroke2.Parent = Frame2
+
+	local TextBox = Instance.new("TextBox")
+
+	TextBox.Size = UDim2.new(1, -16, 1, 0)
+	TextBox.Position = UDim2.new(0, 8, 0, 0)
+	TextBox.BackgroundTransparency = 1
+	TextBox.Text = text
+	TextBox.PlaceholderText = Placeholder
+	TextBox.TextColor3 = t2.value12.White
+	TextBox.PlaceholderColor3 = t2.value12.DimGray
+	TextBox.FontFace = t2.value1.SemiBold
+	TextBox.TextSize = 12
+	TextBox.TextXAlignment = Enum.TextXAlignment.Left
+	TextBox.ClearTextOnFocus = false
+	TextBox.Parent = Frame2
+	TextBox.Focused:Connect(function()
+		t2.value6:Create(UIStroke2, TweenInfo.new(0.18), {
+			Color = t2.value12.CyanAccent
+		}):Play()
+	end)
+	TextBox.FocusLost:Connect(function()
+		local value6 = t2.value6
+		local v394 = UIStroke2
+		local tweenInfo = TweenInfo.new(0.18)
+		local t26 = {
+			Color = t2.value12.NeutralBorder
+		}
+
+		value6.Create(value6, v394, tweenInfo, t26):Play()
+		text = TextBox.Text
+		Callback(text)
+	end)
+
+	local t27 = {
+		Get = function(_)
+			return TextBox.Text
+		end,
+		Set = function(_, p39, p40)
+			text = tostring(p39 or "")
+			TextBox.Text = text
+
+			if p40 then
+				return
+			end
+
+			Callback(text)
+		end
+	}
+
+	v45("Input", Text, t27)
+
+	return t27
+end
+
+color310 = value2.Settings
+t1.value4("Settings", color310, 999)
+t1.value15("Settings")
+t2.value38("Settings")
+color310 = t1.value21({ "General", "Theme", "Config" }, "General")
+color310:Set("General")
+t2.value39("Interface settings")
+t2.value44 = {
+	HideMiniWidget = false,
+	IsAnimating = false,
+	WidgetPosX = 0.5
+}
+color39 = Instance.new("ScreenGui")
+color39.ResetOnSpawn = false
+color39.DisplayOrder = 999999
+color39.IgnoreGuiInset = true
+color39.Parent = t2.value4
+t2.value45 = Instance.new("Frame")
+t2.value45.Size = UDim2.new(0, 0, 0, 34)
+color38 = Enum.AutomaticSize.X
+t2.value45.AutomaticSize = color38
+t2.value45.AnchorPoint = Vector2.new(0.5, 0)
+t2.value45.Position = UDim2.new(t2.value44.WidgetPosX, 0, 0, -50)
+color38 = t2.value12.DarkGray
+t2.value45.BackgroundColor3 = color38
+t2.value45.BorderSizePixel = 0
+t2.value45.Visible = false
+t2.value45.ZIndex = 20
+t2.value45.Parent = color39
+color39 = t2.value45
+color38 = Instance.new("UICorner")
+color38.CornerRadius = UDim.new(0, 17)
+color38.Parent = color39
+t2.value46 = Instance.new("UIStroke")
+color39 = t2.value12.NeutralBorder
+t2.value46.Color = color39
+t2.value46.Thickness = 1
+color39 = Enum.ApplyStrokeMode.Border
+t2.value46.ApplyStrokeMode = color39
+t2.value46.Parent = t2.value45
+color39 = Instance.new("UIPadding")
+color39.PaddingLeft = UDim.new(0, 16)
+color39.PaddingRight = UDim.new(0, 16)
+color39.Parent = t2.value45
+color39 = Instance.new("Frame")
+color39.Size = UDim2.fromScale(1, 1)
+color39.BackgroundTransparency = 1
+color39.ZIndex = 21
+color39.Parent = t2.value45
+color38 = Instance.new("UIListLayout")
+color38.FillDirection = Enum.FillDirection.Horizontal
+color38.HorizontalAlignment = Enum.HorizontalAlignment.Center
+color38.VerticalAlignment = Enum.VerticalAlignment.Center
+color38.Parent = color39
+color38 = t2.value12.CyanAccent:ToHex()
+t2.value47 = Instance.new("TextLabel")
+color37 = Enum.AutomaticSize.X
+t2.value47.AutomaticSize = color37
+t2.value47.Size = UDim2.new(0, 0, 1, 0)
+t2.value47.BackgroundTransparency = 1
+t2.value47.RichText = true
+t2.value47.Text = string.format("FPS: <font color=\"#%s\">0</font>    Ping: <font color=\"#%s\">0</font>", color38, color38)
+color38 = t2.value12.White
+t2.value47.TextColor3 = color38
+color38 = t2.value1.SemiBold
+t2.value47.FontFace = color38
+t2.value47.TextSize = 12
+t2.value47.ZIndex = 21
+t2.value47.Parent = color39
+color39 = Instance.new("TextButton")
+color39.Size = UDim2.fromScale(1, 1)
+color39.BackgroundTransparency = 1
+color39.Text = ""
+color39.ZIndex = 22
+color39.Parent = t2.value45
+t2.value7.Heartbeat:Connect(function()
+	if not t2.value45.Visible then
+		return
+	end
+
+	local match = t2.value19.Text:match("%d+") or "0"
+	local match2 = t2.value20.Text:match("%d+") or "0"
+	local v400 = t2.value12.CyanAccent:ToHex()
+
+	t2.value47.Text = string.format("FPS: <font color=\"#%s\">%s</font>    Ping: <font color=\"#%s\">%s</font>", v400, match, v400, match2)
+end)
+color39.MouseEnter:Connect(function()
+	t2.value6:Create(t2.value45, TweenInfo.new(0.15), {
+		BackgroundColor3 = t2.value12.TealActive
+	}):Play()
+
+	local value6 = t2.value6
+	local value46 = t2.value46
+	local tweenInfo = TweenInfo.new(0.15)
+	local t28 = {
+		Color = t2.value12.CyanAccent
+	}
+
+	value6.Create(value6, value46, tweenInfo, t28):Play()
+end)
+color38 = color39.MouseLeave
+color38.Connect(color38, function()
+	t2.value6:Create(t2.value45, TweenInfo.new(0.15), {
+		BackgroundColor3 = t2.value12.DarkGray
+	}):Play()
+	t2.value6:Create(t2.value46, TweenInfo.new(0.15), {
+		Color = t2.value12.NeutralBorder
+	}):Play()
+end)
+
+function t2.value48()
+	if not t2.value44.IsAnimating then
+		t2.value44.IsAnimating = true
+		t2.value13.Visible = false
+		t2.value45.Position = UDim2.new(t2.value44.WidgetPosX, 0, 0, -50)
+		t2.value45.Visible = true
+
+		local tween = t2.value6:Create(t2.value45, TweenInfo.new(0.4, Enum.EasingStyle.Back, Enum.EasingDirection.Out), {
+			Position = UDim2.new(t2.value44.WidgetPosX, 0, 0, 16)
+		})
+
+		tween.Play(tween)
+		tween.Completed:Wait()
+		t2.value44.IsAnimating = false
+	end
+end
+
+local function v406()
+	if not t2.value44.IsAnimating then
+		t2.value44.IsAnimating = true
+
+		local value6 = t2.value6
+		local value45 = t2.value45
+		local tweenInfoNew = TweenInfo.new
+		local Enum_ = Enum
+		local v411 = value6.Create(value6, value45, tweenInfoNew(0.25, Enum_.EasingStyle.Quart, Enum.EasingDirection.In), {
+			Position = UDim2.new(t2.value44.WidgetPosX, 0, 0, -50)
+		})
+
+		v411.Play(v411)
+		v411.Completed:Wait()
+		t2.value45.Visible = false
+		t2.value13.Visible = true
+		t2.value44.IsAnimating = false
+	end
+end
+
+function t2.value49()
+	t2.value13.Visible = false
+	t2.value45.Visible = false
+end
+function t2.value50()
+	if t2.value44.IsAnimating then
+	elseif t2.value13.Visible then
+		if t2.value44.HideMiniWidget then
+			t2.value49()
+
+			return
+		else
+			t2.value48()
+
+			return
+		end
+	elseif t2.value45.Visible then
+		v406()
+
+		return
+	else
+		t2.value13.Visible = true
+
+		return
+	end
+end
+
+color39.MouseButton1Click:Connect(function()
+	v406()
+end)
+t2.value14.InputBegan:Connect(function(input)
+	if not (input.UserInputType == Enum.UserInputType.MouseButton1 and true or input.UserInputType == Enum.UserInputType.Touch) then
+		return
+	end
+
+	if not t2.value13.Visible then
+		return
+	end
+
+	t2.value50()
+end)
+t2.value41("Hide Mini Widget", function(p41)
+	t2.value44.HideMiniWidget = p41
+
+	if p41 then
+		p41 = t2.value45.Visible
+	end
+
+	if not p41 then
+		return
+	end
+
+	t2.value45.Visible = false
+end)
+t1.value20({
+	Text = "Widget Horizontal Position",
+	Min = 30,
+	Max = 70,
+	Default = 50,
+	Callback = function(p42)
+		local widgetPosX = p42 / 100
+
+		t2.value44.WidgetPosX = widgetPosX
+
+		local Visible = t2.value45.Visible
+
+		if Visible then
+			Visible = not t2.value44.IsAnimating
+		end
+
+		if not Visible then
+			return
+		end
+
+		t2.value45.Position = UDim2.new(widgetPosX, 0, t2.value45.Position.Y.Scale, t2.value45.Position.Y.Offset)
+	end
+})
+t2.value29 = nil
+t2.value30 = nil
+t2.value39("Camera")
+t2.value51 = {
+	DefaultMax = t2.value3.CameraMaxZoomDistance,
+	DefaultMin = t2.value3.CameraMinZoomDistance,
+	DefaultMode = t2.value3.CameraMode,
+	DefaultFOV = t2.value9.FieldOfView,
+	DefaultType = t2.value9.CameraType,
+	DefaultOcclusion = t2.value3.DevCameraOcclusionMode,
+	UnlockCamActive = false,
+	UnlockCamNoWallsActive = false
+}
+t2.value41("Unlock Camera", function(p43)
+	t2.value51.UnlockCamActive = p43
+
+	if p43 then
+		local Custom = Enum.CameraType.Custom
+
+		t2.value9.CameraType = Custom
+		t2.value9.FieldOfView = 70
+		t2.value3.CameraMaxZoomDistance = 400
+		t2.value3.CameraMinZoomDistance = 0.5
+		t2.value3.CameraMode = Enum.CameraMode.Classic
+
+		return
+	end
+
+	if t2.value51.UnlockCamNoWallsActive then
+		return
+	end
+
+	local DefaultType = t2.value51.DefaultType
+
+	t2.value9.CameraType = DefaultType
+
+	local DefaultFOV = t2.value51.DefaultFOV
+
+	t2.value9.FieldOfView = DefaultFOV
+
+	local DefaultMax = t2.value51.DefaultMax
+
+	t2.value3.CameraMaxZoomDistance = DefaultMax
+
+	local DefaultMin = t2.value51.DefaultMin
+
+	t2.value3.CameraMinZoomDistance = DefaultMin
+	t2.value3.CameraMode = t2.value51.DefaultMode
+end)
+t2.value41("Unlock Camera (No Walls)", function(p44)
+	t2.value51.UnlockCamNoWallsActive = p44
+
+	if p44 then
+		local Custom = Enum.CameraType.Custom
+
+		t2.value9.CameraType = Custom
+		t2.value9.FieldOfView = 70
+		t2.value3.CameraMaxZoomDistance = 400
+		t2.value3.CameraMinZoomDistance = 0.5
+
+		local Classic = Enum.CameraMode.Classic
+
+		t2.value3.CameraMode = Classic
+		t2.value3.DevCameraOcclusionMode = Enum.DevCameraOcclusionMode.Invisicam
+
+		return
+	end
+
+	t2.value3.DevCameraOcclusionMode = t2.value51.DefaultOcclusion
+
+	if t2.value51.UnlockCamActive then
+		return
+	end
+
+	local DefaultType = t2.value51.DefaultType
+
+	t2.value9.CameraType = DefaultType
+
+	local DefaultFOV = t2.value51.DefaultFOV
+
+	t2.value9.FieldOfView = DefaultFOV
+
+	local DefaultMax = t2.value51.DefaultMax
+
+	t2.value3.CameraMaxZoomDistance = DefaultMax
+
+	local DefaultMin = t2.value51.DefaultMin
+
+	t2.value3.CameraMinZoomDistance = DefaultMin
+
+	local DefaultMode = t2.value51.DefaultMode
+
+	t2.value3.CameraMode = DefaultMode
+	t2.value3.DevCameraOcclusionMode = t2.value51.DefaultOcclusion
+end)
+t2.value29 = nil
+t2.value30 = nil
+t2.value39("Utilities")
+t2.value52 = {
+	IsEnabled = false,
+	Connection = nil
+}
+t2.value53 = nil
+
+function t2.value53()
+	if not t2.value52.Connection then
+		return
+	end
+
+	t2.value52.Connection:Disconnect()
+	t2.value52.Connection = nil
+end
+
+t2.value41("Anti AFK", function(p45)
+	t2.value52.IsEnabled = p45
+
+	if not p45 then
+		t2.value53()
+
+		return
+	end
+
+	if t2.value52.Connection then
+		return
+	end
+
+	t2.value52.Connection = t2.value2.LocalPlayer.Idled:Connect(function()
+		t2.value8:CaptureController()
+		t2.value8:ClickButton2(Vector2.new())
+	end)
+end)
+t2.value54 = {
+	Gui = nil,
+	Window = nil,
+	CachedPlaceId = game.PlaceId,
+	RawServers = {},
+	IsFetching = false,
+	LastRefreshTick = 0,
+	CurrentSort = "default",
+	SortButtons = {},
+	StatusLabel = nil,
+	BtnRefresh = t1.value17,
+	BtnRefreshText = nil,
+	Scroll = nil
+}
+t2.value41("Show Server List", function(p46)
+	if p46 then
+		if t2.value54.Window then
+			t2.value54.Window.Visible = true
+			t2.value54.Window.Position = UDim2.new(0.5, 0, 0.5, 0)
+			t2.value54.Window.BackgroundTransparency = 0.12
+
+			return
+		end
+
+		local syn_ = syn
+
+		if syn_ then
+			syn_ = syn.request
+		end
+
+		if not syn_ then
+			local http_ = http
+
+			if http_ then
+				http_ = http.request
+			end
+
+			syn_ = http_ or (http_request or request)
+		end
+
+		local v428 = nil
+
+		local function v429()
+			local GameId = v428
+
+			if GameId then
+				GameId = game.GameId
+
+				if GameId then
+					GameId = game.GameId > 0
+				end
+			end
+
+			if not GameId then
+				return
+			end
+
+			local function v431()
+				local v432 = v428
+				local GameId2 = game.GameId
+				local t29 = {
+					Url = "https://games.roblox.com/v1/games?universeIds=" .. tostring(GameId2),
+					Method = "GET"
+				}
+
+				return v432(t29)
+			end
+
+			local ok, result = pcall(v431)
+
+			if ok then
+				if result then
+					ok = result.StatusCode == 200 and true or result.Status == 200
+				else
+					ok = result
+				end
+			end
+
+			if not ok then
+				return
+			end
+
+			local function v437()
+				return t2.value10:JSONDecode(result.Body)
+			end
+
+			local ok2, result2 = pcall(v437)
+
+			if ok2 then
+				if result2 then
+					ok2 = result2.data
+
+					if ok2 then
+						ok2 = result2.data[1]
+
+						if ok2 then
+							ok2 = result2.data[1].rootPlaceId
+						end
+					end
+				else
+					ok2 = result2
+				end
+			end
+
+			if not ok2 then
+				return
+			end
+
+			t2.value54.CachedPlaceId = result2.data[1].rootPlaceId
+		end
+
+		v428 = syn_
+		v429()
+
+		local ServerList = t2.value4:FindFirstChild("ServerList")
+
+		if ServerList then
+			ServerList:Destroy()
+		end
+
+		t2.value54.Gui = Instance.new("ScreenGui")
+		t2.value54.Gui.Name = "ServerList"
+		t2.value54.Gui.ResetOnSpawn = false
+		t2.value54.Gui.DisplayOrder = 2000000
+		t2.value54.Gui.Parent = t2.value4
+		t2.value54.Window = Instance.new("Frame")
+		t2.value54.Window.AnchorPoint = Vector2.new(0.5, 0.5)
+		t2.value54.Window.Size = UDim2.new(0, 420, 0, 280)
+		t2.value54.Window.Position = UDim2.new(0.5, 0, 0.5, 0)
+		t2.value54.Window.BackgroundColor3 = t2.value12.Obsidian
+		t2.value54.Window.BackgroundTransparency = 0.12
+		t2.value54.Window.BorderSizePixel = 0
+		t2.value54.Window.Active = true
+		t2.value54.Window.Visible = true
+		t2.value54.Window.ClipsDescendants = true
+		t2.value54.Window.Parent = t2.value54.Gui
+
+		local Window = t2.value54.Window
+		local UICorner = Instance.new("UICorner")
+
+		UICorner.CornerRadius = UDim.new(0, 10)
+		UICorner.Parent = Window
+
+		local UIStroke = Instance.new("UIStroke")
+
+		UIStroke.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+		UIStroke.Color = t2.value12.SlateBorder
+		UIStroke.Transparency = 0.2
+		UIStroke.Thickness = 1.2
+		UIStroke.Parent = t2.value54.Window
+
+		local Frame = Instance.new("Frame")
+
+		Frame.Size = UDim2.new(1, 0, 0, 44)
+		Frame.BackgroundColor3 = t2.value12.DeepSlate
+		Frame.BackgroundTransparency = 0.15
+		Frame.BorderSizePixel = 0
+		Frame.Parent = t2.value54.Window
+
+		local UICorner2 = Instance.new("UICorner")
+
+		UICorner2.CornerRadius = UDim.new(0, 10)
+		UICorner2.Parent = Frame
+
+		local Frame2 = Instance.new("Frame")
+
+		Frame2.Size = UDim2.new(1, 0, 0, 10)
+		Frame2.Position = UDim2.new(0, 0, 1, -10)
+		Frame2.BackgroundColor3 = t2.value12.DeepSlate
+		Frame2.BackgroundTransparency = 0.15
+		Frame2.BorderSizePixel = 0
+		Frame2.Parent = Frame
+		v20(Frame, t2.value54.Window)
+
+		local TextLabel = Instance.new("TextLabel")
+
+		TextLabel.Size = UDim2.new(1, -95, 1, 0)
+		TextLabel.Position = UDim2.new(0, 14, 0, 0)
+		TextLabel.BackgroundTransparency = 1
+		TextLabel.Text = "SERVER LIST"
+		TextLabel.TextColor3 = t2.value12.CyanAccent
+		TextLabel.FontFace = t2.value1.Bold
+		TextLabel.TextSize = 13
+		TextLabel.TextXAlignment = Enum.TextXAlignment.Left
+		TextLabel.Parent = Frame
+		t2.value54.BtnRefresh = Instance.new("Frame")
+		t2.value54.BtnRefresh.Size = UDim2.new(0, 68, 0, 26)
+		t2.value54.BtnRefresh.Position = UDim2.new(1, -78, 0.5, -13)
+		t2.value54.BtnRefresh.BackgroundColor3 = t2.value12.SlateBlue
+		t2.value54.BtnRefresh.BackgroundTransparency = 0.1
+		t2.value54.BtnRefresh.BorderSizePixel = 0
+		t2.value54.BtnRefresh.Active = true
+		t2.value54.BtnRefresh.Parent = Frame
+
+		local BtnRefresh = t2.value54.BtnRefresh
+		local UICorner3 = Instance.new("UICorner")
+
+		UICorner3.CornerRadius = UDim.new(0, 6)
+		UICorner3.Parent = BtnRefresh
+		t2.value54.BtnRefreshText = Instance.new("TextLabel")
+		t2.value54.BtnRefreshText.Size = UDim2.fromScale(1, 1)
+		t2.value54.BtnRefreshText.BackgroundTransparency = 1
+		t2.value54.BtnRefreshText.Text = "Refresh"
+		t2.value54.BtnRefreshText.TextColor3 = t2.value12.IceWhite
+		t2.value54.BtnRefreshText.FontFace = t2.value1.Bold
+		t2.value54.BtnRefreshText.TextSize = 11
+		t2.value54.BtnRefreshText.Parent = t2.value54.BtnRefresh
+		t2.value54.BtnRefresh.MouseEnter:Connect(function()
+			t2.value6:Create(t2.value54.BtnRefresh, TweenInfo.new(0.18, Enum.EasingStyle.Quad, Enum.EasingDirection.Out), {
+				BackgroundColor3 = t2.value12.SteelBlue
+			}):Play()
+			t2.value6:Create(t2.value54.BtnRefreshText, TweenInfo.new(0.18), {
+				TextColor3 = t2.value12.White
+			}):Play()
+		end)
+		t2.value54.BtnRefresh.MouseLeave:Connect(function()
+			local value6 = t2.value6
+			local BtnRefresh2 = t2.value54.BtnRefresh
+			local tweenInfo = TweenInfo.new(0.18, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
+			local t30 = {
+				BackgroundColor3 = t2.value12.SlateBlue
+			}
+
+			value6.Create(value6, BtnRefresh2, tweenInfo, t30):Play()
+
+			local value62 = t2.value6
+			local BtnRefreshText = t2.value54.BtnRefreshText
+			local tweenInfoNew = TweenInfo.new
+
+			value62.Create(value62, BtnRefreshText, tweenInfoNew(0.18), {
+				TextColor3 = t2.value12.IceWhite
+			}):Play()
+		end)
+
+		local Frame3 = Instance.new("Frame")
+
+		Frame3.Size = UDim2.new(1, -20, 0, 36)
+		Frame3.Position = UDim2.new(0, 10, 0, 50)
+		Frame3.BackgroundColor3 = t2.value12.DeepSlate
+		Frame3.BackgroundTransparency = 0.18
+		Frame3.BorderSizePixel = 0
+		Frame3.ClipsDescendants = true
+		Frame3.Parent = t2.value54.Window
+
+		local UICorner4 = Instance.new("UICorner")
+
+		UICorner4.CornerRadius = UDim.new(0, 6)
+		UICorner4.Parent = Frame3
+
+		local UIStroke2 = Instance.new("UIStroke")
+
+		UIStroke2.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+		UIStroke2.Color = t2.value12.SlateBorder
+		UIStroke2.Transparency = 0.3
+		UIStroke2.Thickness = 1
+		UIStroke2.Parent = Frame3
+
+		local TextLabel2 = Instance.new("TextLabel")
+
+		TextLabel2.Size = UDim2.new(0, 44, 0, 24)
+		TextLabel2.Position = UDim2.new(0, 8, 0, 6)
+		TextLabel2.BackgroundTransparency = 1
+		TextLabel2.Text = "Sort:"
+		TextLabel2.TextColor3 = t2.value12.MutedSilver
+		TextLabel2.FontFace = t2.value1.Bold
+		TextLabel2.TextSize = 11
+		TextLabel2.TextXAlignment = Enum.TextXAlignment.Left
+		TextLabel2.Parent = Frame3
+
+		local t31 = {
+			{
+				Id = "default",
+				Name = "Default"
+			},
+			{
+				Id = "lowest",
+				Name = "Min Players"
+			},
+			{
+				Id = "highest",
+				Name = "Max Players"
+			},
+			{
+				Id = "ping",
+				Name = "Best Ping"
+			}
+		}
+		local Frame4 = Instance.new("Frame")
+
+		Frame4.Size = UDim2.new(1, -54, 0, 24)
+		Frame4.Position = UDim2.new(0, 48, 0, 6)
+		Frame4.BackgroundTransparency = 1
+		Frame4.Parent = Frame3
+
+		local UIListLayout = Instance.new("UIListLayout")
+
+		UIListLayout.FillDirection = Enum.FillDirection.Horizontal
+		UIListLayout.Padding = UDim.new(0, 5)
+		UIListLayout.Parent = Frame4
+		t2.value54.Scroll = Instance.new("ScrollingFrame")
+		t2.value54.Scroll.Size = UDim2.new(1, -20, 1, -102)
+		t2.value54.Scroll.Position = UDim2.new(0, 10, 0, 92)
+		t2.value54.Scroll.BackgroundTransparency = 1
+		t2.value54.Scroll.BorderSizePixel = 0
+		t2.value54.Scroll.ScrollBarThickness = 4
+		t2.value54.Scroll.ScrollBarImageColor3 = t2.value12.CyanAccent
+		t2.value54.Scroll.ScrollBarImageTransparency = 0.2
+		t2.value54.Scroll.AutomaticCanvasSize = Enum.AutomaticSize.Y
+		t2.value54.Scroll.ScrollingDirection = Enum.ScrollingDirection.Y
+		t2.value54.Scroll.CanvasSize = UDim2.new(0, 0, 0, 0)
+		t2.value54.Scroll.ClipsDescendants = true
+		t2.value54.Scroll.Parent = t2.value54.Window
+
+		local UIPadding = Instance.new("UIPadding")
+
+		UIPadding.PaddingTop = UDim.new(0, 2)
+		UIPadding.PaddingBottom = UDim.new(0, 4)
+		UIPadding.PaddingLeft = UDim.new(0, 2)
+		UIPadding.PaddingRight = UDim.new(0, 2)
+		UIPadding.Parent = t2.value54.Scroll
+
+		local UIListLayout2 = Instance.new("UIListLayout")
+
+		UIListLayout2.SortOrder = Enum.SortOrder.LayoutOrder
+		UIListLayout2.Padding = UDim.new(0, 6)
+		UIListLayout2.Parent = t2.value54.Scroll
+		t2.value54.StatusLabel = Instance.new("TextLabel")
+		t2.value54.StatusLabel.Size = UDim2.new(1, -12, 0, 50)
+		t2.value54.StatusLabel.BackgroundTransparency = 1
+		t2.value54.StatusLabel.Text = "Loading servers..."
+		t2.value54.StatusLabel.TextColor3 = t2.value12.MutedSilver
+		t2.value54.StatusLabel.FontFace = t2.value1.SemiBold
+		t2.value54.StatusLabel.TextSize = 12
+		t2.value54.StatusLabel.Parent = t2.value54.Scroll
+
+		local function v466()
+			local ipairs_ = ipairs
+			local Scroll = t2.value54.Scroll
+
+			for _, child in ipairs_(Scroll.GetChildren(Scroll)) do
+				if child:IsA("Frame") then
+					child:Destroy()
+				end
+			end
+
+			local ipairs_2 = ipairs
+			local t32 = {}
+
+			for _, rawServer in ipairs_2(t2.value54.RawServers) do
+				local maxPlayers = rawServer.maxPlayers or 0
+				local playing = rawServer.playing or 0
+				local v477
+
+				if playing > 0 then
+					v477 = playing < maxPlayers
+				else
+					v477 = false
+				end
+
+				if v477 then
+					table.insert(t32, rawServer)
+				end
+			end
+
+			if t2.value54.CurrentSort == "lowest" then
+				table.sort(t32, function(p47, p48)
+					local playing = p47.playing or 0
+					local maxPlayers = p47.maxPlayers or 1
+					local v480 = playing / math.max(maxPlayers, 1)
+					local playing2 = p48.playing or 0
+					local maxPlayers2 = p48.maxPlayers or 1
+					local v483 = playing2 / math.max(maxPlayers2, 1)
+
+					if v480 == v483 then
+						return (p47.playing or 0) < (p48.playing or 0)
+					else
+						return v480 < v483
+					end
+				end)
+			elseif t2.value54.CurrentSort == "highest" then
+				table.sort(t32, function(p49, p50)
+					return (p49.playing or 0) > (p50.playing or 0)
+				end)
+			elseif t2.value54.CurrentSort == "ping" then
+				table.sort(t32, function(p51, p52)
+					return (p51.ping or 999) < (p52.ping or 999)
+				end)
+			end
+
+			if #t32 == 0 then
+				t2.value54.StatusLabel.Text = "No servers found matching filters"
+				t2.value54.StatusLabel.Visible = true
+
+				return
+			end
+
+			t2.value54.StatusLabel.Visible = false
+
+			local JobId = game.JobId
+
+			for i, v in ipairs(t32) do
+				local v487 = v.id == JobId
+				local TealMuted
+
+				if v487 then
+					TealMuted = t2.value12.TealMuted
+				else
+					TealMuted = v487
+				end
+
+				local DarkSlate = TealMuted or t2.value12.DarkSlate
+				local Frame5 = Instance.new("Frame")
+
+				Frame5.Size = UDim2.new(1, -12, 0, 46)
+				Frame5.BackgroundColor3 = DarkSlate
+				Frame5.BackgroundTransparency = 0.12
+				Frame5.BorderSizePixel = 0
+				Frame5.LayoutOrder = i
+				Frame5.ClipsDescendants = true
+				Frame5.Parent = t2.value54.Scroll
+
+				local UICorner5 = Instance.new("UICorner")
+
+				UICorner5.CornerRadius = UDim.new(0, 6)
+				UICorner5.Parent = Frame5
+
+				local UIStroke3 = Instance.new("UIStroke")
+
+				UIStroke3.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+
+				local CyanAccent
+
+				if v487 then
+					CyanAccent = t2.value12.CyanAccent
+				else
+					CyanAccent = v487
+				end
+
+				UIStroke3.Color = CyanAccent or t2.value12.SlateBorder
+				UIStroke3.Transparency = v487 and 0.1 or 0.3
+				UIStroke3.Thickness = 1
+				UIStroke3.Parent = Frame5
+
+				local TextLabel3 = Instance.new("TextLabel")
+
+				TextLabel3.Size = UDim2.new(1, -95, 1, 0)
+				TextLabel3.Position = UDim2.new(0, 10, 0, 0)
+				TextLabel3.BackgroundTransparency = 1
+				TextLabel3.TextColor3 = t2.value12.IceWhite
+				TextLabel3.FontFace = t2.value1.SemiBold
+				TextLabel3.TextSize = 12
+				TextLabel3.TextXAlignment = Enum.TextXAlignment.Left
+				TextLabel3.RichText = true
+
+				local ping = v.ping
+
+				if ping then
+					local ping2 = v.ping
+
+					ping = tostring(ping2) .. " ms"
+				end
+
+				TextLabel3.Text = string.format("Players: <b>%d/%d</b> | Ping: <b>%s</b>", v.playing or 0, v.maxPlayers or 0, ping or "N/A")
+				TextLabel3.Parent = Frame5
+
+				local Frame6 = Instance.new("Frame")
+
+				Frame6.Size = UDim2.new(0, 68, 0, 28)
+				Frame6.Position = UDim2.new(1, -76, 0.5, -14)
+				Frame6.BackgroundColor3 = t2.value12.Green
+				Frame6.BackgroundTransparency = 0.1
+				Frame6.BorderSizePixel = 0
+				Frame6.Active = true
+				Frame6.Parent = Frame5
+
+				local UICorner6 = Instance.new("UICorner")
+
+				UICorner6.CornerRadius = UDim.new(0, 5)
+				UICorner6.Parent = Frame6
+
+				local TextLabel4 = Instance.new("TextLabel")
+
+				TextLabel4.Size = UDim2.fromScale(1, 1)
+				TextLabel4.BackgroundTransparency = 1
+				TextLabel4.Text = "Join"
+				TextLabel4.TextColor3 = t2.value12.White
+				TextLabel4.FontFace = t2.value1.Bold
+				TextLabel4.TextSize = 11
+				TextLabel4.Parent = Frame6
+				Frame5.MouseEnter:Connect(function()
+					local value6 = t2.value6
+					local v501 = Frame5
+					local tweenInfo = TweenInfo.new(0.2, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
+					local TealActive = v487
+
+					if not TealActive then
+						v551 = TealActive or t2.value12.SlateBlue
+						value6.Create(value6, v501, tweenInfo, {
+							BackgroundColor3 = v551
+						}):Play()
+
+						return
+					end
+
+					TealActive = t2.value12.TealActive
+
+					local SlateBlue = TealActive or t2.value12.SlateBlue
+
+					value6.Create(value6, v501, tweenInfo, {
+						BackgroundColor3 = SlateBlue
+					}):Play()
+				end)
+				Frame5.MouseLeave:Connect(function()
+					local value6 = t2.value6
+					local v506 = Frame5
+					local tweenInfo = TweenInfo.new(0.2, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
+					local TealMuted2 = v487
+
+					if not TealMuted2 then
+						value6:Create(v506, tweenInfo, {
+							BackgroundColor3 = TealMuted2 or t2.value12.DarkSlate
+						}):Play()
+
+						return
+					end
+
+					TealMuted2 = t2.value12.TealMuted
+					value6:Create(v506, tweenInfo, {
+						BackgroundColor3 = TealMuted2 or t2.value12.DarkSlate
+					}):Play()
+				end)
+				Frame6.InputBegan:Connect(function(input)
+					if not (input.UserInputType == Enum.UserInputType.MouseButton1 and true or input.UserInputType == Enum.UserInputType.Touch) then
+						return
+					end
+
+					t2.value6:Create(Frame6, TweenInfo.new(0.08), {
+						BackgroundColor3 = t2.value12.GreenDark
+					}):Play()
+					TextLabel4.Text = "..."
+					t2.value11:TeleportToPlaceInstance(t2.value54.CachedPlaceId, v.id, t2.value3)
+				end)
+				Frame6.InputEnded:Connect(function(input)
+					if not (input.UserInputType == Enum.UserInputType.MouseButton1 and true or input.UserInputType == Enum.UserInputType.Touch) then
+						return
+					end
+
+					local value6 = t2.value6
+					local v510 = Frame6
+
+					value6.Create(value6, v510, TweenInfo.new(0.18), {
+						BackgroundColor3 = t2.value12.Green
+					}):Play()
+				end)
+			end
+		end
+		local function v511()
+			local now = tick()
+
+			if t2.value54.IsFetching then
+				return
+			end
+
+			if now - t2.value54.LastRefreshTick < 2 then
+				return
+			end
+
+			t2.value54.LastRefreshTick = now
+			t2.value54.IsFetching = true
+			t2.value54.BtnRefreshText.Text = "Refresh"
+			t2.value54.StatusLabel.Text = "Fetching servers..."
+			t2.value54.StatusLabel.Visible = true
+
+			local ipairs_ = ipairs
+			local Scroll = t2.value54.Scroll
+
+			for _, child in ipairs_(Scroll.GetChildren(Scroll)) do
+				if child:IsA("Frame") then
+					child:Destroy()
+				end
+			end
+
+			task.spawn(function()
+				local function v517()
+					if not v428 then
+						return nil
+					end
+
+					local CurrentSort = t2.value54.CurrentSort
+					local v519 = string.format("https://games.roblox.com/v1/games/%d/servers/Public?sortOrder=%s&limit=100", t2.value54.CachedPlaceId, CurrentSort == "lowest" and "Asc" or "Desc")
+					local v520 = nil
+
+					local function v521()
+						return v428({
+							Url = v520,
+							Method = "GET"
+						})
+					end
+
+					v520 = v519
+
+					local ok, result = pcall(v521)
+
+					if not (ok and result) then
+						return nil
+					end
+
+					local Body = result.Body or result.body
+
+					if not Body then
+						return nil
+					end
+
+					local function v525()
+						return t2.value10:JSONDecode(Body)
+					end
+
+					local ok2, result2 = pcall(v525)
+
+					if ok2 then
+					elseif ok2 then
+						return result2.data
+					else
+						return nil
+					end
+
+					if result2 then
+						ok2 = result2.data
+					else
+						ok2 = result2
+					end
+
+					if ok2 then
+						return result2.data
+					else
+						return nil
+					end
+				end
+
+				local v528 = v517()
+				local v529
+
+				if v528 then
+					if v528 then
+						v529 = #v528 > 0
+					else
+						v529 = v528
+					end
+
+					if v529 then
+						t2.value54.RawServers = v528
+						pcall(v466)
+					else
+						t2.value54.StatusLabel.Text = "Servers unavailable. Click Refresh to try again."
+						t2.value54.StatusLabel.Visible = true
+					end
+
+					t2.value54.IsFetching = false
+
+					return
+				end
+
+				for i = 10, 1, -1 do
+					t2.value54.StatusLabel.Text = string.format("Connecting in %d sec...", i)
+					task.wait(1)
+				end
+
+				v528 = v517()
+
+				if v528 then
+					v529 = #v528 > 0
+				else
+					v529 = v528
+				end
+
+				if v529 then
+					t2.value54.RawServers = v528
+					pcall(v466)
+				else
+					t2.value54.StatusLabel.Text = "Servers unavailable. Click Refresh to try again."
+					t2.value54.StatusLabel.Visible = true
+				end
+
+				t2.value54.IsFetching = false
+			end)
+		end
+
+		for _, v in ipairs(t31) do
+			local v533 = #t31
+			local v534 = (v533 - 1) * 5 / v533
+			local v535 = math.ceil(v534)
+			local Frame5 = Instance.new("Frame")
+
+			Frame5.Size = UDim2.new(1 / v533, -v535, 1, 0)
+
+			local Green
+
+			if v.Id == t2.value54.CurrentSort then
+				Green = t2.value12.Green
+			else
+				Green = false
+			end
+
+			Frame5.BackgroundColor3 = Green or t2.value12.SlateBlue
+			Frame5.BackgroundTransparency = 0.15
+			Frame5.BorderSizePixel = 0
+			Frame5.Active = true
+			Frame5.Parent = Frame4
+
+			local UICorner5 = Instance.new("UICorner")
+
+			UICorner5.CornerRadius = UDim.new(0, 5)
+			UICorner5.Parent = Frame5
+
+			local TextLabel3 = Instance.new("TextLabel")
+
+			TextLabel3.Size = UDim2.fromScale(1, 1)
+			TextLabel3.BackgroundTransparency = 1
+			TextLabel3.Text = v.Name
+
+			local White
+
+			if v.Id == t2.value54.CurrentSort then
+				White = t2.value12.White
+			else
+				White = false
+			end
+
+			TextLabel3.TextColor3 = White or t2.value12.Silver
+			TextLabel3.FontFace = t2.value1.SemiBold
+			TextLabel3.TextSize = 11
+			TextLabel3.Parent = Frame5
+			Frame5.MouseEnter:Connect(function()
+				if t2.value54.CurrentSort == v.Id then
+					return
+				end
+
+				local tweenInfoNew = TweenInfo.new
+				local EasingStyle = Enum.EasingStyle
+
+				t2.value6:Create(Frame5, tweenInfoNew(0.18, EasingStyle.Quad, Enum.EasingDirection.Out), {
+					BackgroundColor3 = t2.value12.SteelBlue
+				}):Play()
+
+				local value6 = t2.value6
+				local v544 = TextLabel3
+				local tweenInfoNew2 = TweenInfo.new
+
+				value6.Create(value6, v544, tweenInfoNew2(0.18), {
+					TextColor3 = t2.value12.White
+				}):Play()
+			end)
+			Frame5.MouseLeave:Connect(function()
+				if t2.value54.CurrentSort == v.Id then
+					return
+				end
+
+				t2.value6:Create(Frame5, TweenInfo.new(0.18, Enum.EasingStyle.Quad, Enum.EasingDirection.Out), {
+					BackgroundColor3 = t2.value12.SlateBlue
+				}):Play()
+				t2.value6:Create(TextLabel3, TweenInfo.new(0.18), {
+					TextColor3 = t2.value12.Silver
+				}):Play()
+			end)
+			t2.value54.SortButtons[v.Id] = {
+				Frame = Frame5,
+				Label = TextLabel3
+			}
+			Frame5.InputBegan:Connect(function(input)
+				if not (input.UserInputType == Enum.UserInputType.MouseButton1 and true or input.UserInputType == Enum.UserInputType.Touch) then
+					return
+				end
+
+				local CurrentSort = t2.value54.CurrentSort
+				local Id = v.Id
+
+				t2.value54.CurrentSort = Id
+
+				for k, sortButton in pairs(t2.value54.SortButtons) do
+					local v550 = k == t2.value54.CurrentSort
+					local value6 = t2.value6
+					local Frame6 = sortButton.Frame
+					local tweenInfo = TweenInfo.new(0.2, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
+					local Green2
+
+					if v550 then
+						Green2 = t2.value12.Green
+					else
+						Green2 = v550
+					end
+
+					value6:Create(Frame6, tweenInfo, {
+						BackgroundColor3 = Green2 or t2.value12.SlateBlue
+					}):Play()
+
+					local value62 = t2.value6
+					local Label = sortButton.Label
+					local tweenInfo2 = TweenInfo.new(0.2)
+
+					if v550 then
+						v550 = t2.value12.White
+					end
+
+					value62:Create(Label, tweenInfo2, {
+						TextColor3 = v550 or t2.value12.Silver
+					}):Play()
+				end
+
+				if (t2.value54.CurrentSort == "lowest" and "Asc" or "Desc") ~= (CurrentSort == "lowest" and "Asc" or "Desc") then
+					t2.value54.LastRefreshTick = 0
+					v511()
+
+					return
+				end
+
+				v466()
+			end)
+		end
+
+		t2.value54.BtnRefresh.InputBegan:Connect(function(input)
+			if not (input.UserInputType == Enum.UserInputType.MouseButton1 and true or input.UserInputType == Enum.UserInputType.Touch) then
+				return
+			end
+
+			local value6 = t2.value6
+			local BtnRefresh2 = t2.value54.BtnRefresh
+			local tweenInfo = TweenInfo.new(0.08)
+
+			value6.Create(value6, BtnRefresh2, tweenInfo, {
+				BackgroundColor3 = t2.value12.DarkSlate
+			}):Play()
+			v511()
+		end)
+		t2.value54.BtnRefresh.InputEnded:Connect(function(input)
+			if not (input.UserInputType == Enum.UserInputType.MouseButton1 and true or input.UserInputType == Enum.UserInputType.Touch) then
+				return
+			end
+
+			t2.value6:Create(t2.value54.BtnRefresh, TweenInfo.new(0.18), {
+				BackgroundColor3 = t2.value12.SteelBlue
+			}):Play()
+		end)
+		v511()
+
+		return
+	end
+
+	if not t2.value54.Window then
+		return
+	end
+
+	t2.value54.Window.Visible = false
+end)
+t2.value40("Rejoin Server", function()
+	local syn_ = syn
+
+	if syn_ then
+		syn_ = syn.request
+	end
+
+	if not syn_ then
+		local http_ = http
+
+		if http_ then
+			http_ = http.request
+		end
+
+		syn_ = http_ or (http_request or request)
+	end
+
+	if not syn_ then
+		return
+	end
+
+	local ok, result = pcall(function()
+		local v565 = syn_
+		local GameId = game.GameId
+		local t33 = {
+			Url = "https://games.roblox.com/v1/games?universeIds=" .. tostring(GameId),
+			Method = "GET"
+		}
+
+		return v565(t33)
+	end)
+	local data, data2
+
+	if not ok then
+		if ok then
+			data = t2.value10:JSONDecode(result.Body)
+
+			if data then
+				data2 = data.data
+
+				if data2 then
+				elseif data2 then
+					t2.value11:Teleport(data.data[1].rootPlaceId, t2.value3)
+
+					return
+				else
+					return
+				end
+
+				data2 = data.data[1]
+
+				if data2 then
+				elseif data2 then
+					t2.value11:Teleport(data.data[1].rootPlaceId, t2.value3)
+
+					return
+				else
+					return
+				end
+
+				data2 = data.data[1].rootPlaceId
+			else
+				data2 = data
+			end
+
+			if data2 then
+				t2.value11:Teleport(data.data[1].rootPlaceId, t2.value3)
+
+				return
+			else
+				return
+			end
+		end
+
+		return
+	end
+
+	if result then
+		ok = result.StatusCode == 200
+	else
+		ok = result
+	end
+
+	if ok then
+		data = t2.value10:JSONDecode(result.Body)
+
+		if data then
+			data2 = data.data
+
+			if data2 then
+			elseif data2 then
+				t2.value11:Teleport(data.data[1].rootPlaceId, t2.value3)
+
+				return
+			else
+				return
+			end
+
+			data2 = data.data[1]
+
+			if data2 then
+			elseif data2 then
+				t2.value11:Teleport(data.data[1].rootPlaceId, t2.value3)
+
+				return
+			else
+				return
+			end
+
+			data2 = data.data[1].rootPlaceId
+		else
+			data2 = data
+		end
+
+		if data2 then
+			t2.value11:Teleport(data.data[1].rootPlaceId, t2.value3)
+
+			return
+		else
+			return
+		end
+	end
+end, true)
+t2.value29 = nil
+t2.value30 = nil
+color38 = function(p53)
+	t2.value34 = t2.value34 + 1
+
+	local Frame = Instance.new("Frame")
+
+	Frame.Size = UDim2.new(1, 0, 0, 52)
+	Frame.BackgroundColor3 = Color3.fromRGB(20, 22, 24)
+	Frame.BorderSizePixel = 0
+	Frame.LayoutOrder = t2.value34
+
+	local value29
+
+	if t2.value29 then
+		value29 = t2.value29
+	elseif t2.value31 then
+		value29 = t2.value31
+	else
+		value29 = t2.value27 and t2.value27.content or nil
+	end
+
+	Frame.Parent = value29
+
+	local UICorner = Instance.new("UICorner")
+
+	UICorner.CornerRadius = UDim.new(0, 8)
+	UICorner.Parent = Frame
+
+	local UIStroke = Instance.new("UIStroke")
+
+	UIStroke.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+	UIStroke.Color = Color3.fromRGB(42, 45, 50)
+	UIStroke.Thickness = 1.2
+	UIStroke.Parent = Frame
+
+	local ImageLabel = Instance.new("ImageLabel")
+
+	ImageLabel.Size = UDim2.new(0, 24, 0, 24)
+	ImageLabel.Position = UDim2.new(0, 14, 0.5, -12)
+	ImageLabel.BackgroundTransparency = 1
+	ImageLabel.Image = p53.Icon
+	ImageLabel.ImageColor3 = p53.AccentColor
+	ImageLabel.Parent = Frame
+
+	local Frame2 = Instance.new("Frame")
+
+	Frame2.Size = UDim2.new(1, -150, 1, 0)
+	Frame2.Position = UDim2.new(0, 48, 0, 0)
+	Frame2.BackgroundTransparency = 1
+	Frame2.Parent = Frame
+
+	local TextLabel = Instance.new("TextLabel")
+
+	TextLabel.Size = UDim2.new(1, 0, 0, 18)
+	TextLabel.Position = UDim2.new(0, 0, 0, 9)
+	TextLabel.BackgroundTransparency = 1
+	TextLabel.Text = p53.Title
+	TextLabel.TextColor3 = Color3.fromRGB(240, 240, 240)
+	TextLabel.FontFace = t2.value1.Bold
+	TextLabel.TextSize = 13
+	TextLabel.TextXAlignment = Enum.TextXAlignment.Left
+	TextLabel.Parent = Frame2
+
+	local TextLabel2 = Instance.new("TextLabel")
+
+	TextLabel2.Size = UDim2.new(1, 0, 0, 14)
+	TextLabel2.Position = UDim2.new(0, 0, 0, 27)
+	TextLabel2.BackgroundTransparency = 1
+	TextLabel2.Text = p53.Subtitle
+	TextLabel2.TextColor3 = Color3.fromRGB(130, 135, 145)
+	TextLabel2.FontFace = t2.value1.Medium
+	TextLabel2.TextSize = 11
+	TextLabel2.TextXAlignment = Enum.TextXAlignment.Left
+	TextLabel2.Parent = Frame2
+
+	local Frame3 = Instance.new("Frame")
+
+	Frame3.Size = UDim2.new(0, 74, 0, 28)
+	Frame3.Position = UDim2.new(1, -84, 0.5, -14)
+	Frame3.BackgroundColor3 = Color3.fromRGB(30, 33, 38)
+	Frame3.BorderSizePixel = 0
+	Frame3.Parent = Frame
+
+	local UICorner2 = Instance.new("UICorner")
+
+	UICorner2.CornerRadius = UDim.new(0, 6)
+	UICorner2.Parent = Frame3
+
+	local UIStroke2 = Instance.new("UIStroke")
+
+	UIStroke2.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+	UIStroke2.Color = Color3.fromRGB(50, 54, 62)
+	UIStroke2.Thickness = 1
+	UIStroke2.Parent = Frame3
+
+	local TextLabel3 = Instance.new("TextLabel")
+
+	TextLabel3.Size = UDim2.fromScale(1, 1)
+	TextLabel3.BackgroundTransparency = 1
+	TextLabel3.Text = p53.ActionText
+	TextLabel3.TextColor3 = p53.AccentColor
+	TextLabel3.FontFace = t2.value1.Bold
+	TextLabel3.TextSize = 11
+	TextLabel3.Parent = Frame3
+
+	local TextButton = Instance.new("TextButton")
+
+	TextButton.Size = UDim2.fromScale(1, 1)
+
+	local function v583()
+		local value6 = t2.value6
+		local v585 = Frame
+		local tweenInfo = TweenInfo.new(0.2)
+		local t34 = {
+			BackgroundColor3 = Color3.fromRGB(26, 29, 33)
+		}
+
+		value6.Create(value6, v585, tweenInfo, t34):Play()
+
+		local value62 = t2.value6
+		local v589 = UIStroke
+		local tweenInfo2 = TweenInfo.new(0.2)
+		local t35 = {
+			Color = p53.AccentColor
+		}
+
+		value62.Create(value62, v589, tweenInfo2, t35):Play()
+		t2.value6:Create(Frame3, TweenInfo.new(0.2), {
+			BackgroundColor3 = p53.AccentColor
+		}):Play()
+
+		local value63 = t2.value6
+		local v593 = TextLabel3
+		local tweenInfo3 = TweenInfo.new(0.2)
+		local color313 = Color3.fromRGB
+
+		value63.Create(value63, v593, tweenInfo3, {
+			TextColor3 = color313(255, 255, 255)
+		}):Play()
+	end
+
+	TextButton.BackgroundTransparency = 1
+	TextButton.Text = ""
+	TextButton.Parent = Frame
+
+	local u596 = false
+
+	TextButton.MouseEnter:Connect(v583)
+	TextButton.MouseLeave:Connect(function()
+		local value6 = t2.value6
+		local v598 = Frame
+		local tweenInfo = TweenInfo.new(0.2)
+		local t36 = {
+			BackgroundColor3 = Color3.fromRGB(20, 22, 24)
+		}
+
+		value6.Create(value6, v598, tweenInfo, t36):Play()
+		t2.value6:Create(UIStroke, TweenInfo.new(0.2), {
+			Color = Color3.fromRGB(42, 45, 50)
+		}):Play()
+		t2.value6:Create(Frame3, TweenInfo.new(0.2), {
+			BackgroundColor3 = Color3.fromRGB(30, 33, 38)
+		}):Play()
+
+		local value62 = t2.value6
+		local v602 = TextLabel3
+		local tweenInfo2 = TweenInfo.new(0.2)
+		local v604 = p53
+
+		value62.Create(value62, v602, tweenInfo2, {
+			TextColor3 = v604.AccentColor
+		}):Play()
+	end)
+
+	local function v605()
+		if p53.Callback then
+			p53.Callback()
+		end
+
+		if u596 then
+			return
+		end
+
+		u596 = true
+		TextLabel3.Text = "Copied"
+
+		local function v606()
+			TextLabel3.Text = p53.ActionText
+			u596 = false
+		end
+
+		task.delay(1.5, v606)
+	end
+
+	TextButton.Activated:Connect(v605)
+
+	return Frame
+end
+color38({
+	Title = "Discord Server",
+	Subtitle = "Updates & Support",
+	ActionText = "Copy Link",
+	AccentColor = Color3.fromRGB(88, 101, 242),
+	Icon = value2.Discord,
+	Callback = function()
+		if setclipboard then
+			setclipboard("https://discord.gg/gVW8EnNM94")
+
+			return
+		end
+
+		if not toclipboard then
+			return
+		end
+
+		toclipboard("https://discord.gg/gVW8EnNM94")
+	end
+})
+color38({
+	Title = "YouTube Channel",
+	Subtitle = "Videos & Showcases",
+	ActionText = "Copy Link",
+	AccentColor = Color3.fromRGB(255, 75, 75),
+	Icon = value2.YouTube,
+	Callback = function()
+		if setclipboard then
+			setclipboard("https://www.youtube.com/@Sosiskomras/videos")
+
+			return
+		end
+
+		if not toclipboard then
+			return
+		end
+
+		toclipboard("https://www.youtube.com/@Sosiskomras/videos")
+	end
+})
+color310.Set(color310, "Theme")
+t2.value55 = "SosiskomrasHub/Theme.json"
+t2.value56 = false
+t2.value57 = Random.new(unpack_({ math.floor((os.clock() + tick()) * 100000) }))
+color38 = Color3.fromRGB(0, 255, 200)
+color37 = Color3.fromRGB
+t1.value17 = 0
+color38 = {
+	Default = color38,
+	["Crimson Red"] = color37(255, 55, 85),
+	["Royal Purple"] = Color3.fromRGB(170, 85, 255),
+	["Electric Blue"] = Color3.fromRGB(0, 170, 255),
+	["Sunset Orange"] = Color3.fromRGB(255, 138, t1.value17),
+	["Emerald Green"] = Color3.fromRGB(16, 215, 130),
+	["Sakura Pink"] = Color3.fromRGB(255, 105, 180),
+	["Cyber Gold"] = Color3.fromRGB(255, 215, 0),
+	["Amethyst Indigo"] = Color3.fromRGB(232, 121, 249),
+	Custom = Color3.fromRGB(245, 245, 250)
+}
+t1.value17 = "EffectTime"
+t2.value58 = color38
+t1.value17 = {}
+t2.value59 = { "Default", "Rainbow", "Wave" }
+t2.value60 = {
+	BasePrimary = t2.value58.Default,
+	Primary = t2.value58.Default,
+	CurrentPreset = "Default",
+	EffectMode = "Default",
+	EffectSpeed = 25,
+	EffectTime = 0
+}
+
+function t2.value61(p54)
+	local v607, v608, v609 = p54:ToHSV()
+	local v610 = math.clamp(v608 ^ 0.75 * 0.625, 0, 1)
+	local v611 = 0.08 + v609 * 0.11
+	local v612 = math.clamp(v611, 0.08, 0.22)
+
+	return Color3.fromHSV(v607, v610, v612)
+end
+
+t2.value62 = nil
+t2.value63 = nil
+t2.value64 = nil
+t2.value65 = nil
+t2.value66 = nil
+t2.value67 = {
+	BlockTitles = {},
+	SubTabBars = {},
+	SubTabButtons = {},
+	Buttons = {},
+	Toggles = {},
+	DropdownItems = {},
+	SliderFills = t1.value17,
+	Inputs = {},
+	PillDots = {},
+	ServerCards = {},
+	Seen = {}
+}
+t1.value17 = "HeaderHideTick"
+t2.value68 = {
+	HeaderHide = false,
+	HeaderHideTick = 0,
+	MiniWidget = false,
+	MiniWidgetTick = 0,
+	SidebarBtn = nil,
+	SidebarTick = {}
+}
+t2.value14.MouseEnter:Connect(function()
+	t2.value68.HeaderHide = true
+	t2.value68.HeaderHideTick = tick()
+end)
+t2.value14.MouseLeave:Connect(function()
+	t2.value68.HeaderHide = false
+	t2.value68.HeaderHideTick = tick()
+end)
+
+function t1.value17()
+	t2.value68.MiniWidget = true
+	t2.value68.MiniWidgetTick = tick()
+end
+
+color39.MouseEnter:Connect(t1.value17)
+
+function t1.value17()
+	t2.value68.MiniWidget = false
+	t2.value68.MiniWidgetTick = tick()
+end
+
+color39.MouseLeave:Connect(t1.value17)
+color39 = ipairs
+color38 = t2.value18
+color37 = function(p55)
+	t2.value34 = t2.value34 + 1
+
+	local v613 = p55 or {}
+	local Text = v613.Text or "Color Picker"
+	local Callback = v613.Callback or function() end
+	local Default = v613.Default or t2.value12.CyanAccent
+	local u617, u618, u619 = Default:ToHSV()
+	local n6 = 0.5
+	local v621
+
+	if u618 < 1 then
+		v621 = u619 == 1
+	else
+		v621 = false
+	end
+
+	if v621 then
+		n6 = u618 * 0.5
+	elseif u619 < 1 then
+		n6 = 0.5 + (1 - u619) * 0.5
+	end
+
+	local u622 = false
+	local u623 = false
+	local u624 = false
+	local Frame = Instance.new("Frame")
+
+	Frame.Size = UDim2.new(1, 0, 0, 34)
+	Frame.BackgroundTransparency = 1
+	Frame.ClipsDescendants = true
+	Frame.LayoutOrder = t2.value34
+
+	local value29
+
+	if t2.value29 then
+		value29 = t2.value29
+	elseif t2.value31 then
+		value29 = t2.value31
+	else
+		value29 = t2.value27 and t2.value27.content or nil
+	end
+
+	Frame.Parent = value29
+
+	local Frame2 = Instance.new("Frame")
+
+	Frame2.Size = UDim2.new(1, 0, 0, 34)
+	Frame2.BackgroundColor3 = t2.value12.SteelGray
+	Frame2.BorderSizePixel = 0
+	Frame2.Parent = Frame
+
+	local UICorner = Instance.new("UICorner")
+
+	UICorner.CornerRadius = UDim.new(0, 8)
+	UICorner.Parent = Frame2
+
+	local TextLabel = Instance.new("TextLabel")
+
+	TextLabel.Size = UDim2.new(1, -100, 0, 34)
+	TextLabel.Position = UDim2.new(0, 12, 0, 0)
+	TextLabel.BackgroundTransparency = 1
+	TextLabel.Text = Text
+	TextLabel.TextColor3 = t2.value12.White
+	TextLabel.FontFace = t2.value1.SemiBold
+	TextLabel.TextSize = 14
+	TextLabel.TextXAlignment = Enum.TextXAlignment.Left
+	TextLabel.Parent = Frame2
+
+	local Frame3 = Instance.new("Frame")
+
+	Frame3.Size = UDim2.new(0, 22, 0, 22)
+	Frame3.Position = UDim2.new(1, -30, 0.5, -11)
+	Frame3.BackgroundColor3 = Default
+	Frame3.BorderSizePixel = 0
+	Frame3.Parent = Frame2
+
+	local UICorner2 = Instance.new("UICorner")
+
+	UICorner2.CornerRadius = UDim.new(0, 4)
+	UICorner2.Parent = Frame3
+
+	local TextBox = Instance.new("TextBox")
+
+	TextBox.Size = UDim2.new(0, 60, 0, 22)
+	TextBox.Position = UDim2.new(1, -95, 0.5, -11)
+	TextBox.BackgroundColor3 = t2.value12.DarkSlate
+	TextBox.TextColor3 = t2.value12.Silver
+	TextBox.FontFace = t2.value1.SemiBold
+	TextBox.TextSize = 12
+	TextBox.Text = "#" .. Default:ToHex():upper()
+	TextBox.ClearTextOnFocus = false
+	TextBox.Parent = Frame2
+
+	local UICorner3 = Instance.new("UICorner")
+
+	UICorner3.CornerRadius = UDim.new(0, 4)
+	UICorner3.Parent = TextBox
+
+	local TextButton = Instance.new("TextButton")
+
+	TextButton.Size = UDim2.new(1, 0, 1, 0)
+	TextButton.BackgroundTransparency = 1
+	TextButton.Text = ""
+	TextButton.Parent = Frame2
+
+	local Frame4 = Instance.new("Frame")
+
+	Frame4.Size = UDim2.new(1, 0, 0, 70)
+	Frame4.Position = UDim2.new(0, 0, 0, 34)
+	Frame4.BackgroundTransparency = 1
+	Frame4.Parent = Frame
+
+	local Frame5 = Instance.new("Frame")
+
+	Frame5.Size = UDim2.new(1, -24, 0, 20)
+	Frame5.Position = UDim2.new(0, 12, 0, 10)
+	Frame5.BackgroundColor3 = Color3.new(1, 1, 1)
+	Frame5.BorderSizePixel = 0
+	Frame5.Parent = Frame4
+
+	local UICorner4 = Instance.new("UICorner")
+
+	UICorner4.CornerRadius = UDim.new(0, 4)
+	UICorner4.Parent = Frame5
+
+	local UIGradient = Instance.new("UIGradient")
+
+	UIGradient.Color = ColorSequence.new({
+		ColorSequenceKeypoint.new(0, Color3.fromRGB(255, 0, 0)),
+		ColorSequenceKeypoint.new(0.167, Color3.fromRGB(255, 255, 0)),
+		ColorSequenceKeypoint.new(0.333, Color3.fromRGB(0, 255, 0)),
+		ColorSequenceKeypoint.new(0.5, Color3.fromRGB(0, 255, 255)),
+		ColorSequenceKeypoint.new(0.667, Color3.fromRGB(0, 0, 255)),
+		ColorSequenceKeypoint.new(0.833, Color3.fromRGB(255, 0, 255)),
+		ColorSequenceKeypoint.new(1, Color3.fromRGB(255, 0, 0))
+	})
+	UIGradient.Parent = Frame5
+
+	local Frame6 = Instance.new("Frame")
+
+	Frame6.Size = UDim2.new(0, 10, 1, 4)
+	Frame6.AnchorPoint = Vector2.new(0.5, 0.5)
+	Frame6.Position = UDim2.new(u617, 0, 0.5, 0)
+	Frame6.BackgroundColor3 = t2.value12.White
+	Frame6.Parent = Frame5
+
+	local UICorner5 = Instance.new("UICorner")
+
+	UICorner5.CornerRadius = UDim.new(0, 2)
+	UICorner5.Parent = Frame6
+
+	local UIStroke = Instance.new("UIStroke")
+
+	UIStroke.Color = t2.value12.Black
+	UIStroke.Parent = Frame6
+
+	local Frame7 = Instance.new("Frame")
+
+	Frame7.Size = UDim2.new(1, -24, 0, 20)
+	Frame7.Position = UDim2.new(0, 12, 0, 40)
+	Frame7.BackgroundColor3 = Color3.new(1, 1, 1)
+	Frame7.BorderSizePixel = 0
+	Frame7.Parent = Frame4
+
+	local UICorner6 = Instance.new("UICorner")
+
+	UICorner6.CornerRadius = UDim.new(0, 4)
+	UICorner6.Parent = Frame7
+
+	local UIGradient2 = Instance.new("UIGradient")
+
+	UIGradient2.Parent = Frame7
+
+	local Frame8 = Instance.new("Frame")
+
+	Frame8.Size = UDim2.new(0, 10, 1, 4)
+	Frame8.AnchorPoint = Vector2.new(0.5, 0.5)
+	Frame8.Position = UDim2.new(n6, 0, 0.5, 0)
+	Frame8.BackgroundColor3 = t2.value12.White
+	Frame8.Parent = Frame7
+
+	local UICorner7 = Instance.new("UICorner")
+
+	UICorner7.CornerRadius = UDim.new(0, 2)
+	UICorner7.Parent = Frame8
+
+	local UIStroke2 = Instance.new("UIStroke")
+
+	UIStroke2.Color = t2.value12.Black
+	UIStroke2.Parent = Frame8
+
+	local function v648(p56, p57)
+		if p57 then
+			if n6 <= 0.5 then
+				u618 = n6 * 2
+				u619 = 1
+			else
+				u618 = 1
+				u619 = 1 - (n6 - 0.5) * 2
+			end
+
+			Default = Color3.fromHSV(u617, u618, u619)
+		else
+			local v649, v650, v651 = Default:ToHSV()
+
+			u617 = v649
+			u618 = v650
+			u619 = v651
+		end
+
+		Frame3.BackgroundColor3 = Default
+		Frame6.Position = UDim2.new(u617, 0, 0.5, 0)
+		Frame8.Position = UDim2.new(n6, 0, 0.5, 0)
+		UIGradient2.Color = ColorSequence.new({ ColorSequenceKeypoint.new(0, Color3.new(1, 1, 1)), ColorSequenceKeypoint.new(0.5, Color3.fromHSV(u617, 1, 1)), ColorSequenceKeypoint.new(1, Color3.new(0, 0, 0)) })
+
+		if p56 then
+			TextBox.Text = "#" .. Default:ToHex():upper()
+		end
+
+		if not p57 then
+			return
+		end
+
+		Callback(Default)
+	end
+	local function v652(p58, p59)
+		local v653
+
+		if p59 then
+			v653 = Frame5
+		else
+			v653 = p59
+		end
+
+		local v654 = v653 or Frame7
+		local v655 = (p58.Position.X - v654.AbsolutePosition.X) / v654.AbsoluteSize.X
+		local v656 = math.clamp(v655, 0, 1)
+
+		if p59 then
+			u617 = v656
+		else
+			n6 = v656
+		end
+
+		v648(true, true)
+	end
+	local function v657()
+		u622 = not u622
+		t2.value6:Create(Frame, TweenInfo.new(0.2, Enum.EasingStyle.Quad), {
+			Size = UDim2.new(1, 0, 0, u622 and 104 or 34)
+		}):Play()
+	end
+
+	TextButton.MouseButton1Click:Connect(v657)
+	TextBox.FocusLost:Connect(function()
+		local function v658()
+			return Color3.fromHex(TextBox.Text)
+		end
+
+		local t37 = { pcall(v658) }
+		local v660 = t37[2]
+
+		if t37[1] then
+			Default = v660
+
+			local v661, v662, v663 = v660:ToHSV()
+
+			u617 = v661
+			u618 = v662
+			u619 = v663
+
+			local v664
+
+			if u618 < 1 then
+				v664 = u619 == 1
+			else
+				v664 = false
+			end
+
+			if v664 then
+				n6 = u618 * 0.5
+			elseif u619 < 1 then
+				n6 = 0.5 + (1 - u619) * 0.5
+			else
+				n6 = 0.5
+			end
+
+			v648(false, false)
+			Callback(Default)
+		else
+			TextBox.Text = "#" .. Default:ToHex():upper()
+		end
+	end)
+	Frame5.InputBegan:Connect(function(input)
+		if not (input.UserInputType == Enum.UserInputType.MouseButton1 and true or input.UserInputType == Enum.UserInputType.Touch) then
+			return
+		end
+
+		u623 = true
+		v652(input, true)
+	end)
+	Frame7.InputBegan:Connect(function(input)
+		if not (input.UserInputType == Enum.UserInputType.MouseButton1 and true or input.UserInputType == Enum.UserInputType.Touch) then
+			return
+		end
+
+		u624 = true
+		v652(input, false)
+	end)
+	t2.value5.InputEnded:Connect(function(input)
+		if not (input.UserInputType == Enum.UserInputType.MouseButton1 and true or input.UserInputType == Enum.UserInputType.Touch) then
+			return
+		end
+
+		u623 = false
+		u624 = false
+	end)
+	t2.value5.InputChanged:Connect(function(input)
+		if not (input.UserInputType == Enum.UserInputType.MouseMovement and true or input.UserInputType == Enum.UserInputType.Touch) then
+			return
+		end
+
+		if u623 then
+			v652(input, true)
+
+			return
+		end
+
+		if not u624 then
+			return
+		end
+
+		v652(input, false)
+	end)
+	v648(true, false)
+
+	local t38 = {
+		Get = function(_)
+			return Default
+		end,
+		Set = function(_, p60, p61)
+			Default = p60
+
+			local v666, v667, v668 = p60.ToHSV(p60)
+
+			u617 = v666
+			u618 = v667
+			u619 = v668
+
+			local v669
+
+			if u618 < 1 then
+				v669 = u619 == 1
+			else
+				v669 = false
+			end
+
+			if v669 then
+				n6 = u618 * 0.5
+			elseif u619 < 1 then
+				n6 = 0.5 + (1 - u619) * 0.5
+			else
+				n6 = 0.5
+			end
+
+			v648(true, false)
+
+			if p61 then
+				return
+			end
+
+			Callback(Default)
+		end
+	}
+
+	v45("ColorPicker", Text, t38)
+
+	return t38
+end
+color36 = {
+	"Default",
+	"Crimson Red",
+	"Royal Purple",
+	"Electric Blue",
+	"Sunset Orange",
+	"Emerald Green",
+	"Sakura Pink",
+	"Cyber Gold",
+	"Amethyst Indigo",
+	"Custom"
+}
+color35 = function()
+	local t39 = {
+		value1 = {},
+		value2 = {},
+		value3 = false,
+		value4 = "Enabled",
+		value5 = 1,
+		value6 = {},
+		value7 = false,
+		value8 = nil
+	}
+	local t40 = {
+		value1 = {
+			Enabled = t39.value7,
+			PlayerList = t39.value1,
+			CurrentIndex = t39.value5,
+			TargetPlayer = t39.value8,
+			HighlightTarget = t39.value3,
+			ShowSelfMarker = false,
+			Connections = t39.value6,
+			Instances = t39.value2
+		},
+		value2 = nil,
+		value3 = nil,
+		value4 = {}
+	}
+
+	function t40.value5(p62)
+		if p62 then
+			local v672 = math.abs(p62)
+
+			if v672 >= 1000000000000 then
+				local v673 = string.format("%.1fT", p62 / 1000000000000)
+
+				return v673.gsub(v673, "%.0T", "T")
+			elseif v672 >= 1000000000 then
+				local v674 = string.format("%.1fB", p62 / 1000000000)
+
+				return v674.gsub(v674, "%.0B", "B")
+			elseif v672 >= 1000000 then
+				local v675 = string.format("%.1fM", p62 / 1000000)
+
+				return v675.gsub(v675, "%.0M", "M")
+			elseif v672 >= 1000 then
+				local v676 = string.format("%.1fK", p62 / 1000)
+
+				return v676.gsub(v676, "%.0K", "K")
+			else
+				return tostring(math.floor(p62))
+			end
+		else
+			return "0"
+		end
+	end
+	function t40.value6(p63)
+		t40.value1.PlayerList = {}
+
+		local value4 = {}
+
+		t40.value4 = value4
+
+		local ipairs_ = ipairs
+		local value22 = t2.value2
+		local t41 = {}
+
+		for _, player in ipairs_(value22.GetPlayers(value22)) do
+			if player ~= t2.value3 then
+				local PlayerList = t40.value1.PlayerList
+
+				table.insert(PlayerList, player)
+
+				local DisplayName = player.DisplayName or player.Name
+
+				t40.value4[DisplayName] = player
+				table.insert(t41, DisplayName)
+			end
+		end
+
+		table.sort(t40.value1.PlayerList, function(p64, p65)
+			return p64.Name:lower() < p65.Name:lower()
+		end)
+		table.sort(t41, function(p66, p67)
+			return p66:lower() < p67:lower()
+		end)
+
+		if #t41 == 0 then
+			table.insert(t41, "None")
+		end
+
+		if #t40.value1.PlayerList == 0 then
+			t40.value1.TargetPlayer = nil
+			t40.value1.CurrentIndex = 1
+
+			if t40.value2 then
+				t40.value2:Clear()
+				t40.value2:Add(t41)
+				t40.value2:Set("None")
+			end
+
+			local Enabled = t40.value1.Enabled
+
+			if Enabled then
+				Enabled = t40.value3
+			end
+
+			if not Enabled then
+				return
+			end
+
+			t40.value3:Set(false)
+		else
+			if p63 then
+				p63 = t40.value1.TargetPlayer
+			end
+
+			if p63 then
+				local v686 = table.find(t40.value1.PlayerList, t40.value1.TargetPlayer)
+
+				if v686 then
+					t40.value1.CurrentIndex = v686
+				else
+					local value1 = t40.value1
+					local CurrentIndex = t40.value1.CurrentIndex
+					local v689 = #t40.value1.PlayerList
+
+					value1.CurrentIndex = math.clamp(CurrentIndex, 1, v689)
+					t40.value1.TargetPlayer = t40.value1.PlayerList[t40.value1.CurrentIndex]
+				end
+			else
+				local value1 = t40.value1
+				local CurrentIndex = t40.value1.CurrentIndex
+				local v692 = #t40.value1.PlayerList
+
+				value1.CurrentIndex = math.clamp(CurrentIndex, 1, v692)
+				t40.value1.TargetPlayer = t40.value1.PlayerList[t40.value1.CurrentIndex]
+			end
+
+			local TargetPlayer = t40.value1.TargetPlayer
+
+			if TargetPlayer then
+				TargetPlayer = t40.value1.TargetPlayer.DisplayName or t40.value1.TargetPlayer.Name
+			end
+
+			local v694 = TargetPlayer or "None"
+
+			if not t40.value2 then
+				return
+			end
+
+			t40.value2:Clear()
+			t40.value2:Add(t41)
+			t40.value2:Set(v694)
+		end
+	end
+
+	local function v695(p68)
+		if #t40.value1.PlayerList == 0 then
+			t40.value6(false)
+
+			return
+		end
+
+		local v696 = #t40.value1.PlayerList
+		local CurrentIndex = t40.value1.CurrentIndex
+
+		t40.value1.CurrentIndex = (CurrentIndex - 1 + p68) % v696 + 1
+		t40.value1.TargetPlayer = t40.value1.PlayerList[t40.value1.CurrentIndex]
+
+		local value22 = t40.value2
+
+		if value22 then
+			value22 = t40.value1.TargetPlayer
+		end
+
+		if not value22 then
+			return
+		end
+
+		t40.value2:Set(t40.value1.TargetPlayer.DisplayName or t40.value1.TargetPlayer.Name, true)
+	end
+
+	t39.value3 = t2.value4:FindFirstChild("SpectateHudGui")
+
+	if t39.value3 then
+		t39.value3:Destroy()
+	end
+
+	t39.value9 = Instance.new("ScreenGui")
+	t39.value9.Name = "SpectateHudGui"
+	t39.value9.ResetOnSpawn = false
+	t39.value9.IgnoreGuiInset = true
+	t39.value9.DisplayOrder = 1600000
+	t39.value9.Parent = t2.value4
+	t40.value1.Instances.SpectateGui = t39.value9
+	t39.value4 = Instance.new("Highlight")
+	t40.value7 = t39.value4
+	t40.value7.Name = "SpectateTargetHighlight"
+	t40.value7.FillColor = Color3.fromRGB(255, 255, 255)
+	t40.value7.FillTransparency = 0.85
+	t40.value7.OutlineColor = Color3.fromRGB(255, 255, 255)
+	t40.value7.OutlineTransparency = 0
+	t40.value7.DepthMode = Enum.HighlightDepthMode.AlwaysOnTop
+	t40.value7.Enabled = false
+	t40.value7.Parent = t39.value9
+	t39.value4 = Instance.new("Highlight")
+	t40.value8 = t39.value4
+	t40.value8.Name = "SpectateSelfHighlight"
+	t40.value8.FillColor = Color3.fromRGB(40, 215, 115)
+	t40.value8.FillTransparency = 0.78
+	t40.value8.OutlineColor = Color3.fromRGB(40, 215, 115)
+	t40.value8.OutlineTransparency = 0
+	t40.value8.DepthMode = Enum.HighlightDepthMode.AlwaysOnTop
+	t40.value8.Enabled = false
+	t40.value8.Parent = t39.value9
+	t39.value4 = Instance.new("BillboardGui")
+	t40.value9 = t39.value4
+	t40.value9.Name = "SpectateSelfMarker"
+	t40.value9.Size = UDim2.new(0, 120, 0, 26)
+	t40.value9.StudsOffset = Vector3.new(0, 3.2, 0)
+	t40.value9.AlwaysOnTop = true
+	t40.value9.Enabled = false
+	t40.value9.Parent = t39.value9
+
+	local Frame = Instance.new("Frame")
+
+	Frame.Size = UDim2.fromScale(1, 1)
+	Frame.BackgroundColor3 = Color3.fromRGB(16, 17, 20)
+	Frame.BackgroundTransparency = 0.1
+	Frame.BorderSizePixel = 0
+	Frame.Parent = t40.value9
+
+	local UICorner = Instance.new("UICorner")
+
+	UICorner.CornerRadius = UDim.new(0.5, 0)
+	UICorner.Parent = Frame
+	t39.value2 = Instance.new("UIStroke")
+	t39.value2.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+	t39.value2.Color = Color3.fromRGB(40, 215, 115)
+	t39.value2.Thickness = 1.4
+	t39.value2.Parent = Frame
+	t39.value4 = Instance.new("TextLabel")
+	t40.value10 = t39.value4
+	t40.value10.Size = UDim2.fromScale(1, 1)
+	t40.value10.BackgroundTransparency = 1
+	t40.value10.Text = "YOU"
+	t40.value10.TextColor3 = Color3.fromRGB(40, 215, 115)
+	t40.value10.FontFace = t2.value1.ExtraBold
+	t40.value10.TextSize = 11
+	t40.value10.Parent = Frame
+
+	function t40.value11()
+		t40.value7.Enabled = false
+		t40.value7.Adornee = nil
+		t40.value8.Enabled = false
+		t40.value8.Adornee = nil
+		t40.value9.Enabled = false
+		t40.value9.Adornee = nil
+	end
+
+	t39.value4 = Instance.new("Frame")
+	t40.value12 = t39.value4
+	t40.value12.Size = UDim2.new(0, 620, 0, 120)
+	t40.value12.AnchorPoint = Vector2.new(0.5, 1)
+	t40.value12.Position = UDim2.new(0.5, 0, 1, 160)
+	t40.value12.BackgroundTransparency = 1
+	t40.value12.Visible = false
+	t40.value12.Parent = t39.value9
+	t39.value4 = Instance.new("Frame")
+
+	local UDim2_ = UDim2
+	local value4 = t39.value4
+
+	value4.Size = UDim2_.new(0, 196, 0, 28)
+	value4.AnchorPoint = Vector2.new(0.5, 0)
+	value4.Position = UDim2.new(0.5, 0, 0, 0)
+	value4.BackgroundColor3 = Color3.fromRGB(16, 17, 20)
+	value4.BackgroundTransparency = 0.08
+	value4.BorderSizePixel = 0
+	value4.ZIndex = 5
+	value4.Parent = t40.value12
+
+	local UICorner2 = Instance.new("UICorner")
+
+	UICorner2.CornerRadius = UDim.new(0.5, 0)
+	UICorner2.Parent = value4
+
+	local UIStroke = Instance.new("UIStroke")
+
+	UIStroke.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+	UIStroke.Color = Color3.fromRGB(48, 54, 65)
+	UIStroke.Thickness = 1.4
+	UIStroke.Parent = value4
+	t39.value4 = Instance.new("UIListLayout")
+
+	local Enum_ = Enum
+	local value42 = t39.value4
+
+	value42.FillDirection = Enum_.FillDirection.Horizontal
+	value42.HorizontalAlignment = Enum.HorizontalAlignment.Center
+	value42.VerticalAlignment = Enum.VerticalAlignment.Center
+	value42.Padding = UDim.new(0, 8)
+	value42.Parent = value4
+
+	local Frame2 = Instance.new("Frame")
+
+	Frame2.Size = UDim2.new(0, 8, 0, 8)
+	Frame2.BackgroundColor3 = Color3.fromRGB(235, 50, 50)
+	Frame2.BorderSizePixel = 0
+	Frame2.ZIndex = 6
+	Frame2.Parent = value4
+
+	local UICorner3 = Instance.new("UICorner")
+
+	UICorner3.CornerRadius = UDim.new(1, 0)
+	UICorner3.Parent = Frame2
+	t39.value4 = Instance.new("TextLabel")
+	t40.value13 = t39.value4
+	t40.value13.Size = UDim2.new(0, 0, 1, 0)
+	t40.value13.AutomaticSize = Enum.AutomaticSize.X
+	t40.value13.BackgroundTransparency = 1
+	t40.value13.Text = "SPECTATING (1/1)"
+	t40.value13.TextColor3 = Color3.fromRGB(255, 255, 255)
+	t40.value13.FontFace = t2.value1.ExtraBold
+	t40.value13.TextSize = 12
+	t40.value13.ZIndex = 6
+	t40.value13.Parent = value4
+	t39.value4 = Instance.new("Frame")
+
+	local UDim2_2 = UDim2
+	local value43 = t39.value4
+
+	value43.Size = UDim2_2.new(0, 400, 0, 84)
+	value43.AnchorPoint = Vector2.new(0.5, 1)
+	value43.Position = UDim2.new(0.5, 0, 1, 0)
+	value43.BackgroundColor3 = Color3.fromRGB(24, 27, 31)
+	value43.BackgroundTransparency = 0.06
+	value43.BorderSizePixel = 0
+	value43.ZIndex = 2
+	value43.Parent = t40.value12
+
+	local UICorner4 = Instance.new("UICorner")
+
+	UICorner4.CornerRadius = UDim.new(0, 14)
+	UICorner4.Parent = value43
+	t39.value4 = Instance.new("UIStroke")
+
+	local Enum_2 = Enum
+	local value44 = t39.value4
+
+	value44.ApplyStrokeMode = Enum_2.ApplyStrokeMode.Border
+	value44.Color = Color3.fromRGB(48, 54, 65)
+	value44.Thickness = 1.6
+	value44.Parent = value43
+	t39.value4 = Instance.new("TextLabel")
+	t40.value14 = t39.value4
+	t40.value14.Size = UDim2.new(1, -120, 0, 20)
+	t40.value14.Position = UDim2.new(0, 24, 0, 12)
+	t40.value14.BackgroundTransparency = 1
+	t40.value14.Text = "Player"
+	t40.value14.TextColor3 = Color3.fromRGB(255, 255, 255)
+	t40.value14.FontFace = t2.value1.ExtraBold
+	t40.value14.TextSize = 17
+	t40.value14.TextXAlignment = Enum.TextXAlignment.Left
+	t40.value14.TextTruncate = Enum.TextTruncate.AtEnd
+	t40.value14.ZIndex = 3
+	t40.value14.Parent = value43
+	t39.value4 = Instance.new("TextLabel")
+	t40.value15 = t39.value4
+	t40.value15.Size = UDim2.new(1, -120, 0, 16)
+	t40.value15.Position = UDim2.new(0, 24, 0, 32)
+	t40.value15.BackgroundTransparency = 1
+	t40.value15.Text = "0 m"
+	t40.value15.TextColor3 = Color3.fromRGB(155, 165, 170)
+	t40.value15.FontFace = t2.value1.SemiBold
+	t40.value15.TextSize = 13
+	t40.value15.TextXAlignment = Enum.TextXAlignment.Left
+	t40.value15.TextTruncate = Enum.TextTruncate.AtEnd
+	t40.value15.ZIndex = 3
+	t40.value15.Parent = value43
+	t39.value10 = Instance.new("Frame")
+	t39.value10.Size = UDim2.new(1, -120, 0, 14)
+	t39.value10.Position = UDim2.new(0, 24, 0, 56)
+	t39.value10.BackgroundColor3 = Color3.fromRGB(16, 17, 20)
+	t39.value10.BorderSizePixel = 0
+	t39.value10.ClipsDescendants = true
+	t39.value10.ZIndex = 3
+	t39.value10.Parent = value43
+
+	local value10 = t39.value10
+	local UICorner5 = Instance.new("UICorner")
+
+	UICorner5.CornerRadius = UDim.new(0, 6)
+	UICorner5.Parent = value10
+	t39.value4 = Instance.new("Frame")
+	t40.value16 = t39.value4
+	t40.value16.Size = UDim2.new(1, 0, 1, 0)
+	t40.value16.BackgroundColor3 = Color3.fromRGB(40, 215, 115)
+	t40.value16.BorderSizePixel = 0
+	t40.value16.ZIndex = 4
+	t40.value16.Parent = t39.value10
+
+	local value16 = t40.value16
+	local UICorner6 = Instance.new("UICorner")
+
+	UICorner6.CornerRadius = UDim.new(0, 6)
+	UICorner6.Parent = value16
+	t39.value4 = Instance.new("TextLabel")
+	t40.value17 = t39.value4
+	t40.value17.Size = UDim2.fromScale(1, 1)
+	t40.value17.BackgroundTransparency = 1
+	t40.value17.Text = "100 / 100 HP"
+	t40.value17.TextColor3 = Color3.fromRGB(255, 255, 255)
+	t40.value17.FontFace = t2.value1.ExtraBold
+	t40.value17.TextSize = 10
+	t40.value17.ZIndex = 5
+	t40.value17.Parent = t39.value10
+	t39.value4 = Instance.new("Frame")
+	t40.value18 = t39.value4
+	t40.value18.Size = UDim2.new(0, 64, 0, 58)
+	t40.value18.AnchorPoint = Vector2.new(1, 0.5)
+	t40.value18.Position = UDim2.new(1, -16, 0.5, 0)
+	t40.value18.BackgroundTransparency = 1
+	t39.value4 = "ZIndex"
+	t39.value11 = { "None" }
+	t40.value18.ZIndex = 3
+	t40.value18.Parent = value43
+
+	local function v718(p69, p70, p71, p72)
+		local Frame3 = Instance.new("Frame")
+
+		Frame3.Size = UDim2.new(1, 0, 0, 26)
+		Frame3.Position = UDim2.new(0, 0, 0, p70)
+		Frame3.BackgroundColor3 = p71 and Color3.fromRGB(55, 25, 30) or Color3.fromRGB(33, 37, 44)
+		Frame3.BorderSizePixel = 0
+		Frame3.ZIndex = 4
+		Frame3.Parent = t40.value18
+
+		local UICorner7 = Instance.new("UICorner")
+
+		UICorner7.CornerRadius = UDim.new(0, 6)
+		UICorner7.Parent = Frame3
+
+		local UIStroke2 = Instance.new("UIStroke")
+
+		UIStroke2.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+
+		local color313
+
+		if p71 then
+			color313 = Color3.fromRGB(180, 55, 70)
+		else
+			color313 = p71
+		end
+
+		UIStroke2.Color = color313 or Color3.fromRGB(68, 76, 88)
+		UIStroke2.Thickness = 1.2
+		UIStroke2.Parent = Frame3
+
+		local TextLabel = Instance.new("TextLabel")
+
+		TextLabel.Size = UDim2.fromScale(1, 1)
+		TextLabel.BackgroundTransparency = 1
+		TextLabel.Text = p69
+
+		local color314
+
+		if p71 then
+			color314 = Color3.fromRGB(255, 110, 125)
+		else
+			color314 = p71
+		end
+
+		TextLabel.TextColor3 = color314 or Color3.fromRGB(220, 230, 230)
+		TextLabel.FontFace = t2.value1.ExtraBold
+		TextLabel.TextSize = 11
+		TextLabel.ZIndex = 5
+		TextLabel.Parent = Frame3
+
+		local TextButton = Instance.new("TextButton")
+
+		TextButton.Size = UDim2.fromScale(1, 1)
+		TextButton.BackgroundTransparency = 1
+		TextButton.Text = ""
+		TextButton.ZIndex = 6
+
+		local function v726()
+			local value6 = t2.value6
+			local v728 = Frame3
+			local tweenInfo = TweenInfo.new(0.15)
+			local color315 = p71
+
+			if color315 then
+				color315 = Color3.fromRGB(190, 45, 65)
+			end
+
+			value6:Create(v728, tweenInfo, {
+				BackgroundColor3 = color315 or Color3.fromRGB(46, 53, 64)
+			}):Play()
+
+			local value62 = t2.value6
+			local v732 = TextLabel
+			local tweenInfo2 = TweenInfo.new(0.15)
+			local t42 = {
+				TextColor3 = Color3.fromRGB(255, 255, 255)
+			}
+
+			value62.Create(value62, v732, tweenInfo2, t42):Play()
+
+			if p71 then
+				return
+			end
+
+			local value63 = t2.value6
+			local v736 = UIStroke2
+
+			value63.Create(value63, v736, TweenInfo.new(0.15), {
+				Color = Color3.fromRGB(180, 190, 190)
+			}):Play()
+		end
+
+		TextButton.Parent = Frame3
+		TextButton.MouseEnter:Connect(v726)
+		TextButton.MouseLeave:Connect(function()
+			local value6 = t2.value6
+			local v738 = Frame3
+			local tweenInfo = TweenInfo.new(0.15)
+			local color315 = p71
+
+			if color315 then
+				color315 = Color3.fromRGB(55, 25, 30)
+			end
+
+			local color316 = color315 or Color3.fromRGB(33, 37, 44)
+
+			value6.Create(value6, v738, tweenInfo, {
+				BackgroundColor3 = color316
+			}):Play()
+
+			local value62 = t2.value6
+			local v743 = TextLabel
+			local tweenInfo2 = TweenInfo.new(0.15)
+			local color317 = p71
+
+			if color317 then
+				color317 = Color3.fromRGB(255, 110, 125)
+			end
+
+			value62:Create(v743, tweenInfo2, {
+				TextColor3 = color317 or Color3.fromRGB(220, 230, 230)
+			}):Play()
+
+			if p71 then
+				return
+			end
+
+			local value63 = t2.value6
+			local v747 = UIStroke2
+			local tweenInfo3 = TweenInfo.new(0.15)
+			local t43 = {
+				Color = Color3.fromRGB(68, 76, 88)
+			}
+
+			value63.Create(value63, v747, tweenInfo3, t43):Play()
+		end)
+		TextButton.MouseButton1Click:Connect(p72)
+	end
+
+	v718("TP", 0, false, function()
+		local Character = t2.value3.Character
+		local TargetPlayer = t40.value1.TargetPlayer
+
+		if TargetPlayer then
+			TargetPlayer = t40.value1.TargetPlayer.Character
+		end
+
+		if TargetPlayer then
+			TargetPlayer = TargetPlayer:FindFirstChild("HumanoidRootPart")
+		end
+
+		if not (Character and TargetPlayer) then
+			return
+		end
+
+		local HumanoidRootPart = Character:FindFirstChild("HumanoidRootPart")
+
+		if HumanoidRootPart then
+			HumanoidRootPart.AssemblyLinearVelocity = Vector3.zero
+			HumanoidRootPart.AssemblyAngularVelocity = Vector3.zero
+		end
+
+		Character:PivotTo(CFrame.new(TargetPlayer.Position + Vector3.new(0, 3, 3)))
+	end)
+	v718("EXIT", 32, true, function()
+		if not t40.value3 then
+			return
+		end
+
+		t40.value3:Set(false)
+	end)
+
+	local function v753(p73, p74)
+		local Frame3 = Instance.new("Frame")
+
+		Frame3.Size = UDim2.new(0, 88, 0, 96)
+
+		local vector2
+
+		if p73 then
+			vector2 = Vector2.new(0, 1)
+		else
+			vector2 = p73
+		end
+
+		Frame3.AnchorPoint = vector2 or Vector2.new(1, 1)
+
+		local uDim2
+
+		if p73 then
+			uDim2 = UDim2.new(0, 0, 1, 0)
+		else
+			uDim2 = p73
+		end
+
+		Frame3.Position = uDim2 or UDim2.new(1, 0, 1, 0)
+		Frame3.BackgroundColor3 = Color3.fromRGB(24, 27, 31)
+		Frame3.BackgroundTransparency = 0.06
+		Frame3.BorderSizePixel = 0
+		Frame3.ZIndex = 2
+		Frame3.Parent = t40.value12
+
+		local UICorner7 = Instance.new("UICorner")
+
+		UICorner7.CornerRadius = UDim.new(0, 14)
+		UICorner7.Parent = Frame3
+
+		local UIStroke2 = Instance.new("UIStroke")
+
+		UIStroke2.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+		UIStroke2.Color = Color3.fromRGB(48, 54, 65)
+		UIStroke2.Thickness = 1.6
+		UIStroke2.Parent = Frame3
+
+		local TextLabel = Instance.new("TextLabel")
+
+		TextLabel.Size = UDim2.new(1, 0, 0, 54)
+		TextLabel.Position = UDim2.new(0, 0, 0, 8)
+		TextLabel.BackgroundTransparency = 1
+		TextLabel.Text = p73 and "‹" or "›"
+		TextLabel.TextColor3 = Color3.fromRGB(255, 255, 255)
+		TextLabel.FontFace = t2.value1.ExtraBold
+		TextLabel.TextSize = 44
+		TextLabel.ZIndex = 3
+		TextLabel.Parent = Frame3
+
+		local TextLabel2 = Instance.new("TextLabel")
+
+		TextLabel2.Size = UDim2.new(1, 0, 0, 20)
+		TextLabel2.Position = UDim2.new(0, 0, 1, -26)
+		TextLabel2.BackgroundTransparency = 1
+		TextLabel2.Text = p73 and "PREV" or "NEXT"
+		TextLabel2.TextColor3 = Color3.fromRGB(155, 165, 170)
+		TextLabel2.FontFace = t2.value1.ExtraBold
+		TextLabel2.TextSize = 12
+		TextLabel2.ZIndex = 3
+		TextLabel2.Parent = Frame3
+
+		local TextButton = Instance.new("TextButton")
+
+		TextButton.Size = UDim2.fromScale(1, 1)
+		TextButton.BackgroundTransparency = 1
+		TextButton.Text = ""
+		TextButton.ZIndex = 5
+		TextButton.Parent = Frame3
+
+		local u762 = false
+
+		local function v763()
+			u762 = true
+			t2.value6:Create(Frame3, TweenInfo.new(0.18, Enum.EasingStyle.Quad), {
+				BackgroundColor3 = Color3.fromRGB(33, 37, 44),
+				Size = UDim2.new(0, 92, 0, 100)
+			}):Play()
+
+			local value6 = t2.value6
+			local v765 = UIStroke2
+			local tweenInfo = TweenInfo.new(0.18)
+			local Color3_2 = Color3
+
+			value6.Create(value6, v765, tweenInfo, {
+				Color = Color3_2.fromRGB(68, 76, 88)
+			}):Play()
+
+			local value62 = t2.value6
+			local v769 = TextLabel2
+			local tweenInfo2 = TweenInfo.new(0.18)
+
+			value62.Create(value62, v769, tweenInfo2, {
+				TextColor3 = Color3.fromRGB(255, 255, 255)
+			}):Play()
+		end
+
+		TextButton.MouseEnter:Connect(v763)
+
+		local function v771()
+			u762 = false
+
+			local value6 = t2.value6
+			local v773 = Frame3
+			local tweenInfo = TweenInfo.new(0.18, Enum.EasingStyle.Quad)
+			local t44 = {
+				BackgroundColor3 = Color3.fromRGB(24, 27, 31),
+				Size = UDim2.new(0, 88, 0, 96)
+			}
+
+			value6.Create(value6, v773, tweenInfo, t44):Play()
+			t2.value6:Create(UIStroke2, TweenInfo.new(0.18), {
+				Color = Color3.fromRGB(48, 54, 65)
+			}):Play()
+			t2.value6:Create(TextLabel2, TweenInfo.new(0.18), {
+				TextColor3 = Color3.fromRGB(155, 165, 170)
+			}):Play()
+		end
+
+		TextButton.MouseLeave:Connect(v771)
+
+		local function v776()
+			local value6 = t2.value6
+			local v778 = Frame3
+			local tweenInfo = TweenInfo.new(0.08)
+			local t45 = {
+				Size = UDim2.new(0, 84, 0, 92)
+			}
+
+			value6.Create(value6, v778, tweenInfo, t45):Play()
+		end
+
+		TextButton.MouseButton1Down:Connect(v776)
+		TextButton.MouseButton1Up:Connect(function()
+			local value6 = t2.value6
+			local v782 = Frame3
+			local tweenInfo = TweenInfo.new(0.12)
+			local uDim22 = u762
+
+			if not uDim22 then
+				value6:Create(v782, tweenInfo, {
+					Size = uDim22 or UDim2.new(0, 88, 0, 96)
+				}):Play()
+
+				return
+			end
+
+			uDim22 = UDim2.new(0, 92, 0, 100)
+			value6:Create(v782, tweenInfo, {
+				Size = uDim22 or UDim2.new(0, 88, 0, 96)
+			}):Play()
+		end)
+		TextButton.MouseButton1Click:Connect(p74)
+	end
+
+	v753(true, function()
+		v695(-1)
+	end)
+	v753(false, function()
+		v695(1)
+	end)
+	t40.value19 = 0
+
+	local function v785()
+		t40.value19 = t40.value19 + 1
+
+		local value19 = t40.value19
+
+		if t40.value1.Enabled then
+			t40.value12.Visible = true
+
+			local value6 = t2.value6
+			local value12 = t40.value12
+			local tweenInfoNew = TweenInfo.new
+			local Back = Enum.EasingStyle.Back
+			local Enum_3 = Enum
+
+			value6.Create(value6, value12, tweenInfoNew(0.35, Back, Enum_3.EasingDirection.Out), {
+				Position = UDim2.new(0.5, 0, 1, -28)
+			}):Play()
+
+			return
+		end
+
+		t40.value11()
+
+		local value6 = t2.value6
+		local value12 = t40.value12
+		local tweenInfoNew = TweenInfo.new
+		local Quart = Enum.EasingStyle.Quart
+		local In = Enum.EasingDirection.In
+		local v797 = value6.Create(value6, value12, tweenInfoNew(0.25, Quart, In), {
+			Position = UDim2.new(0.5, 0, 1, 160)
+		})
+
+		local function v798()
+			local v799
+
+			if t40.value19 == value19 then
+				v799 = not t40.value1.Enabled
+			else
+				v799 = false
+			end
+
+			if not v799 then
+				return
+			end
+
+			t40.value12.Visible = false
+		end
+
+		v797.Play(v797)
+		task.delay(0.26, v798)
+	end
+
+	local Connections = t40.value1.Connections
+	local RenderStepped = t2.value7.RenderStepped
+
+	Connections.RenderStepped = RenderStepped.Connect(RenderStepped, function()
+		if not t40.value1.Enabled then
+			return
+		end
+
+		local TargetPlayer = t40.value1.TargetPlayer
+		local v803 = #t40.value1.PlayerList
+		local v804
+
+		if TargetPlayer and TargetPlayer.Parent then
+			v804 = v803
+		else
+			t40.value6(false)
+			TargetPlayer = t40.value1.TargetPlayer
+
+			if not TargetPlayer then
+				t40.value11()
+
+				return
+			end
+
+			v804 = TargetPlayer
+		end
+
+		t40.value13.Text = string.format("SPECTATING (%d/%d)", t40.value1.CurrentIndex, (math.max(v803, 1)))
+		t40.value14.Text = TargetPlayer.DisplayName or TargetPlayer.Name
+
+		local Character = TargetPlayer.Character
+		local Character2 = t2.value3.Character
+		local CurrentCamera = workspace.CurrentCamera
+
+		if t40.value1.HighlightTarget and Character then
+			t40.value7.Adornee = Character
+			t40.value7.Enabled = true
+		else
+			t40.value7.Enabled = false
+			t40.value7.Adornee = nil
+		end
+
+		local HumanoidRootPart
+
+		if Character2 then
+			HumanoidRootPart = Character2:FindFirstChild("HumanoidRootPart")
+		else
+			HumanoidRootPart = Character2
+		end
+
+		local HumanoidRootPart2
+
+		if Character then
+			HumanoidRootPart2 = Character:FindFirstChild("HumanoidRootPart")
+		else
+			HumanoidRootPart2 = Character
+		end
+
+		local ShowSelfMarker = t40.value1.ShowSelfMarker
+
+		if ShowSelfMarker then
+			ShowSelfMarker = Character2 and HumanoidRootPart
+		end
+
+		if ShowSelfMarker then
+			t40.value8.Adornee = Character2
+			t40.value8.Enabled = true
+			t40.value9.Adornee = HumanoidRootPart
+			t40.value9.Enabled = true
+
+			if HumanoidRootPart2 then
+				local Magnitude = (HumanoidRootPart2.Position - HumanoidRootPart.Position).Magnitude
+				local v812 = math.floor(Magnitude)
+
+				t40.value10.Text = string.format("YOU (%d m)", v812)
+			else
+				t40.value10.Text = "YOU"
+			end
+		else
+			t40.value8.Enabled = false
+			t40.value8.Adornee = nil
+			t40.value9.Enabled = false
+			t40.value9.Adornee = nil
+		end
+
+		local Humanoid
+
+		if Character then
+			Humanoid = Character:FindFirstChildOfClass("Humanoid")
+		else
+			Humanoid = Character
+		end
+
+		if Character then
+			Character = Humanoid and CurrentCamera
+		end
+
+		if not Character then
+			t40.value15.Text = "Respawning..."
+			t40.value16.Size = UDim2.new(0, 0, 1, 0)
+			t40.value17.Text = "WAITING FOR CHARACTER"
+
+			return
+		end
+
+		if CurrentCamera.CameraSubject ~= Humanoid then
+			CurrentCamera.CameraSubject = Humanoid
+		end
+
+		local v814
+
+		if CurrentCamera.CameraType == Enum.CameraType.Custom then
+			v814 = false
+		else
+			v814 = CurrentCamera.CameraType ~= Enum.CameraType.Watch
+		end
+
+		local Magnitude, v816, Health, MaxHealth, v819, v820, v821
+
+		if not v814 then
+			if HumanoidRootPart then
+				if HumanoidRootPart2 then
+					Magnitude = (HumanoidRootPart2.Position - HumanoidRootPart.Position).Magnitude
+					v816 = math.floor(Magnitude)
+					t40.value15.Text = string.format("%d m", v816)
+				else
+					t40.value15.Text = "Target position lost"
+				end
+			else
+				t40.value15.Text = "Your character missing"
+			end
+
+			if Humanoid.MaxHealth > 0 then
+				Health = Humanoid.Health
+				MaxHealth = Humanoid.MaxHealth
+				v819 = math.clamp(Health, 0, MaxHealth)
+				v820 = v819 / Humanoid.MaxHealth
+				v821 = math.clamp(v820, 0, 1)
+				t40.value16.Size = t40.value16.Size:Lerp(UDim2.new(v821, 0, 1, 0), 0.25)
+				t40.value16.BackgroundColor3 = Color3.fromRGB(235, 65, 65):Lerp(Color3.fromRGB(40, 215, 115), v821)
+				t40.value17.Text = string.format("%s / %s HP", t40.value5(v819), t40.value5(Humanoid.MaxHealth))
+			else
+				t40.value16.Size = UDim2.new(1, 0, 1, 0)
+				t40.value16.BackgroundColor3 = Color3.fromRGB(180, 190, 190)
+				t40.value17.Text = "CUSTOM CHARACTER"
+			end
+
+			return
+		end
+
+		CurrentCamera.CameraType = Enum.CameraType.Custom
+
+		if HumanoidRootPart then
+			if HumanoidRootPart2 then
+				Magnitude = (HumanoidRootPart2.Position - HumanoidRootPart.Position).Magnitude
+				v816 = math.floor(Magnitude)
+				t40.value15.Text = string.format("%d m", v816)
+			else
+				t40.value15.Text = "Target position lost"
+			end
+		else
+			t40.value15.Text = "Your character missing"
+		end
+
+		if Humanoid.MaxHealth > 0 then
+			Health = Humanoid.Health
+			MaxHealth = Humanoid.MaxHealth
+			v819 = math.clamp(Health, 0, MaxHealth)
+			v820 = v819 / Humanoid.MaxHealth
+			v821 = math.clamp(v820, 0, 1)
+			t40.value16.Size = t40.value16.Size:Lerp(UDim2.new(v821, 0, 1, 0), 0.25)
+			t40.value16.BackgroundColor3 = Color3.fromRGB(235, 65, 65):Lerp(Color3.fromRGB(40, 215, 115), v821)
+			t40.value17.Text = string.format("%s / %s HP", t40.value5(v819), t40.value5(Humanoid.MaxHealth))
+		else
+			t40.value16.Size = UDim2.new(1, 0, 1, 0)
+			t40.value16.BackgroundColor3 = Color3.fromRGB(180, 190, 190)
+			t40.value17.Text = "CUSTOM CHARACTER"
+		end
+	end)
+	t2.value39("Spectate")
+
+	local function v822(p75)
+		t40.value1.Enabled = p75
+
+		if p75 then
+			if not (t40.value1.TargetPlayer and t40.value1.TargetPlayer.Parent) then
+				t40.value6(false)
+			end
+
+			if t40.value1.TargetPlayer then
+				v785()
+
+				return
+			end
+
+			t40.value1.Enabled = false
+			task.defer(function()
+				t40.value3:Set(false, true)
+			end)
+
+			return
+		end
+
+		t40.value11()
+
+		local CurrentCamera = workspace.CurrentCamera
+		local Character = t2.value3.Character
+
+		if Character then
+			Character = Character:FindFirstChildOfClass("Humanoid")
+		end
+
+		if not CurrentCamera then
+			v785()
+
+			return
+		end
+
+		if Character then
+			CurrentCamera.CameraSubject = Character
+		end
+
+		CurrentCamera.CameraType = Enum.CameraType.Custom
+		v785()
+	end
+
+	t40.value3 = t2.value41("Enable", v822)
+	t2.value41("Highlight Target", function(p76)
+		t40.value1.HighlightTarget = p76
+
+		if p76 then
+			return
+		end
+
+		t40.value7.Enabled = false
+		t40.value7.Adornee = nil
+	end)
+	t2.value41("Show My Position", function(p77)
+		t40.value1.ShowSelfMarker = p77
+
+		if p77 then
+			return
+		end
+
+		t40.value8.Enabled = false
+		t40.value8.Adornee = nil
+		t40.value9.Enabled = false
+		t40.value9.Adornee = nil
+	end)
+	t40.value2 = t2.value42({
+		Text = "Select Player",
+		Placeholder = "None",
+		List = t39.value11,
+		Default = "None",
+		Callback = function(p78)
+			local v825 = t40.value4[p78]
+
+			if not v825 then
+				return
+			end
+
+			t40.value1.TargetPlayer = v825
+
+			local v826 = table.find(t40.value1.PlayerList, v825)
+
+			if not v826 then
+				return
+			end
+
+			t40.value1.CurrentIndex = v826
+		end
+	})
+	t2.value40("Refresh Players", function()
+		t40.value6(true)
+	end)
+	t2.value29 = nil
+	t2.value30 = nil
+	t40.value1.Connections.CharacterAdded = t2.value3.CharacterAdded:Connect(function()
+		if t40.value1.Enabled then
+			return
+		end
+
+		task.wait(0.2)
+
+		local CurrentCamera = workspace.CurrentCamera
+		local Character = t2.value3.Character
+
+		if Character then
+			Character = Character:FindFirstChildOfClass("Humanoid")
+		end
+
+		if not CurrentCamera then
+			return
+		end
+
+		if Character then
+			CurrentCamera.CameraSubject = Character
+		end
+
+		CurrentCamera.CameraType = Enum.CameraType.Custom
+	end)
+	t40.value6(false)
+end
+color34 = function()
+	t2.value29 = nil
+	t2.value30 = nil
+end
+color33 = function()
+	local t47 = {
+		value1 = {
+			Waypoints = {},
+			WaypointNames = {},
+			SelectedWaypoint = "None",
+			PointCounter = 0,
+			Connections = {},
+			Instances = {}
+		},
+		value2 = nil
+	}
+	local WaypointMarkerGui = t2.value4:FindFirstChild("WaypointMarkerGui")
+
+	if WaypointMarkerGui then
+		WaypointMarkerGui:Destroy()
+	end
+
+	local WaypointMarker3D = workspace:FindFirstChild("WaypointMarker3D")
+
+	if WaypointMarker3D then
+		WaypointMarker3D:Destroy()
+	end
+
+	t47.value3 = Instance.new("Folder")
+	t47.value3.Name = "WaypointMarker3D"
+	t47.value3.Parent = workspace
+	t47.value1.Instances.MarkerFolder = t47.value3
+	t47.value4 = 180
+	t47.value5 = Instance.new("Part")
+
+	local PartType = Enum.PartType
+
+	t47.value5.Shape = PartType.Cylinder
+	t47.value5.Size = Vector3.new(t47.value4, 0.35, 0.35)
+
+	local Neon = Enum.Material.Neon
+
+	t47.value5.Material = Neon
+	t47.value5.Color = Color3.fromRGB(220, 225, 235)
+	t47.value5.Transparency = 1
+	t47.value5.Anchored = true
+	t47.value5.CanCollide = false
+	t47.value5.CanQuery = false
+	t47.value5.CanTouch = false
+	t47.value5.CastShadow = false
+	t47.value5.Parent = t47.value3
+	t47.value6 = Instance.new("Part")
+	t47.value6.Shape = Enum.PartType.Cylinder
+	t47.value6.Size = Vector3.new(t47.value4, 1.1, 1.1)
+
+	local Neon2 = Enum.Material.Neon
+
+	t47.value6.Material = Neon2
+	t47.value6.Color = Color3.fromRGB(160, 165, 175)
+	t47.value6.Transparency = 1
+	t47.value6.Anchored = true
+	t47.value6.CanCollide = false
+	t47.value6.CanQuery = false
+	t47.value6.CanTouch = false
+	t47.value6.CastShadow = false
+	t47.value6.Parent = t47.value3
+	t47.value7 = {}
+	t47.value8 = 16
+	t47.value9 = 3.6
+
+	for _ = 1, t47.value8 do
+		local Part = Instance.new("Part")
+
+		Part.Shape = Enum.PartType.Ball
+		Part.Size = Vector3.new(0.42, 0.42, 0.42)
+		Part.Material = Enum.Material.Neon
+		Part.Color = Color3.fromRGB(230, 235, 240)
+		Part.Transparency = 1
+		Part.Anchored = true
+		Part.CanCollide = false
+		Part.CanQuery = false
+		Part.CanTouch = false
+		Part.CastShadow = false
+		Part.Parent = t47.value3
+
+		local value7 = t47.value7
+
+		table.insert(value7, Part)
+	end
+
+	t47.value10 = {}
+	t47.value11 = 10
+	t47.value12 = 1.8
+
+	for _ = 1, t47.value11 do
+		local Part = Instance.new("Part")
+
+		Part.Shape = Enum.PartType.Ball
+		Part.Size = Vector3.new(0.28, 0.28, 0.28)
+		Part.Material = Enum.Material.Neon
+		Part.Color = Color3.fromRGB(185, 190, 200)
+		Part.Transparency = 1
+		Part.Anchored = true
+		Part.CanCollide = false
+		Part.CanQuery = false
+		Part.CanTouch = false
+		Part.CastShadow = false
+		Part.Parent = t47.value3
+
+		local value10 = t47.value10
+
+		table.insert(value10, Part)
+	end
+
+	local function v842(p79)
+		local n7 = 0.35
+
+		t47.value5.Transparency = p79 and n7 and n7 or 1
+		t47.value6.Transparency = p79 and 0.82 or 1
+
+		local transparency = p79 and 0.1 or 1
+
+		for _, v in ipairs(t47.value7) do
+			v.Transparency = transparency
+		end
+
+		for _, v in ipairs(t47.value10) do
+			v.Transparency = transparency
+		end
+	end
+	local function v849(p80, p81, p82)
+		local raycastParams = RaycastParams.new()
+
+		raycastParams.FilterType = Enum.RaycastFilterType.Exclude
+
+		local filterDescendantsInstances = { t47.value3 }
+
+		if t2.value3.Character then
+			local Character = t2.value3.Character
+
+			table.insert(filterDescendantsInstances, Character)
+		end
+
+		raycastParams.FilterDescendantsInstances = filterDescendantsInstances
+
+		local hit = workspace:Raycast(Vector3.new(p80, p81 + 8, p82), Vector3.new(0, -250, 0), raycastParams)
+
+		if not hit then
+			return hit or p81 - 3
+		end
+
+		hit = hit.Position.Y
+
+		return hit or p81 - 3
+	end
+
+	local ScreenGui = Instance.new("ScreenGui")
+
+	ScreenGui.Name = "WaypointMarkerGui"
+	ScreenGui.ResetOnSpawn = false
+	ScreenGui.IgnoreGuiInset = true
+	ScreenGui.DisplayOrder = 1500000
+	ScreenGui.Parent = t2.value4
+	t47.value1.Instances.MarkerGui = ScreenGui
+	t47.value13 = Instance.new("Frame")
+	t47.value13.Size = UDim2.new(0, 130, 0, 68)
+	t47.value13.AnchorPoint = Vector2.new(0.5, 1)
+	t47.value13.BackgroundTransparency = 1
+	t47.value13.Active = false
+	t47.value13.Visible = false
+	t47.value13.Parent = ScreenGui
+
+	local Frame = Instance.new("Frame")
+
+	Frame.Size = UDim2.new(0, 124, 0, 42)
+	Frame.AnchorPoint = Vector2.new(0.5, 0)
+	Frame.Position = UDim2.new(0.5, 0, 0, 0)
+	Frame.BackgroundColor3 = Color3.fromRGB(24, 27, 31)
+	Frame.BackgroundTransparency = 0.12
+	Frame.BorderSizePixel = 0
+	Frame.Active = false
+	Frame.Parent = t47.value13
+
+	local UICorner = Instance.new("UICorner")
+
+	UICorner.CornerRadius = UDim.new(0, 8)
+	UICorner.Parent = Frame
+
+	local UIStroke = Instance.new("UIStroke")
+
+	UIStroke.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+	UIStroke.Color = Color3.fromRGB(90, 96, 108)
+	UIStroke.Thickness = 1.2
+	UIStroke.Transparency = 0.15
+	UIStroke.Parent = Frame
+	t47.value14 = Instance.new("TextLabel")
+	t47.value14.Size = UDim2.new(1, -12, 0, 18)
+	t47.value14.Position = UDim2.new(0, 6, 0, 4)
+	t47.value14.BackgroundTransparency = 1
+	t47.value14.Text = "Waypoint"
+	t47.value14.TextColor3 = Color3.fromRGB(240, 242, 245)
+	t47.value14.FontFace = t2.value1.Bold
+	t47.value14.TextSize = 12
+	t47.value14.TextTruncate = Enum.TextTruncate.AtEnd
+	t47.value14.Parent = Frame
+	t47.value15 = Instance.new("TextLabel")
+	t47.value15.Size = UDim2.new(1, -12, 0, 14)
+	t47.value15.Position = UDim2.new(0, 6, 0, 22)
+	t47.value15.BackgroundTransparency = 1
+	t47.value15.Text = "0 m"
+	t47.value15.TextColor3 = Color3.fromRGB(175, 182, 192)
+	t47.value15.FontFace = t2.value1.SemiBold
+	t47.value15.TextSize = 11
+	t47.value15.Parent = Frame
+
+	local Frame2 = Instance.new("Frame")
+
+	Frame2.Size = UDim2.new(0, 14, 0, 14)
+	Frame2.AnchorPoint = Vector2.new(0.5, 0.5)
+	Frame2.Position = UDim2.new(0.5, 0, 1, -9)
+	Frame2.Rotation = 45
+	Frame2.BackgroundColor3 = Color3.fromRGB(24, 27, 31)
+	Frame2.BorderSizePixel = 0
+	Frame2.Active = false
+	Frame2.Parent = t47.value13
+
+	local UICorner2 = Instance.new("UICorner")
+
+	UICorner2.CornerRadius = UDim.new(0, 3)
+	UICorner2.Parent = Frame2
+
+	local t46 = {
+		value1 = Instance.new("UIStroke")
+	}
+
+	t46.value1.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+	t46.value1.Color = Color3.fromRGB(175, 182, 192)
+	t46.value1.Thickness = 1.4
+	t46.value1.Parent = Frame2
+	t46.value2 = Instance.new("Frame")
+	t46.value2.Size = UDim2.new(0, 6, 0, 6)
+	t46.value2.AnchorPoint = Vector2.new(0.5, 0.5)
+	t46.value2.Position = UDim2.fromScale(0.5, 0.5)
+
+	local t48 = { "None" }
+
+	local function v861(p83)
+		t47.value1.SelectedWaypoint = p83 or "None"
+	end
+
+	local color313 = Color3.fromRGB(220, 225, 235)
+
+	t46.value2.BackgroundColor3 = color313
+	t46.value2.BorderSizePixel = 0
+	t46.value2.Active = false
+	t46.value2.Parent = Frame2
+
+	local value22 = t46.value2
+	local UICorner3 = Instance.new("UICorner")
+
+	UICorner3.CornerRadius = UDim.new(0, 1)
+	UICorner3.Parent = value22
+	t47.value16 = 0
+	t47.value1.Connections.RenderStepped = t2.value7.RenderStepped:Connect(function(dt)
+		local SelectedWaypoint = t47.value1.SelectedWaypoint
+		local v866
+
+		if SelectedWaypoint then
+			v866 = t47.value1.Waypoints[SelectedWaypoint]
+		else
+			v866 = SelectedWaypoint
+		end
+
+		if not SelectedWaypoint or (SelectedWaypoint == "None" and true or not v866) then
+			t47.value13.Visible = false
+			v842(false)
+		else
+			local CurrentCamera = workspace.CurrentCamera
+
+			if CurrentCamera then
+				local value16 = t47.value16 + dt
+
+				t47.value16 = value16
+
+				local v869 = v849(v866.X, v866.Y, v866.Z)
+
+				v842(true)
+
+				local vector3New = Vector3.new
+				local X = v866.X
+				local Z = v866.Z
+				local vector3 = vector3New(X, v869 + t47.value4 * 0.5, Z)
+				local cFrame = CFrame.new(vector3) * CFrame.Angles(0, 0, math.rad(90))
+
+				t47.value5.CFrame = cFrame
+				t47.value6.CFrame = cFrame
+
+				for i, v in ipairs(t47.value7) do
+					local v877 = i / t47.value8 * 3.141592653589793 * 2 + t47.value16 * 1.2
+					local v878 = t47.value16 * 3 + i * 0.6
+					local v879 = math.sin(v878) * 0.25
+
+					v.Position = Vector3.new(v866.X + math.cos(v877) * t47.value9, v869 + 0.45 + v879, v866.Z + math.sin(v877) * t47.value9)
+				end
+
+				for i, v in ipairs(t47.value10) do
+					local cos = math.cos
+					local v883 = i / t47.value11 * 3.141592653589793 * 2 - t47.value16 * 1.8
+					local v884 = cos(t47.value16 * 2.5 + i * 0.8) * 0.15
+
+					v.Position = Vector3.new(v866.X + math.cos(v883) * t47.value12, v869 + 0.35 + v884, v866.Z + math.sin(v883) * t47.value12)
+				end
+
+				local v885 = CurrentCamera:WorldToViewportPoint((Vector3.new(v866.X, v869 + 4.5, v866.Z)))
+
+				if not (v885.Z > 0) then
+					t47.value13.Visible = false
+
+					return
+				end
+
+				t47.value13.Visible = true
+				t47.value14.Text = SelectedWaypoint
+
+				local Character = t2.value3.Character
+				local Magnitude, v888
+
+				if not Character then
+					if Character then
+						Magnitude = (Character.Position - Vector3.new(v866.X, v866.Y, v866.Z)).Magnitude
+						v888 = math.floor(Magnitude) or 0
+					else
+						v888 = 0
+					end
+
+					t47.value15.Text = string.format("%d m", v888)
+					t47.value13.Position = UDim2.fromOffset(v885.X, v885.Y)
+
+					return
+				end
+
+				Character = Character:FindFirstChild("HumanoidRootPart")
+
+				if Character then
+					Magnitude = (Character.Position - Vector3.new(v866.X, v866.Y, v866.Z)).Magnitude
+					v888 = math.floor(Magnitude) or 0
+				else
+					v888 = 0
+				end
+
+				t47.value15.Text = string.format("%d m", v888)
+				t47.value13.Position = UDim2.fromOffset(v885.X, v885.Y)
+
+				return
+			else
+				t47.value13.Visible = false
+				v842(false)
+
+				return
+			end
+		end
+	end)
+	t2.value39("Create Waypoint")
+	t2.value34 = t2.value34 + 1
+
+	local Frame3 = Instance.new("Frame")
+
+	Frame3.Size = UDim2.new(1, 0, 0, 38)
+	Frame3.BackgroundColor3 = Color3.fromRGB(33, 37, 44)
+	Frame3.BorderSizePixel = 0
+	Frame3.LayoutOrder = t2.value34
+
+	local value29
+
+	if t2.value29 then
+		value29 = t2.value29
+	elseif t2.value31 then
+		value29 = t2.value31
+	else
+		value29 = t2.value27 and t2.value27.content or nil
+	end
+
+	Frame3.Parent = value29
+
+	local UICorner4 = Instance.new("UICorner")
+
+	UICorner4.CornerRadius = UDim.new(0, 8)
+	UICorner4.Parent = Frame3
+
+	local UIStroke2 = Instance.new("UIStroke")
+
+	UIStroke2.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+	UIStroke2.Color = Color3.fromRGB(68, 76, 88)
+	UIStroke2.Thickness = 1
+	UIStroke2.Parent = Frame3
+	t47.value17 = Instance.new("TextLabel")
+	t47.value17.Size = UDim2.fromScale(1, 1)
+	t47.value17.BackgroundTransparency = 1
+	t47.value17.Text = "X: 0  |  Y: 0  |  Z: 0"
+	t47.value17.TextColor3 = Color3.fromRGB(235, 240, 245)
+	t47.value17.FontFace = t2.value1.Bold
+	t47.value17.TextSize = 13
+	t47.value17.TextXAlignment = Enum.TextXAlignment.Center
+	t47.value17.TextYAlignment = Enum.TextYAlignment.Center
+	t47.value17.Parent = Frame3
+	t47.value1.Connections.CoordHeartbeat = t2.value7.Heartbeat:Connect(function()
+		local Character = t2.value3.Character
+		local Position, value17, format, X, v898, Y, v900, Z
+
+		if not Character then
+			if Character then
+				Position = Character.Position
+				value17 = t47.value17
+				format = string.format
+				X = Position.X
+				v898 = math.floor(X)
+				Y = Position.Y
+				v900 = math.floor(Y)
+				Z = Position.Z
+				value17.Text = format("X: %d  |  Y: %d  |  Z: %d", v898, v900, (math.floor(Z)))
+			else
+				t47.value17.Text = "X: 0  |  Y: 0  |  Z: 0"
+			end
+
+			return
+		end
+
+		Character = Character:FindFirstChild("HumanoidRootPart")
+
+		if Character then
+			Position = Character.Position
+			value17 = t47.value17
+			format = string.format
+			X = Position.X
+			v898 = math.floor(X)
+			Y = Position.Y
+			v900 = math.floor(Y)
+			Z = Position.Z
+			value17.Text = format("X: %d  |  Y: %d  |  Z: %d", v898, v900, (math.floor(Z)))
+		else
+			t47.value17.Text = "X: 0  |  Y: 0  |  Z: 0"
+		end
+	end)
+	t47.value18 = t2.value43({
+		Text = "Point Name",
+		Placeholder = "Enter name..."
+	})
+	t47.value19 = t2.value43({
+		Text = "Coordinate X",
+		Placeholder = "Enter X..."
+	})
+	t47.value20 = t2.value43({
+		Text = "Coordinate Y",
+		Placeholder = "Enter Y..."
+	})
+	t47.value21 = t2.value43({
+		Text = "Coordinate Z",
+		Placeholder = "Enter Z..."
+	})
+
+	local function v902()
+		local Character = t2.value3.Character
+		local n8 = 0
+		local n9 = 0
+		local X, Y, v908, Z
+
+		if not Character then
+			if Character then
+				X = Character.Position.X
+				n8 = math.floor(X)
+				Y = Character.Position.Y
+				v908 = math.floor(Y)
+				Z = Character.Position.Z
+				n9 = math.floor(Z)
+			else
+				v908 = 0
+			end
+
+			t47.value19:Set(tostring(n8), true)
+			t47.value20:Set(tostring(v908), true)
+			t47.value21:Set(tostring(n9), true)
+
+			return
+		end
+
+		Character = Character:FindFirstChild("HumanoidRootPart")
+
+		if Character then
+			X = Character.Position.X
+			n8 = math.floor(X)
+			Y = Character.Position.Y
+			v908 = math.floor(Y)
+			Z = Character.Position.Z
+			n9 = math.floor(Z)
+		else
+			v908 = 0
+		end
+
+		t47.value19:Set(tostring(n8), true)
+		t47.value20:Set(tostring(v908), true)
+		t47.value21:Set(tostring(n9), true)
+	end
+
+	t2.value40("Fill Current Coordinates", v902, true)
+	t47.value22 = nil
+
+	local function v910()
+		local tonumber_ = tonumber
+		local v912 = t47.value19:Get()
+		local v913 = tonumber_(v912.match(v912, "^-?%d+"))
+		local v914 = t47.value20:Get()
+		local v915 = tonumber(v914:match("^-?%d+"))
+		local tonumber_2 = tonumber
+		local v917 = t47.value21:Get()
+		local v918 = tonumber_2(unpack_({ v917.match(v917, "^-?%d+") }))
+
+		if not (v913 and (v915 and v918)) then
+			return
+		end
+
+		local match = t47.value18:Get():match("^%s*(.-)%s*$")
+
+		if not match or (match == "" and true or match == "None") then
+			repeat
+				local PointCounter = t47.value1.PointCounter
+
+				t47.value1.PointCounter = PointCounter + 1
+
+				local PointCounter2 = t47.value1.PointCounter
+
+				match = "Point " .. tostring(PointCounter2)
+			until not t47.value1.Waypoints[match]
+		end
+
+		if t47.value1.Waypoints[match] then
+			t47.value1.Waypoints[match] = {
+				X = v913,
+				Y = v915,
+				Z = v918
+			}
+			t47.value18:Set("", true)
+			t47.value19:Set("", true)
+			t47.value20:Set("", true)
+			t47.value21:Set("", true)
+			t47.value22(match)
+
+			return
+		end
+
+		local WaypointNames = t47.value1.WaypointNames
+
+		table.insert(WaypointNames, match)
+		t47.value1.Waypoints[match] = {
+			X = v913,
+			Y = v915,
+			Z = v918
+		}
+		t47.value18:Set("", true)
+		t47.value19:Set("", true)
+		t47.value20:Set("", true)
+		t47.value21:Set("", true)
+		t47.value22(match)
+	end
+
+	function t47.value22(p84)
+		local ipairs_ = ipairs
+		local t49 = { "None" }
+
+		for _, waypointName in ipairs_(t47.value1.WaypointNames) do
+			ipairs_ = table.insert
+			ipairs_(t49, waypointName)
+		end
+
+		local v927
+
+		if p84 then
+			if p84 == "None" then
+				v927 = false
+			else
+				v927 = t47.value1.Waypoints[p84]
+			end
+		else
+			v927 = p84
+		end
+
+		local selectedWaypoint = v927 and p84 and p84 or "None"
+
+		t47.value1.SelectedWaypoint = selectedWaypoint
+
+		if not t47.value2 then
+			return
+		end
+
+		t47.value2:Clear()
+		t47.value2:Add(t49)
+		t47.value2:Set(selectedWaypoint)
+	end
+
+	t2.value40("Create Waypoint", v910)
+	t2.value29 = nil
+	t2.value30 = nil
+	t2.value39("Manage Waypoint")
+
+	local function v929()
+		local SelectedWaypoint = t47.value1.SelectedWaypoint
+		local v931
+
+		if SelectedWaypoint then
+			v931 = t47.value1.Waypoints[SelectedWaypoint]
+		else
+			v931 = SelectedWaypoint
+		end
+
+		local Character = t2.value3.Character
+
+		if SelectedWaypoint then
+			SelectedWaypoint = SelectedWaypoint ~= "None"
+
+			if SelectedWaypoint then
+				SelectedWaypoint = v931 and Character
+			end
+		end
+
+		if not SelectedWaypoint then
+			return
+		end
+
+		local HumanoidRootPart = Character:FindFirstChild("HumanoidRootPart")
+
+		if HumanoidRootPart then
+			HumanoidRootPart.AssemblyLinearVelocity = Vector3.zero
+			HumanoidRootPart.AssemblyAngularVelocity = Vector3.zero
+		end
+
+		Character:PivotTo(CFrame.new(v931.X, v931.Y + 6, v931.Z))
+	end
+
+	t47.value2 = t2.value42({
+		Text = "Select Waypoint",
+		Placeholder = "None",
+		List = t48,
+		Default = "None",
+		Callback = v861
+	})
+	t2.value40("Teleport", v929)
+	t2.value40("Delete Selected Waypoint", function()
+		local SelectedWaypoint = t47.value1.SelectedWaypoint
+
+		if not SelectedWaypoint or (SelectedWaypoint == "None" and true or not t47.value1.Waypoints[SelectedWaypoint]) then
+			return
+		end
+
+		t47.value1.Waypoints[SelectedWaypoint] = nil
+
+		local v935 = table.find(t47.value1.WaypointNames, SelectedWaypoint)
+
+		if not v935 then
+			t47.value22("None")
+
+			return
+		end
+
+		table.remove(t47.value1.WaypointNames, v935)
+		t47.value22("None")
+	end)
+	v45("WaypointManager", "WaypointsData", {
+		Get = function(_)
+			return {
+				Names = t47.value1.WaypointNames,
+				Data = t47.value1.Waypoints
+			}
+		end,
+		Set = function(_, p85)
+			local v936 = type(p85) == "table"
+
+			if v936 then
+				v936 = p85.Names
+
+				if v936 then
+					v936 = p85.Data
+				end
+			end
+
+			if not v936 then
+				return
+			end
+
+			local Names = p85.Names
+
+			t47.value1.WaypointNames = Names
+			t47.value1.Waypoints = p85.Data
+
+			local value23 = t47.value2 and t47.value2:Get() or "None"
+
+			t47.value22(value23)
+		end
+	})
+	t2.value29 = nil
+	t2.value30 = nil
+end
+
+for _, descendant in color39(color38.GetDescendants(color38)) do
+	color3 = descendant:IsA("Frame")
+
+	if color3 then
+		color3 = descendant.Size == UDim2.new(0, 6, 0, 6)
+	end
+
+	if color3 then
+		color3 = t2.value67.PillDots
+		table.insert(color3, descendant)
+	end
+end
+
+for _, v in ipairs(t2.value36) do
+	t2.value68.SidebarTick[v] = 0
+	v.MouseEnter:Connect(function()
+		t2.value68.SidebarBtn = v
+		t2.value68.SidebarTick[v] = tick()
+	end)
+	v.MouseLeave:Connect(function()
+		if t2.value68.SidebarBtn ~= v then
+			t2.value68.SidebarTick[v] = tick()
+
+			return
+		end
+
+		t2.value68.SidebarBtn = nil
+		t2.value68.SidebarTick[v] = tick()
+	end)
+	v.InputBegan:Connect(function(input)
+		if not (input.UserInputType == Enum.UserInputType.MouseButton1 and true or input.UserInputType == Enum.UserInputType.Touch) then
+			return
+		end
+
+		for _, v2 in ipairs(t2.value36) do
+			t2.value68.SidebarTick[v2] = tick()
+		end
+	end)
+end
+
+function t2.value69(p86)
+	if not p86:IsA("Frame") or t2.value67.Seen[p86] then
+		return
+	end
+
+	local UIStroke = p86:FindFirstChildOfClass("UIStroke")
+	local GetChildren = p86.GetChildren
+	local ipairs_ = ipairs
+	local v948 = nil
+
+	for _, v in ipairs_(GetChildren(p86)) do
+		local isFrame = v:IsA("Frame")
+
+		if isFrame then
+			isFrame = v.Size == UDim2.new(0, 68, 0, 28)
+		end
+
+		if isFrame then
+			v948 = v
+			ipairs_ = v948
+
+			local v952 = v948
+
+			v948 = ipairs_
+			v952 = ipairs_
+
+			break
+		end
+	end
+
+	if not (UIStroke and v948) then
+		return
+	end
+
+	t2.value67.Seen[p86] = true
+
+	local color = UIStroke.Transparency < 0.2
+	local t50 = {
+		Card = p86,
+		Stroke = UIStroke,
+		BtnJoin = v948,
+		IsCurrent = color,
+		IsCardHovered = false,
+		CardHoverTick = 0
+	}
+	local TealMuted
+
+	if color then
+		TealMuted = t2.value12.TealMuted
+	else
+		TealMuted = color
+	end
+
+	p86.BackgroundColor3 = TealMuted or t2.value12.DarkSlate
+
+	if color then
+		color = t2.value12.CyanAccent
+	end
+
+	UIStroke.Color = color or t2.value12.SlateBorder
+	v948.BackgroundColor3 = t2.value12.Green
+	p86.MouseEnter:Connect(function()
+		t50.IsCardHovered = true
+		t50.CardHoverTick = tick()
+	end)
+	p86.MouseLeave:Connect(function()
+		t50.IsCardHovered = false
+		t50.CardHoverTick = tick()
+	end)
+
+	local ServerCards = t2.value67.ServerCards
+
+	table.insert(ServerCards, t50)
+end
+
+local function v957()
+	local value54 = t2.value54
+
+	if value54 then
+		value54 = t2.value54.Scroll
+
+		if value54 then
+			value54 = t2.value54.Scroll ~= t2.value66
+		end
+	end
+
+	if not value54 then
+		return
+	end
+
+	t2.value66 = t2.value54.Scroll
+
+	for _, child in ipairs(t2.value66:GetChildren()) do
+		t2.value69(child)
+	end
+
+	t2.value66.ChildAdded:Connect(function(child)
+		task.defer(t2.value69, child)
+	end)
+end
+
+t2.value4.ChildAdded:Connect(function(child)
+	if child.Name ~= "ServerList" then
+		return
+	end
+
+	task.defer(v957)
+end)
+
+function t2.value70(p87)
+	if t2.value67.Seen[p87] then
+		return
+	end
+
+	local isTextLabel = p87:IsA("TextLabel")
+
+	if isTextLabel then
+		if p87.LayoutOrder == -1 then
+			isTextLabel = p87.Size == UDim2.new(1, 0, 0, 18)
+		else
+			isTextLabel = false
+		end
+	end
+
+	if isTextLabel then
+		t2.value67.Seen[p87] = true
+
+		local BlockTitles = t2.value67.BlockTitles
+
+		table.insert(BlockTitles, p87)
+
+		return
+	end
+
+	local isFrame = p87:IsA("Frame")
+
+	if isFrame then
+		if p87.Size == UDim2.new(1, 0, 0, 36) then
+			isFrame = p87:FindFirstChildOfClass("UIListLayout")
+		else
+			isFrame = false
+		end
+	end
+
+	if isFrame then
+		local v964 = p87.FindFirstChildOfClass(p87, "UIStroke")
+
+		if not v964 then
+			return
+		end
+
+		t2.value67.Seen[p87] = true
+
+		local SubTabBars = t2.value67.SubTabBars
+
+		table.insert(SubTabBars, v964)
+
+		local GetChildren = p87.GetChildren
+
+		for _, v in ipairs(GetChildren(p87)) do
+			local isFrame2 = v:IsA("Frame")
+
+			if isFrame2 then
+				isFrame2 = v.Size.Y.Offset == 28
+			end
+
+			if isFrame2 then
+				local v970 = v.FindFirstChildOfClass(v, "UIStroke")
+				local TextLabel = v:FindFirstChildOfClass("TextLabel")
+				local TextButton = v:FindFirstChildOfClass("TextButton")
+				local v973
+
+				if v970 then
+					v973 = TextLabel and TextButton
+				else
+					v973 = v970
+				end
+
+				if v973 then
+					TextButton.MouseButton1Click:Connect(function()
+						for _, subTabButton in ipairs(t2.value67.SubTabButtons) do
+							subTabButton.SwitchTick = tick()
+						end
+					end)
+
+					local SubTabButtons = t2.value67.SubTabButtons
+
+					table.insert(SubTabButtons, {
+						Frame = v,
+						Stroke = v970,
+						Label = TextLabel,
+						SwitchTick = 0
+					})
+				end
+			end
+		end
+
+		return
+	end
+
+	local isFrame2 = p87:IsA("Frame")
+
+	if isFrame2 then
+		isFrame2 = p87.Size == UDim2.new(1, 0, 0, 44)
+	end
+
+	if isFrame2 then
+		local v978 = p87.FindFirstChildOfClass(p87, "UIStroke")
+		local v979 = p87.FindFirstChildOfClass(p87, "TextButton")
+
+		if not (v978 and v979) then
+			return
+		end
+
+		t2.value67.Seen[p87] = true
+
+		local GetChildren = p87.GetChildren
+		local v981 = nil
+		local TextLabel = nil
+
+		for _, v in ipairs(GetChildren(p87)) do
+			local isFrame3 = v:IsA("Frame")
+
+			if isFrame3 then
+				isFrame3 = v.Size == UDim2.new(0, 84, 0, 28)
+			end
+
+			if isFrame3 then
+				TextLabel = v:FindFirstChildOfClass("TextLabel")
+				v981 = v
+
+				break
+			end
+		end
+
+		local t51 = {
+			Card = p87,
+			Stroke = v978,
+			Badge = v981,
+			BadgeText = TextLabel,
+			IsHovered = false,
+			HoverTick = 0
+		}
+
+		v979.MouseEnter:Connect(function()
+			t51.IsHovered = true
+			t51.HoverTick = tick()
+		end)
+		v979.MouseLeave:Connect(function()
+			t51.IsHovered = false
+			t51.HoverTick = tick()
+		end)
+
+		local Buttons = t2.value67.Buttons
+
+		table.insert(Buttons, t51)
+
+		return
+	end
+
+	local isFrame3 = p87:IsA("Frame")
+
+	if isFrame3 then
+		if p87.Size == UDim2.new(0, 56, 0, 24) then
+			isFrame3 = p87.ClipsDescendants
+		else
+			isFrame3 = false
+		end
+	end
+
+	if not isFrame3 then
+		local isFrame4 = p87:IsA("Frame")
+
+		if isFrame4 then
+			if p87.Size == UDim2.new(0, 6, 0, 6) then
+				isFrame4 = p87.Position == UDim2.new(0, 10, 0.5, 0)
+			else
+				isFrame4 = false
+			end
+		end
+
+		if isFrame4 then
+			local Parent = p87.Parent
+			local DropdownItems
+
+			if Parent then
+			elseif v1074 then
+				t2.value67.Seen[p87] = true
+				DropdownItems = t2.value67.DropdownItems
+				table.insert(DropdownItems, {
+					Frame = Parent,
+					Dot = p87
+				})
+
+				return
+			else
+				return
+			end
+
+			local isFrame5 = Parent:IsA("Frame")
+
+			if isFrame5 then
+				t2.value67.Seen[p87] = true
+				DropdownItems = t2.value67.DropdownItems
+				table.insert(DropdownItems, {
+					Frame = Parent,
+					Dot = p87
+				})
+
+				return
+			else
+				return
+			end
+		end
+
+		local isFrame5 = p87:IsA("Frame")
+
+		if isFrame5 then
+			if p87.Size == UDim2.new(1, -24, 0, 20) then
+				isFrame5 = p87.Position == UDim2.new(0, 12, 0, 34)
+			else
+				isFrame5 = false
+			end
+		end
+
+		if isFrame5 then
+			for _, child in ipairs(p87.GetChildren(p87)) do
+				local isFrame6 = child:IsA("Frame")
+
+				if isFrame6 then
+					isFrame6 = not child:FindFirstChildOfClass("UIStroke")
+				end
+
+				if isFrame6 then
+					t2.value67.Seen[p87] = true
+
+					local SliderFills = t2.value67.SliderFills
+
+					table.insert(SliderFills, child)
+
+					return
+				end
+			end
+
+			return
+		end
+
+		local isFrame6 = p87:IsA("Frame")
+
+		if isFrame6 then
+			if p87.Size == UDim2.new(0, 146, 0, 24) then
+				isFrame6 = p87.ClipsDescendants
+			else
+				isFrame6 = false
+			end
+		end
+
+		if not isFrame6 then
+			return
+		end
+
+		local UIStroke = p87:FindFirstChildOfClass("UIStroke")
+		local TextBox = p87:FindFirstChildOfClass("TextBox")
+
+		if not (UIStroke and TextBox) then
+			return
+		end
+
+		t2.value67.Seen[p87] = true
+
+		local v1001 = TextBox:IsFocused()
+		local v1002 = nil
+
+		local function v1003()
+			v1002.IsFocused = true
+			v1002.FocusTick = tick()
+		end
+
+		v1002 = {
+			Bg = p87,
+			Stroke = UIStroke,
+			Box = TextBox,
+			IsFocused = v1001,
+			FocusTick = 0
+		}
+		TextBox.Focused:Connect(v1003)
+		TextBox.FocusLost:Connect(function()
+			v1002.IsFocused = false
+			v1002.FocusTick = tick()
+		end)
+
+		local Inputs = t2.value67.Inputs
+		local v1005 = v1002
+
+		table.insert(Inputs, v1005)
+
+		return
+	end
+
+	local UIStroke = p87:FindFirstChildOfClass("UIStroke")
+	local Frame = p87:FindFirstChildOfClass("Frame")
+	local GetChildren = p87.GetChildren
+	local v1009, v1010, v1011 = ipairs(GetChildren(p87))
+	local v1012 = nil
+
+	while true do
+		local v1013
+
+		v1011, v1013 = v1009(v1010, v1011)
+
+		if not v1011 then
+			v1013 = v1012
+
+			break
+		end
+
+		local isTextLabel2 = v1013:IsA("TextLabel")
+
+		if isTextLabel2 then
+			isTextLabel2 = v1013.Text == "ON"
+		end
+
+		if isTextLabel2 then
+			break
+		end
+	end
+
+	local v1094_
+
+	if UIStroke then
+		v1094_ = Frame and v1094
+	else
+		v1094_ = UIStroke
+	end
+
+	if not v1094_ then
+		return
+	end
+
+	t2.value67.Seen[p87] = true
+
+	local v1016 = nil
+
+	local function v1017(input)
+		if not (input.UserInputType == Enum.UserInputType.MouseButton1 and true or input.UserInputType == Enum.UserInputType.Touch) then
+			return
+		end
+
+		v1016.StateTick = tick()
+	end
+
+	v1016 = {
+		Bg = p87,
+		Stroke = UIStroke,
+		Knob = Frame,
+		OnLabel = v1094,
+		StateTick = 0
+	}
+	p87.InputBegan:Connect(v1017)
+
+	local Toggles = t2.value67.Toggles
+	local v1019 = v1016
+
+	table.insert(Toggles, v1019)
+end
+function t2.value71(p88, p89)
+	local Primary = p88 or t2.value60.Primary
+	local v1021 = t2.value61(Primary)
+
+	t2.value60.Primary = Primary
+
+	local v1022 = v1021:Lerp(t2.value12.DarkSlate, 0.35)
+	local v1023 = v1021:Lerp(t2.value12.NeutralBorder, 0.5)
+	local v1024 = v1021.Lerp(v1021, Primary, 0.25)
+	local v1025 = v1021:Lerp(Primary, 0.55)
+	local v1026 = v1021.Lerp(v1021, Primary, 0.4)
+
+	t2.value12.CyanAccent = Primary
+	t2.value12.TealActive = v1021
+	t2.value12.TealMuted = v1022
+	t2.value12.TealBorder = v1023
+	t2.value12.TealBorderLight = v1024
+	t2.value12.Green = v1025
+	t2.value12.GreenDark = v1026
+
+	local now = tick()
+
+	t2.value16.BackgroundColor3 = Primary
+	t2.value17.BackgroundColor3 = Primary
+	t2.value23.ImageColor3 = Primary
+
+	local value24 = t2.value24
+
+	value24.TextColor3 = Primary
+
+	local HeaderHide = t2.value68.HeaderHide
+
+	if HeaderHide then
+		HeaderHide = p89 or now - t2.value68.HeaderHideTick > 0.18
+	end
+
+	if HeaderHide then
+		t2.value14.BackgroundColor3 = v1021
+		value24 = t2.value15
+		value24.Color = Primary
+	else
+		local v1030 = not t2.value68.HeaderHide
+
+		if v1030 then
+			if p89 then
+				v1030 = now - t2.value68.HeaderHideTick > 0.18
+			else
+				v1030 = p89
+			end
+		end
+
+		if v1030 then
+			local DeepSlate = t2.value12.DeepSlate
+
+			t2.value14.BackgroundColor3 = DeepSlate
+			value24 = t2.value15
+			value24.Color = t2.value12.NeutralBorder
+		end
+	end
+
+	local MiniWidget = t2.value68.MiniWidget
+
+	if MiniWidget then
+		MiniWidget = p89 or now - t2.value68.MiniWidgetTick > 0.16
+	end
+
+	if MiniWidget then
+		t2.value45.BackgroundColor3 = v1021
+		t2.value46.Color = Primary
+	else
+		local v1033 = not t2.value68.MiniWidget
+
+		if v1033 then
+			if p89 then
+				v1033 = now - t2.value68.MiniWidgetTick > 0.16
+			else
+				v1033 = p89
+			end
+		end
+
+		if v1033 then
+			local DarkGray = t2.value12.DarkGray
+
+			t2.value45.BackgroundColor3 = DarkGray
+			t2.value46.Color = t2.value12.NeutralBorder
+		end
+	end
+
+	for _, pillDot in ipairs(t2.value67.PillDots) do
+		pillDot.BackgroundColor3 = Primary
+	end
+
+	local ipairs_ = ipairs
+
+	for _, v in ipairs_(t2.value36) do
+		local ActiveLine = v:FindFirstChild("ActiveLine")
+		local Icon = v:FindFirstChild("Icon")
+
+		ipairs_ = v:FindFirstChild("Stroke")
+
+		local v1042 = t2.value68.SidebarTick[v] or 0
+
+		if ActiveLine then
+			ActiveLine.BackgroundColor3 = Primary
+		end
+
+		if v == t2.value37 then
+			if p89 or now - v1042 > 0.2 then
+				v.BackgroundColor3 = v1021
+
+				if Icon then
+					Icon.ImageColor3 = Primary
+				end
+
+				if ipairs_ then
+					ipairs_.Color = Primary
+				end
+			end
+		elseif v == t2.value68.SidebarBtn then
+			if p89 or now - v1042 > 0.16 then
+				v.BackgroundColor3 = v1022
+
+				if ipairs_ then
+					ipairs_.Color = v1024
+				end
+			end
+		elseif p89 or now - v1042 > 0.2 then
+			if ipairs_ then
+				ipairs_.Color = v1023
+			end
+
+			if p89 then
+				v.BackgroundColor3 = t2.value12.DarkSlate
+			end
+		end
+	end
+
+	for _, blockTitle in ipairs(t2.value67.BlockTitles) do
+		blockTitle.TextColor3 = Primary
+	end
+
+	for _, subTabBar in ipairs(t2.value67.SubTabBars) do
+		subTabBar.Color = v1023
+	end
+
+	for _, subTabButton in ipairs(t2.value67.SubTabButtons) do
+		subTabButton.Stroke.Color = Primary
+
+		if subTabButton.Stroke.Transparency < 0.5 and (p89 or now - subTabButton.SwitchTick > 0.2) then
+			subTabButton.Frame.BackgroundColor3 = v1021
+			subTabButton.Label.TextColor3 = Primary
+		end
+	end
+
+	for _, button in ipairs(t2.value67.Buttons) do
+		local v1051 = p89 or now - button.HoverTick > 0.22
+
+		if button.IsHovered then
+			if v1051 then
+				button.Stroke.Color = Primary
+
+				if button.Badge then
+					button.Badge.BackgroundColor3 = Primary
+				end
+
+				if button.BadgeText then
+					button.BadgeText.TextColor3 = t2.value12.Black
+				end
+			end
+		elseif v1051 then
+			button.Stroke.Color = t2.value12.LightSlateBorder
+
+			if button.Badge then
+				button.Badge.BackgroundColor3 = t2.value12.SteelBlue
+			end
+
+			if button.BadgeText then
+				button.BadgeText.TextColor3 = Primary
+			end
+
+			if p89 then
+				button.Card.BackgroundColor3 = t2.value12.SlateBlue
+			end
+		end
+	end
+
+	for _, toggle in ipairs(t2.value67.Toggles) do
+		toggle.OnLabel.TextColor3 = Primary
+
+		if toggle.Knob.Position.X.Scale > 0.5 and (p89 or now - toggle.StateTick > 0.26) then
+			toggle.Bg.BackgroundColor3 = v1021
+			toggle.Stroke.Color = Primary
+			toggle.Knob.BackgroundColor3 = Primary
+		end
+	end
+
+	for _, dropdownItem in ipairs(t2.value67.DropdownItems) do
+		dropdownItem.Dot.BackgroundColor3 = Primary
+
+		if dropdownItem.Dot.Visible then
+			dropdownItem.Frame.BackgroundColor3 = v1021
+			dropdownItem.Frame.BackgroundTransparency = 0
+		end
+	end
+
+	for _, sliderFill in ipairs(t2.value67.SliderFills) do
+		sliderFill.BackgroundColor3 = Primary
+	end
+
+	for _, input in ipairs(t2.value67.Inputs) do
+		local v1060 = p89 or now - input.FocusTick > 0.18
+
+		if input.IsFocused and v1060 then
+			input.Stroke.Color = Primary
+		end
+	end
+
+	v957()
+
+	local value54 = t2.value54
+
+	if value54 then
+		value54 = t2.value54.Gui
+	end
+
+	if not value54 then
+		return
+	end
+
+	if t2.value54.Scroll then
+		t2.value54.Scroll.ScrollBarImageColor3 = Primary
+	end
+
+	for i = #t2.value67.ServerCards, 1, -1 do
+		local v1063 = t2.value67.ServerCards[i]
+
+		if v1063.Card and v1063.Card.Parent then
+			if v1063.IsCurrent then
+				v1063.Stroke.Color = Primary
+
+				if p89 or now - v1063.CardHoverTick > 0.22 then
+					v1063.Card.BackgroundColor3 = v1063.IsCardHovered and v1021 or v1022
+				end
+			end
+
+			v1063.BtnJoin.BackgroundColor3 = v1025
+		else
+			table.remove(t2.value67.ServerCards, i)
+		end
+	end
+
+	local Frame
+
+	if not t2.value54.Window then
+		v1141 = t2.value54.SortButtons
+
+		if v1141 then
+			v1141 = t2.value54.CurrentSort
+		end
+
+		if not v1141 then
+			return
+		end
+
+		v1142 = t2.value54.SortButtons[t2.value54.CurrentSort]
+
+		if v1142 then
+			Frame = v1142.Frame
+		else
+			Frame = v1142
+		end
+
+		if not Frame then
+			return
+		end
+
+		v1142.Frame.BackgroundColor3 = v1025
+
+		return
+	end
+
+	for _, descendant in ipairs(t2.value54.Window:GetDescendants()) do
+		local isTextLabel = descendant:IsA("TextLabel")
+
+		if isTextLabel then
+			isTextLabel = descendant.Text == "SERVER LIST"
+		end
+
+		if isTextLabel then
+			descendant.TextColor3 = Primary
+
+			break
+		end
+	end
+
+	local SortButtons = t2.value54.SortButtons
+
+	if SortButtons then
+		SortButtons = t2.value54.CurrentSort
+	end
+
+	if not SortButtons then
+		return
+	end
+
+	local v1069 = t2.value54.SortButtons[t2.value54.CurrentSort]
+
+	if v1069 then
+		Frame = v1069.Frame
+	else
+		Frame = v1069
+	end
+
+	if not Frame then
+		return
+	end
+
+	v1069.Frame.BackgroundColor3 = v1025
+end
+
+t2.value39("Accent Color")
+t2.value62 = color37({
+	Text = "Accent Color",
+	Default = t2.value60.BasePrimary,
+	Callback = function(p90)
+		if t2.value56 then
+			return
+		end
+
+		t2.value60.BasePrimary = p90
+		t2.value60.CurrentPreset = "Custom"
+
+		local value63 = t2.value63
+
+		if value63 then
+			value63 = t2.value63:Get() ~= "Custom"
+		end
+
+		if not value63 then
+			t2.value71(p90, true)
+
+			return
+		end
+
+		t2.value63:Set("Custom", true)
+		t2.value71(p90, true)
+	end
+})
+t2.value29 = nil
+t2.value30 = nil
+t2.value39("Theme Presets")
+t2.value63 = t2.value42({
+	Text = "Select Preset",
+	List = color36,
+	Default = "Default",
+	Callback = function(p91)
+		if t2.value56 then
+			return
+		end
+
+		local v1071 = t2.value58[p91]
+
+		if not v1071 then
+			return
+		end
+
+		t2.value60.CurrentPreset = p91
+		t2.value60.BasePrimary = v1071
+		t2.value56 = true
+		t2.value62:Set(v1071)
+		t2.value56 = false
+		t2.value71(v1071, true)
+	end
+})
+t2.value40("Randomize Theme", function()
+	local v1072 = (t2.value60.BasePrimary:ToHSV() + t2.value57:NextNumber(0.18, 0.82)) % 1
+	local v1073 = t2.value57:NextNumber(0.7, 1)
+	local v1075 = t2.value57:NextNumber(0.88, 1)
+	local color313 = Color3.fromHSV(v1072, v1073, v1075)
+
+	t2.value60.BasePrimary = color313
+	t2.value60.CurrentPreset = "Custom"
+	t2.value56 = true
+	t2.value62:Set(color313)
+
+	if not t2.value63 then
+		t2.value56 = false
+		t2.value71(color313, true)
+
+		return
+	end
+
+	t2.value63:Set("Custom", true)
+	t2.value56 = false
+	t2.value71(color313, true)
+end, true)
+t2.value29 = nil
+t2.value30 = nil
+t2.value39("Dynamic Effects")
+t2.value64 = t2.value42({
+	Text = "Select Effect Mode",
+	List = t2.value59,
+	Default = "Default",
+	Callback = function(p92)
+		if t2.value56 then
+			return
+		end
+
+		t2.value60.EffectMode = p92
+
+		if p92 ~= "Default" then
+			return
+		end
+
+		t2.value71(t2.value60.BasePrimary, true)
+	end
+})
+t1.value17 = 5
+color39 = t2.value60.EffectSpeed
+t2.value65 = t1.value20({
+	Text = "Effect Speed",
+	Min = t1.value17,
+	Max = 100,
+	Default = color39,
+	Callback = function(p93)
+		t2.value60.EffectSpeed = p93
+	end
+})
+t2.value7.RenderStepped:Connect(function(dt)
+	if t2.value60.EffectMode == "Default" then
+		return
+	end
+
+	local v1076 = not t2.value13.Visible
+
+	if v1076 then
+		v1076 = not t2.value45.Visible
+
+		if v1076 then
+			local value54 = t2.value54
+
+			if value54 then
+				value54 = t2.value54.Window
+
+				if value54 then
+					value54 = t2.value54.Window.Visible
+				end
+			end
+
+			v1076 = not value54
+		end
+	end
+
+	if v1076 then
+		return
+	end
+
+	t2.value60.EffectTime = t2.value60.EffectTime + dt * (t2.value60.EffectSpeed / 25)
+
+	if t2.value60.EffectMode == "Rainbow" then
+		local v1078 = t2.value60.EffectTime * 0.15 % 1
+		local color313 = Color3.fromHSV(v1078, 0.95, 1)
+
+		t2.value71(color313, false)
+
+		return
+	end
+
+	if t2.value60.EffectMode ~= "Wave" then
+		return
+	end
+
+	local v1080, v1081, v1082 = t2.value60.BasePrimary:ToHSV()
+	local v1083 = t2.value60.EffectTime * 1.6
+	local v1084 = (v1080 + math.sin(v1083) * 0.14) % 1
+	local v1085 = v1081 < 0.15 and 0.65 or v1081
+	local v1086 = math.clamp(v1085, 0, 1)
+	local color313 = Color3.fromHSV(v1084, v1086, v1082)
+
+	t2.value71(color313, false)
+end)
+t2.value29 = nil
+t2.value30 = nil
+t2.value39("Config")
+t2.value40("Save Current Theme", function()
+	if not writefile then
+		return
+	end
+
+	local t52 = {
+		AccentHex = t2.value60.BasePrimary:ToHex(),
+		Preset = t2.value60.CurrentPreset,
+		EffectMode = t2.value60.EffectMode,
+		EffectSpeed = t2.value60.EffectSpeed
+	}
+
+	pcall(writefile, t2.value55, t2.value10:JSONEncode(t52))
+end)
+t2.value40("Load Saved Theme", function()
+	local isfile_ = isfile
+
+	if isfile_ then
+		isfile_ = readfile
+
+		if isfile_ then
+			isfile_ = isfile(t2.value55)
+		end
+	end
+
+	if not isfile_ then
+		return
+	end
+
+	local function v1090()
+		return t2.value10:JSONDecode(unpack_({ readfile(t2.value55) }))
+	end
+
+	local ok, result = pcall(v1090)
+
+	if ok then
+		ok = type(result) == "table"
+	end
+
+	if not ok then
+		return
+	end
+
+	t2.value56 = true
+
+	if result.AccentHex then
+		local ok2, basePrimary = pcall(Color3.fromHex, result.AccentHex)
+
+		if ok2 and basePrimary then
+			t2.value60.BasePrimary = basePrimary
+			t2.value62:Set(basePrimary)
+		end
+	end
+
+	local Preset = result.Preset
+
+	if Preset then
+		Preset = t2.value58[result.Preset]
+	end
+
+	if Preset then
+		t2.value60.CurrentPreset = result.Preset
+
+		if t2.value63 then
+			t2.value63:Set(result.Preset, true)
+		end
+	end
+
+	local EffectSpeed = result.EffectSpeed
+
+	if type(EffectSpeed) == "number" then
+		local value60 = t2.value60
+		local EffectSpeed2 = result.EffectSpeed
+
+		value60.EffectSpeed = math.clamp(EffectSpeed2, 5, 100)
+
+		if t2.value65 then
+			t2.value65:Set(t2.value60.EffectSpeed)
+		end
+	end
+
+	local EffectMode = result.EffectMode
+
+	if EffectMode then
+		EffectMode = table.find(t2.value59, result.EffectMode)
+	end
+
+	if not EffectMode then
+		t2.value56 = false
+		t2.value71(t2.value60.BasePrimary, true)
+
+		return
+	end
+
+	t2.value60.EffectMode = result.EffectMode
+
+	if not t2.value64 then
+		t2.value56 = false
+		t2.value71(t2.value60.BasePrimary, true)
+
+		return
+	end
+
+	t2.value64:Set(result.EffectMode, true)
+	t2.value56 = false
+	t2.value71(t2.value60.BasePrimary, true)
+end)
+t2.value29 = nil
+t2.value30 = nil
+
+for _, descendant in ipairs(t2.value25:GetDescendants()) do
+	t2.value70(descendant)
+end
+
+t2.value25.DescendantAdded:Connect(function(descendant)
+	task.defer(t2.value70, descendant)
+end)
+color310:Set("Config")
+t1.value17 = "/Autoload.json"
+t2.value72 = "SosiskomrasHub/Configs"
+t2.value73 = "SosiskomrasHub/Autoload.json"
+color310 = makefolder
+
+if color310 then
+	t1.value14 = color312
+	color310 = isfolder
+
+	if color310 then
+		color310 = not isfolder(t2.value72)
+	end
+
+	color312 = t1.value14
+end
+
+if color310 then
+	pcall(makefolder, t2.value72)
+end
+
+function t2.value74()
+	local isfile_ = isfile
+
+	if isfile_ then
+		isfile_ = readfile
+
+		if isfile_ then
+			isfile_ = isfile(t2.value73)
+		end
+	end
+
+	if not isfile_ then
+		return nil
+	end
+
+	local ok, result = pcall(function()
+		return t2.value10:JSONDecode(unpack_({ readfile(t2.value73) }))
+	end)
+	local v1105 = ok and type(result) == "table"
+
+	if v1105 then
+	elseif v1105 then
+		return result.AutoLoadConfig
+	else
+		return nil
+	end
+
+	local AutoLoadConfig = result.AutoLoadConfig
+
+	if type(AutoLoadConfig) == "string" then
+		v1105 = result.AutoLoadConfig ~= ""
+	else
+		v1105 = false
+	end
+
+	if v1105 then
+		return result.AutoLoadConfig
+	else
+		return nil
+	end
+end
+function t1.value14(p94)
+	return type(p94) == "string" and (p94.gsub(p94, "[\\/:*?\"<>|]", ""):match("^%s*(.-)%s*$") or "") or ""
+end
+
+t2.value75 = t1.value14
+
+function t2.value76(p95)
+	return t2.value72 .. "/" .. p95 .. ".json"
+end
+
+t2.value77 = {}
+color312 = listfiles
+
+if color312 then
+	color312 = isfolder
+
+	if color312 then
+		color312 = isfolder(t2.value72)
+	end
+end
+
+if color312 then
+	color312, color310 = pcall(listfiles, t2.value72)
+
+	if color312 then
+		color312 = type(color310) == "table"
+	end
+
+	if color312 then
+		for _, v in ipairs(color310) do
+			v = v:match("([^/\\]+)%.json$")
+
+			if v then
+				color38 = t2.value77
+				table.insert(color38, v)
+			end
+		end
+	end
+end
+
+color312 = table.sort
+color310 = t2.value77
+t2.value78 = nil
+color312(color310)
+
+function t2.value79(p96)
+	local v1109 = p96:lower()
+
+	for _, v in ipairs(t2.value77) do
+		if v:lower() == v1109 then
+			return true
+		end
+	end
+
+	return false
+end
+
+t2.value80 = nil
+
+function t1.value6(p97)
+	if not t2.value78 then
+		return
+	end
+
+	t2.value78:Clear()
+	t2.value78:Add(t2.value77)
+
+	local v1112
+
+	if p97 then
+		v1112 = table.find(t2.value77, p97)
+	else
+		v1112 = p97
+	end
+
+	if v1112 then
+		t2.value78:Set(p97, true)
+
+		return
+	end
+
+	if not (#t2.value77 > 0) then
+		return
+	end
+
+	t2.value78:Set(t2.value77[1], true)
+end
+
+t2.value78 = nil
+t2.value81 = nil
+t2.value81 = t1.value6
+
+function t2.value82(p98)
+	if not writefile then
+		return
+	end
+
+	local v1113 = t2.value75(p98)
+
+	if v1113 == "" and true or t2.value79(v1113) then
+		return
+	end
+
+	local value77 = t2.value77
+
+	table.insert(value77, v1113)
+	table.sort(t2.value77)
+	t2.value81(v1113)
+
+	local value80 = t2.value80
+
+	value80.Set(value80, "", true)
+
+	local t53 = {}
+
+	for k, v in pairs(t2.value33) do
+		local v1119 = v.Controller:Get()
+
+		if v.Type == "ColorPicker" then
+			if typeof(v1119) == "Color3" then
+				t53[k] = v1119:ToHex()
+			end
+		else
+			t53[k] = v1119
+		end
+	end
+
+	local json = t2.value10:JSONEncode(t53)
+	local v1121 = t2.value76(v1113)
+
+	task.spawn(function()
+		local makefolder_ = makefolder
+
+		if makefolder_ then
+			makefolder_ = isfolder
+
+			if makefolder_ then
+				makefolder_ = not isfolder(t2.value72)
+			end
+		end
+
+		if not makefolder_ then
+			pcall(writefile, v1121, json)
+
+			return
+		end
+
+		pcall(makefolder, t2.value72)
+		pcall(writefile, v1121, json)
+	end)
+end
+function t2.value83(p99)
+	if not writefile or (type(p99) ~= "string" and true or p99 == "") then
+		return
+	end
+
+	local t54 = {}
+
+	for k, v in pairs(t2.value33) do
+		local v1126 = v.Controller:Get()
+
+		if v.Type == "ColorPicker" then
+			if typeof(v1126) == "Color3" then
+				t54[k] = v1126:ToHex()
+			end
+		else
+			t54[k] = v1126
+		end
+	end
+
+	local value10 = t2.value10
+	local v1128 = value10.JSONEncode(value10, t54)
+	local v1129 = t2.value76(p99)
+
+	task.spawn(function()
+		pcall(writefile, v1129, v1128)
+	end)
+end
+function t2.value84(p100)
+	if type(p100) ~= "string" and true or p100 == "" then
+		return
+	end
+
+	local v1130 = t2.value76(p100)
+	local isfile_ = isfile
+
+	if isfile_ then
+		isfile_ = readfile
+
+		if isfile_ then
+			isfile_ = isfile(v1130)
+		end
+	end
+
+	if not isfile_ then
+		return
+	end
+
+	local function v1132()
+		return t2.value10:JSONDecode(unpack_({ readfile(v1130) }))
+	end
+
+	local ok, result = pcall(v1132)
+	local v1135, Controller, v1137, v1138, v1139, v1140, v1143, ok2, result2, v1144
+
+	if not ok then
+		if ok then
+			for k, v in pairs(result) do
+				v1135 = t2.value33[k]
+
+				if v1135 then
+					Controller = v1135.Controller
+				else
+					Controller = v1135
+				end
+
+				if Controller then
+					if v1135.Type == "Toggle" then
+						v1137 = type(v) == "boolean"
+					else
+						v1137 = false
+					end
+
+					if v1137 then
+						v1135.Controller:Set(v)
+					else
+						if v1135.Type == "Slider" then
+							v1138 = type(v) == "number"
+						else
+							v1138 = false
+						end
+
+						if v1138 then
+							v1135.Controller:Set(v)
+						else
+							v1139 = v1135.Type == "Dropdown"
+
+							if v1139 then
+								v1139 = type(v) == "string" and true or type(v) == "table"
+							end
+
+							if v1139 then
+								v1135.Controller:Set(v)
+							else
+								if v1135.Type == "Input" then
+									v1140 = type(v) == "string"
+								else
+									v1140 = false
+								end
+
+								if v1140 then
+									v1135.Controller:Set(v)
+								else
+									if v1135.Type == "ColorPicker" then
+										v1143 = type(v) == "string"
+									else
+										v1143 = false
+									end
+
+									if v1143 then
+										ok2, result2 = pcall(Color3.fromHex, v)
+
+										if ok2 and result2 then
+											v1135.Controller:Set(result2)
+										end
+									else
+										if v1135.Type == "WaypointManager" then
+											v1144 = type(v) == "table"
+										else
+											v1144 = false
+										end
+
+										if v1144 then
+											v1135.Controller:Set(v)
+										end
+									end
+								end
+							end
+						end
+					end
+				end
+			end
+		end
+
+		return
+	end
+
+	ok = type(result) == "table"
+
+	if ok then
+		for k, v in pairs(result) do
+			v1135 = t2.value33[k]
+
+			if v1135 then
+				Controller = v1135.Controller
+			else
+				Controller = v1135
+			end
+
+			if Controller then
+				if v1135.Type == "Toggle" then
+					v1137 = type(v) == "boolean"
+				else
+					v1137 = false
+				end
+
+				if v1137 then
+					v1135.Controller:Set(v)
+				else
+					if v1135.Type == "Slider" then
+						v1138 = type(v) == "number"
+					else
+						v1138 = false
+					end
+
+					if v1138 then
+						v1135.Controller:Set(v)
+					else
+						v1139 = v1135.Type == "Dropdown"
+
+						if v1139 then
+							v1139 = type(v) == "string" and true or type(v) == "table"
+						end
+
+						if v1139 then
+							v1135.Controller:Set(v)
+						else
+							if v1135.Type == "Input" then
+								v1140 = type(v) == "string"
+							else
+								v1140 = false
+							end
+
+							if v1140 then
+								v1135.Controller:Set(v)
+							else
+								if v1135.Type == "ColorPicker" then
+									v1143 = type(v) == "string"
+								else
+									v1143 = false
+								end
+
+								if v1143 then
+									ok2, result2 = pcall(Color3.fromHex, v)
+
+									if ok2 and result2 then
+										v1135.Controller:Set(result2)
+									end
+								else
+									if v1135.Type == "WaypointManager" then
+										v1144 = type(v) == "table"
+									else
+										v1144 = false
+									end
+
+									if v1144 then
+										v1135.Controller:Set(v)
+									end
+								end
+							end
+						end
+					end
+				end
+			end
+		end
+	end
+end
+function t2.value85(p101)
+	if type(p101) ~= "string" and true or p101 == "" then
+		return
+	end
+
+	local v1149 = table.find(t2.value77, p101)
+
+	if not v1149 then
+		return
+	end
+
+	table.remove(t2.value77, v1149)
+	t2.value81(nil)
+
+	if t2.value74() == p101 and writefile then
+		pcall(writefile, t2.value73, t2.value10:JSONEncode({
+			AutoLoadConfig = ""
+		}))
+	end
+
+	local v1150 = t2.value76(p101)
+
+	task.spawn(function()
+		if not delfile then
+			return
+		end
+
+		pcall(delfile, v1150)
+	end)
+end
+
+t2.value39("Create Config")
+t2.value80 = t2.value43({
+	Text = "Config Name",
+	Placeholder = "Enter name..."
+})
+
+function t1.value1()
+	t2.value82(t2.value80:Get())
+end
+
+t2.value40("Create & Save Config", t1.value1)
+t2.value29 = nil
+t2.value30 = nil
+t2.value39("Manage Config")
+t2.value86 = nil
+t2.value87 = false
+t1.value1 = t2.value77[1]
+
+function t1.value3(p102)
+	local value86 = t2.value86
+
+	if value86 then
+		value86 = t2.value86:Get()
+
+		if value86 then
+			if p102 then
+				value86 = p102 ~= ""
+			else
+				value86 = p102
+			end
+		end
+	end
+
+	if not value86 then
+		return
+	end
+
+	if not writefile then
+		return
+	end
+
+	pcall(writefile, t2.value73, t2.value10:JSONEncode({
+		AutoLoadConfig = p102 or ""
+	}))
+end
+
+t1.value1 = t2.value42({
+	Text = "Select Config",
+	Placeholder = "Select",
+	List = t2.value77,
+	Default = t1.value1,
+	Callback = t1.value3
+})
+t2.value78 = t1.value1
+
+function t1.value1()
+	local v1152 = t2.value78:Get()
+
+	if not v1152 then
+		return
+	end
+
+	t2.value83(v1152)
+end
+function t1.value3(p103)
+	if t2.value87 then
+		return
+	end
+
+	local v1153 = t2.value78:Get()
+
+	if p103 then
+		local v1154
+
+		if v1153 then
+			v1154 = v1153 ~= ""
+		else
+			v1154 = v1153
+		end
+
+		if v1154 then
+			if writefile then
+				pcall(writefile, t2.value73, t2.value10:JSONEncode({
+					AutoLoadConfig = v1153 or ""
+				}))
+
+				return
+			else
+				return
+			end
+		end
+
+		task.defer(function()
+			t2.value87 = true
+			t2.value86:Set(false, true)
+			t2.value87 = false
+		end)
+
+		return
+	end
+
+	if t2.value74() ~= v1153 then
+		return
+	end
+
+	if not writefile then
+		return
+	end
+
+	pcall(writefile, t2.value73, t2.value10:JSONEncode({
+		AutoLoadConfig = ""
+	}))
+end
+
+t2.value86 = t2.value41("Auto Load Config", t1.value3)
+t2.value40("Save Selected Config", t1.value1)
+
+function t1.value1()
+	local v1155 = t2.value78:Get()
+
+	if not v1155 then
+		return
+	end
+
+	t2.value84(v1155)
+end
+
+t2.value40("Load Selected Config", t1.value1)
+
+function t1.value1()
+	local v1156 = t2.value78:Get()
+
+	if not v1156 then
+		return
+	end
+
+	t2.value85(v1156)
+end
+
+t2.value40("Delete Selected Config", t1.value1)
+t2.value88 = t2.value78.Set
+
+function t1.value1(p104, p105, p106)
+	t2.value88(p104, p105, p106)
+	t2.value87 = true
+	t2.value86:Set(t2.value74() == p105, true)
+	t2.value87 = false
+end
+
+t2.value78.Set = t1.value1
+t2.value29 = nil
+t2.value30 = nil
+t1.value1 = getgenv()
+t1.value1.SosiskomrasHub = {
+	ScreenGui = t1.value2,
+	mainFrame = t2.value13,
+	sidebarHeaderText = t2.value24,
+	sidebarSubheaderText = color311,
+	AppImages = value2,
+	CreateSidebarButton = t1.value4,
+	CreateTab = t1.value15,
+	ShowTab = t2.value38,
+	CreateSubTabs = t1.value21,
+	CreateBlock = t2.value39,
+	EndBlock = color34,
+	CreateButton = t2.value40,
+	CreateToggle = t2.value41,
+	CreateSlider = t1.value20,
+	CreateDropdown = t2.value42,
+	CreateColorPicker = color37,
+	CreateInput = t2.value43,
+	CreateWaypointSystem = color33,
+	CreateSpectateSystem = color35,
+	LoadAutoload = function()
+		local v1157 = t2.value74()
+		local isfile_, value77
+
+		if v1157 then
+			isfile_ = isfile
+
+			if not isfile_ then
+				if isfile_ then
+					if t2.value79(v1157) then
+						t2.value78:Set(v1157, true)
+					else
+						value77 = t2.value77
+						table.insert(value77, v1157)
+						table.sort(t2.value77)
+						t2.value81(v1157)
+					end
+
+					t2.value87 = true
+					t2.value86:Set(true, true)
+					t2.value87 = false
+					t2.value84(v1157)
+				end
+
+				return
+			end
+
+			isfile_ = isfile(t2.value76(v1157))
+		else
+			isfile_ = v1157
+		end
+
+		if isfile_ then
+			if t2.value79(v1157) then
+				t2.value78:Set(v1157, true)
+			else
+				value77 = t2.value77
+				table.insert(value77, v1157)
+				table.sort(t2.value77)
+				t2.value81(v1157)
+			end
+
+			t2.value87 = true
+			t2.value86:Set(true, true)
+			t2.value87 = false
+			t2.value84(v1157)
+		end
+	end
+}
