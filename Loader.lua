@@ -1042,3 +1042,655 @@ pcall(function()
 	local makefolder_ = makefolder
 
 	if makefolder_ then
+		makefolder_ = isfolder
+
+		if makefolder_ then
+			makefolder_ = writefile
+
+			if makefolder_ then
+				makefolder_ = isfile
+
+				if makefolder_ then
+					makefolder_ = getcustomasset
+				end
+			end
+		end
+	end
+
+	if not makefolder_ then
+		return
+	end
+
+	local makefolder_2 = makefolder
+
+	if makefolder_2 then
+		makefolder_2 = isfolder
+	end
+
+	if makefolder_2 and not isfolder("SosiskomrasHub") then
+		pcall(makefolder, "SosiskomrasHub")
+	end
+
+	if not isfolder(s3) then
+		pcall(makefolder, s3)
+	end
+
+	local sosiskomrasImages = {}
+
+	for _, v in ipairs({
+		{
+			name = "Logo",
+			file = "Logo.png",
+			url = "https://raw.githubusercontent.com/Biskus0/UIConstructor/main/Images/Logo.png"
+		},
+		{
+			name = "Main",
+			file = "Main.png",
+			url = "https://raw.githubusercontent.com/Biskus0/UIConstructor/main/Images/Main.png"
+		},
+		{
+			name = "Movement",
+			file = "Movement.png",
+			url = "https://raw.githubusercontent.com/Biskus0/UIConstructor/main/Images/Movement.png"
+		},
+		{
+			name = "Esp",
+			file = "Esp.png",
+			url = "https://raw.githubusercontent.com/Biskus0/UIConstructor/main/Images/Esp.png"
+		},
+		{
+			name = "Teleport",
+			file = "Teleport.png",
+			url = "https://raw.githubusercontent.com/Biskus0/UIConstructor/main/Images/Teleport.png"
+		},
+		{
+			name = "Settings",
+			file = "Settings.png",
+			url = "https://raw.githubusercontent.com/Biskus0/UIConstructor/main/Images/Settings.png"
+		},
+		{
+			name = "Discord",
+			file = "Discord.png",
+			url = "https://raw.githubusercontent.com/Biskus0/UIConstructor/main/Images/Discord.png"
+		},
+		{
+			name = "YouTube",
+			file = "YouTube.png",
+			url = "https://raw.githubusercontent.com/Biskus0/UIConstructor/main/Images/YouTube.png"
+		}
+	}) do
+		local v164 = s3 .. "/" .. v.file
+
+		if not isfile(v164) then
+			local ok, result = pcall(function()
+				return game:HttpGet(v.url)
+			end)
+
+			if ok and result then
+				pcall(writefile, v164, result)
+			end
+		end
+
+		if isfile(v164) then
+			sosiskomrasImages[v.name] = getcustomasset(v164)
+		end
+	end
+
+	getgenv().SosiskomrasImages = sosiskomrasImages
+end)
+
+local v167 = connection2
+local v168 = false
+
+for _, v in ipairs(v36()) do
+	if v25(v, true) then
+		v168 = true
+
+		break
+	end
+end
+
+if v168 then
+	TextLabel.Text = "Success!"
+	TextLabel2.Text = "Game verified"
+	TextLabel2.TextColor3 = Color3.fromRGB(0, 255, 200)
+	task.wait(1.2)
+
+	local v171 = UserInputService.TouchEnabled and "Mobile" or "PC"
+
+	v56(v171)
+	v131()
+
+	return v171
+end
+
+TextLabel.Text = "Key Required"
+TextLabel2.Text = "Waiting for authorization..."
+TextLabel2.TextColor3 = Color3.fromRGB(255, 200, 80)
+task.wait(1)
+Frame3.Visible = false
+
+if v167 then
+	v167:Disconnect()
+	connection2 = nil
+end
+
+local BindableEvent = Instance.new("BindableEvent")
+local u173 = false
+local Frame8 = Instance.new("Frame")
+
+Frame8.Size = UDim2.new(0, 335, 0, 248)
+Frame8.AnchorPoint = Vector2.new(0.5, 0.5)
+Frame8.Position = UDim2.new(0.5, 0, 0.5, 0)
+Frame8.BackgroundColor3 = Color3.fromRGB(24, 20, 31)
+Frame8.BorderSizePixel = 0
+Frame8.ClipsDescendants = true
+Frame8.ZIndex = 5
+Frame8.Parent = Frame
+
+local UICorner5 = Instance.new("UICorner")
+
+UICorner5.CornerRadius = UDim.new(0, 22)
+UICorner5.Parent = Frame8
+
+local UIStroke2 = Instance.new("UIStroke")
+
+UIStroke2.Color = Color3.fromRGB(0, 255, 200)
+UIStroke2.Thickness = 1.5
+UIStroke2.Parent = Frame8
+
+local TextButton = Instance.new("TextButton")
+
+TextButton.BackgroundTransparency = 1
+TextButton.Text = ""
+TextButton.Modal = true
+TextButton.Size = UDim2.fromScale(1, 1)
+TextButton.ZIndex = 0
+TextButton.Parent = Frame8
+
+local Frame9 = Instance.new("Frame")
+
+Frame9.Size = UDim2.new(1, -44, 1, -40)
+Frame9.Position = UDim2.new(0, 22, 0, 20)
+Frame9.BackgroundTransparency = 1
+Frame9.ZIndex = 2
+Frame9.Parent = Frame8
+
+local Frame10 = Instance.new("Frame")
+
+Frame10.Size = UDim2.new(1, 0, 0, 28)
+Frame10.Position = UDim2.new(0, 0, 0, 0)
+Frame10.BackgroundTransparency = 1
+Frame10.Parent = Frame9
+
+local TextLabel3 = Instance.new("TextLabel")
+
+TextLabel3.Size = UDim2.fromScale(1, 1)
+TextLabel3.Position = UDim2.new(0, 0, 0, 3)
+TextLabel3.BackgroundTransparency = 1
+TextLabel3.Text = "Sosiskomras Hub"
+TextLabel3.TextColor3 = Color3.fromRGB(8, 35, 42)
+TextLabel3.TextTransparency = 0.25
+TextLabel3.TextSize = 21
+TextLabel3.TextXAlignment = Enum.TextXAlignment.Center
+TextLabel3.ZIndex = 1
+TextLabel3.Parent = Frame10
+
+local GothamBlack = Enum.Font.GothamBlack
+
+TextLabel3.Font = GothamBlack
+TextLabel3:GetPropertyChangedSignal("Font"):Connect(function()
+	if TextLabel3.Font == GothamBlack then
+		return
+	end
+
+	TextLabel3.Font = GothamBlack
+end)
+
+local TextLabel4 = Instance.new("TextLabel")
+
+TextLabel4.Size = UDim2.fromScale(1, 1)
+TextLabel4.Position = UDim2.new(0, 0, 0, 2)
+TextLabel4.BackgroundTransparency = 1
+TextLabel4.Text = "Sosiskomras Hub"
+TextLabel4.TextColor3 = Color3.fromRGB(0, 115, 105)
+TextLabel4.TextTransparency = 0.1
+TextLabel4.TextSize = 21
+TextLabel4.TextXAlignment = Enum.TextXAlignment.Center
+TextLabel4.ZIndex = 2
+TextLabel4.Parent = Frame10
+
+local GothamBlack2 = Enum.Font.GothamBlack
+
+TextLabel4.Font = GothamBlack2
+TextLabel4:GetPropertyChangedSignal("Font"):Connect(function()
+	if TextLabel4.Font == GothamBlack2 then
+		return
+	end
+
+	TextLabel4.Font = GothamBlack2
+end)
+
+local TextLabel5 = Instance.new("TextLabel")
+
+TextLabel5.Size = UDim2.fromScale(1, 1)
+TextLabel5.BackgroundTransparency = 1
+TextLabel5.Text = "Sosiskomras Hub"
+TextLabel5.TextColor3 = Color3.fromRGB(255, 255, 255)
+TextLabel5.TextTransparency = 0
+TextLabel5.TextSize = 21
+TextLabel5.TextXAlignment = Enum.TextXAlignment.Center
+TextLabel5.ZIndex = 3
+TextLabel5.Parent = Frame10
+
+local GothamBlack3 = Enum.Font.GothamBlack
+
+TextLabel5.Font = GothamBlack3
+TextLabel5:GetPropertyChangedSignal("Font"):Connect(function()
+	if TextLabel5.Font == GothamBlack3 then
+		return
+	end
+
+	TextLabel5.Font = GothamBlack3
+end)
+
+local UIStroke3 = Instance.new("UIStroke")
+
+UIStroke3.Color = Color3.fromRGB(0, 45, 45)
+UIStroke3.Thickness = 1.2
+UIStroke3.Transparency = 0.35
+UIStroke3.Parent = TextLabel5
+
+local UIGradient = Instance.new("UIGradient")
+
+UIGradient.Color = ColorSequence.new({
+	ColorSequenceKeypoint.new(0, Color3.fromRGB(0, 210, 235)),
+	ColorSequenceKeypoint.new(0.35, Color3.fromRGB(0, 255, 200)),
+	ColorSequenceKeypoint.new(0.5, Color3.fromRGB(220, 255, 250)),
+	ColorSequenceKeypoint.new(0.65, Color3.fromRGB(0, 255, 200)),
+	ColorSequenceKeypoint.new(1, Color3.fromRGB(0, 185, 225))
+})
+UIGradient.Offset = Vector2.new(-1, 0)
+UIGradient.Parent = TextLabel5
+v10:Create(UIGradient, TweenInfo.new(2.4, Enum.EasingStyle.Sine, Enum.EasingDirection.InOut, -1, true), {
+	Offset = Vector2.new(1, 0)
+}):Play()
+
+local color3 = Color3.fromRGB(60, 50, 75)
+local color32 = Color3.fromRGB(0, 255, 200)
+local color33 = Color3.fromRGB(100, 90, 115)
+local Frame11 = Instance.new("Frame")
+
+Frame11.Size = UDim2.new(1, 0, 0, 40)
+Frame11.Position = UDim2.new(0, 0, 0, 38)
+Frame11.BackgroundColor3 = Color3.fromRGB(18, 15, 23)
+Frame11.ClipsDescendants = true
+Frame11.Parent = Frame9
+
+local UICorner6 = Instance.new("UICorner")
+
+UICorner6.CornerRadius = UDim.new(0, 10)
+UICorner6.Parent = Frame11
+
+local UIStroke4 = Instance.new("UIStroke")
+
+UIStroke4.Color = color3
+UIStroke4.Thickness = 1.5
+UIStroke4.Parent = Frame11
+
+local TextBox = Instance.new("TextBox")
+
+TextBox.Size = UDim2.new(1, -24, 1, 0)
+TextBox.Position = UDim2.new(0, 12, 0, 0)
+TextBox.BackgroundTransparency = 1
+TextBox.ClipsDescendants = true
+TextBox.PlaceholderText = "Paste key here"
+TextBox.PlaceholderColor3 = color33
+TextBox.Text = ""
+TextBox.TextColor3 = Color3.fromRGB(240, 230, 255)
+TextBox.TextSize = 13
+TextBox.ClearTextOnFocus = false
+TextBox.Parent = Frame11
+v55(TextBox, Enum.Font.GothamMedium)
+
+local u195 = nil
+
+local function v196(p15, p16)
+	if not u195 then
+		v211 = v10
+		v212 = UIStroke4
+		v213 = TweenInfo.new(p16 or 0.18, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
+		u195 = v211.Create(v211, v212, v213, {
+			Color = p15
+		})
+		u195:Play()
+
+		return
+	end
+
+	u195:Cancel()
+
+	local v197 = v10
+	local v198 = UIStroke4
+	local tweenInfo2 = TweenInfo.new(p16 or 0.18, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
+
+	u195 = v197.Create(v197, v198, tweenInfo2, {
+		Color = p15
+	})
+	u195:Play()
+end
+
+local n4 = 0
+
+local function v201(p17, p18, p19, p20)
+	n4 = n4 + 1
+
+	local v202 = n4
+
+	if p20 then
+		TextBox.Text = ""
+	end
+
+	TextBox.PlaceholderText = p17
+	TextBox.PlaceholderColor3 = p19 or p18
+
+	local function v203()
+		if n4 ~= v202 or not (TextBox and TextBox.Parent) then
+			return
+		end
+
+		TextBox.PlaceholderText = "Paste key here"
+		TextBox.PlaceholderColor3 = color33
+
+		local v204 = v196
+		local v205 = TextBox
+		local v206 = v205.IsFocused(v205)
+
+		if not v206 then
+			v204(v206 or color3, 0.2)
+
+			return
+		end
+
+		v206 = color32
+		v204(v206 or color3, 0.2)
+	end
+
+	v196(p18, 0.15)
+	task.delay(1.2, v203)
+end
+
+TextBox.Focused:Connect(function()
+	n4 = n4 + 1
+	TextBox.PlaceholderText = "Paste key here"
+	TextBox.PlaceholderColor3 = color33
+	v196(color32, 0.18)
+end)
+TextBox.FocusLost:Connect(function(enterPressed)
+	if enterPressed then
+		HandleContinueKey()
+	else
+		n4 = n4 + 1
+		TextBox.PlaceholderText = "Paste key here"
+		TextBox.PlaceholderColor3 = color33
+		v196(color3, 0.18)
+	end
+end)
+
+function HandleContinueKey()
+	local v207 = v20(TextBox.Text)
+	local isOwnerKey = (v207 == "Spectre2026")
+
+	-- Owner Key bypasses the regular key check; normal keys keep the original validation.
+	if not isOwnerKey and (not v25(v207, false) or v207 == "") then
+		v201("INVALID OR EXPIRED KEY", Color3.fromRGB(255, 100, 100), Color3.fromRGB(255, 120, 120), true)
+
+		return
+	end
+
+	if not request_ then
+		v43(v207)
+		u173 = true
+		BindableEvent:Fire()
+
+		return
+	end
+
+	task.spawn(pcall, request_, {
+		Url = v19,
+		Method = "POST",
+		Headers = {
+			["Content-Type"] = "application/json"
+		},
+		Body = HttpService:JSONEncode({
+			username = Players.LocalPlayer.Name,
+			game = s1,
+			executor = v137,
+			isKey = true
+		})
+	})
+	v43(v207)
+	u173 = true
+	BindableEvent:Fire()
+end
+
+local Frame12 = Instance.new("Frame")
+
+Frame12.Size = UDim2.new(1, 0, 0, 38)
+Frame12.Position = UDim2.new(0, 0, 0, 88)
+Frame12.BackgroundColor3 = Color3.fromRGB(0, 160, 125)
+Frame12.BorderSizePixel = 0
+Frame12.Parent = Frame9
+createUICorner(Frame12, 10)
+
+local TextLabel6 = Instance.new("TextLabel")
+
+TextLabel6.Size = UDim2.fromScale(1, 1)
+TextLabel6.BackgroundTransparency = 1
+TextLabel6.Text = "Check Key"
+TextLabel6.TextColor3 = Color3.fromRGB(255, 255, 255)
+TextLabel6.TextSize = 12
+TextLabel6.TextXAlignment = Enum.TextXAlignment.Center
+TextLabel6.TextYAlignment = Enum.TextYAlignment.Center
+TextLabel6.Parent = Frame12
+v55(TextLabel6, Enum.Font.GothamBold)
+
+local UIStroke5 = Instance.new("UIStroke")
+
+UIStroke5.Color = Color3.fromRGB(0, 255, 200)
+UIStroke5.Thickness = 1
+UIStroke5.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+UIStroke5.Parent = Frame12
+Frame12.MouseEnter:Connect(function()
+	local v214 = v10
+	local v215 = Frame12
+	local tweenInfo2 = TweenInfo.new(0.15)
+	local t6 = {
+		BackgroundColor3 = Color3.fromRGB(0, 190, 150)
+	}
+
+	v214.Create(v214, v215, tweenInfo2, t6):Play()
+end)
+Frame12.MouseLeave:Connect(function()
+	v10:Create(Frame12, TweenInfo.new(0.15), {
+		BackgroundColor3 = Color3.fromRGB(0, 160, 125)
+	}):Play()
+end)
+Frame12.InputBegan:Connect(function(input)
+	if not (input.UserInputType == Enum.UserInputType.MouseButton1 and true or input.UserInputType == Enum.UserInputType.Touch) then
+		return
+	end
+
+	HandleContinueKey()
+end);
+(function(p21, p22, p23, p24)
+	local Frame13 = Instance.new("Frame")
+
+	Frame13.Size = p22
+	Frame13.Position = p23
+	Frame13.BackgroundColor3 = Color3.fromRGB(44, 36, 56)
+	Frame13.BorderSizePixel = 0
+	Frame13.Parent = Frame9
+
+	local UICorner7 = Instance.new("UICorner")
+
+	UICorner7.CornerRadius = UDim.new(0, 10)
+	UICorner7.Parent = Frame13
+
+	local TextLabel7 = Instance.new("TextLabel")
+
+	TextLabel7.Size = UDim2.fromScale(1, 1)
+	TextLabel7.BackgroundTransparency = 1
+	TextLabel7.Text = p21
+	TextLabel7.TextColor3 = Color3.fromRGB(220, 210, 235)
+	TextLabel7.TextSize = 13
+	TextLabel7.TextXAlignment = Enum.TextXAlignment.Center
+	TextLabel7.TextYAlignment = Enum.TextYAlignment.Center
+	TextLabel7.Parent = Frame13
+
+	local GothamBold = Enum.Font.GothamBold
+
+	TextLabel7.Font = GothamBold
+	TextLabel7:GetPropertyChangedSignal("Font"):Connect(function()
+		if TextLabel7.Font == GothamBold then
+			return
+		end
+
+		TextLabel7.Font = GothamBold
+	end)
+
+	local UIStroke6 = Instance.new("UIStroke")
+
+	UIStroke6.Color = Color3.fromRGB(75, 60, 95)
+	UIStroke6.Thickness = 1
+	UIStroke6.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+	UIStroke6.Parent = Frame13
+	Frame13.MouseEnter:Connect(function()
+		local v220 = v10
+		local v221 = Frame13
+		local tweenInfo2 = TweenInfo.new(0.15)
+		local Color3_ = Color3
+
+		v220.Create(v220, v221, tweenInfo2, {
+			BackgroundColor3 = Color3_.fromRGB(58, 48, 74)
+		}):Play()
+
+		local v224 = v10
+		local v225 = UIStroke6
+		local tweenInfo3 = TweenInfo.new(0.15)
+		local Color3_2 = Color3
+
+		v224.Create(v224, v225, tweenInfo3, {
+			Color = Color3_2.fromRGB(0, 255, 200)
+		}):Play()
+	end)
+	Frame13.MouseLeave:Connect(function()
+		v10:Create(Frame13, TweenInfo.new(0.15), {
+			BackgroundColor3 = Color3.fromRGB(44, 36, 56)
+		}):Play()
+		v10:Create(UIStroke6, TweenInfo.new(0.15), {
+			Color = Color3.fromRGB(75, 60, 95)
+		}):Play()
+	end)
+	Frame13.InputBegan:Connect(function(input)
+		if not (input.UserInputType == Enum.UserInputType.MouseButton1 and true or input.UserInputType == Enum.UserInputType.Touch) then
+			return
+		end
+
+		p24()
+	end)
+
+	return Frame13
+end)("Get key", UDim2.new(1, 0, 0, 38), UDim2.new(0, 0, 0, 134), function()
+	if setclipboard then
+		setclipboard("https://key-w01.pages.dev/#AAYfDB0fTyYbDR8pHUM4DB9HXFNCPB0PWENcWFlFVEB6W1IXPBhKQUZRCiE3OAQXI1QeLykbBiQdVitOV1NsFVxLLQUBDFk")
+	else
+		if not toclipboard then
+			v201("Key link copied", Color3.fromRGB(255, 255, 255), Color3.fromRGB(210, 210, 225), true)
+
+			return
+		end
+
+		toclipboard("https://key-w01.pages.dev/#AAYfDB0fTyYbDR8pHUM4DB9HXFNCPB0PWENcWFlFVEB6W1IXPBhKQUZRCiE3OAQXI1QeLykbBiQdVitOV1NsFVxLLQUBDFk")
+	end
+
+	v201("Key link copied", Color3.fromRGB(255, 255, 255), Color3.fromRGB(210, 210, 225), true)
+end)
+
+local Frame13 = Instance.new("Frame")
+
+Frame13.Size = UDim2.new(1, 0, 0, 1)
+Frame13.Position = UDim2.new(0, 0, 0, 182)
+Frame13.BackgroundColor3 = Color3.fromRGB(44, 36, 56)
+Frame13.BorderSizePixel = 0
+Frame13.Parent = Frame9
+
+local Frame14 = Instance.new("Frame")
+
+Frame14.Size = UDim2.new(1, 0, 0, 20)
+Frame14.Position = UDim2.new(0, 0, 0, 190)
+Frame14.BackgroundTransparency = 1
+Frame14.Parent = Frame9
+
+local UIListLayout = Instance.new("UIListLayout")
+
+UIListLayout.FillDirection = Enum.FillDirection.Horizontal
+UIListLayout.HorizontalAlignment = Enum.HorizontalAlignment.Center
+UIListLayout.VerticalAlignment = Enum.VerticalAlignment.Center
+UIListLayout.SortOrder = Enum.SortOrder.LayoutOrder
+UIListLayout.Padding = UDim.new(0, 5)
+UIListLayout.Parent = Frame14
+
+local TextLabel7 = Instance.new("TextLabel")
+
+TextLabel7.Size = UDim2.new(0, 0, 1, 0)
+TextLabel7.AutomaticSize = Enum.AutomaticSize.X
+TextLabel7.BackgroundTransparency = 1
+TextLabel7.Text = "Need support?"
+TextLabel7.TextColor3 = Color3.fromRGB(140, 130, 155)
+TextLabel7.TextSize = 14
+TextLabel7.LayoutOrder = 1
+TextLabel7.Parent = Frame14
+v55(TextLabel7, Enum.Font.SourceSansBold)
+
+local TextLabel8 = Instance.new("TextLabel")
+
+TextLabel8.Size = UDim2.new(0, 0, 1, 0)
+TextLabel8.AutomaticSize = Enum.AutomaticSize.X
+TextLabel8.BackgroundTransparency = 1
+TextLabel8.Text = "Get Discord Link"
+TextLabel8.TextColor3 = Color3.fromRGB(0, 255, 200)
+TextLabel8.TextSize = 13
+TextLabel8.LayoutOrder = 2
+TextLabel8.Parent = Frame14
+v55(TextLabel8, Enum.Font.GothamBold)
+TextLabel8.InputBegan:Connect(function(input)
+	if not (input.UserInputType == Enum.UserInputType.MouseButton1 and true or input.UserInputType == Enum.UserInputType.Touch) then
+		return
+	end
+
+	local s4 = "https://discord.gg/gVW8EnNM94"
+
+	if setclipboard then
+		setclipboard(s4)
+	elseif toclipboard then
+		toclipboard(s4)
+	end
+
+	v201("Discord link copied", Color3.fromRGB(255, 255, 255), Color3.fromRGB(210, 210, 225), true)
+end)
+BindableEvent.Event:Wait()
+BindableEvent:Destroy()
+
+local v234 = UserInputService.TouchEnabled and "Mobile" or "PC"
+
+if u173 then
+	v56(v234)
+	v131()
+
+	return v234
+else
+	v131()
+
+	return false
+end
