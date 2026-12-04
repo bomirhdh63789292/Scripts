@@ -1,0 +1,6472 @@
+-- This file was generated at discord.gg/syncrypt
+
+local t1 = {}
+local unpack_ = unpack or table.unpack
+
+function t1.value1(p1, p2)
+	local t2 = {}
+
+	for i = 1, #p2 do
+		local v5 = p2[i] - p1 - i % 5
+
+		t2[i] = string.char(v5)
+	end
+
+	return table.concat(t2)
+end
+
+t1.value2 = 103
+t1.value3 = 133
+t1.value4 = t1.value1(16, {
+	t1.value2,
+	119,
+	t1.value3,
+	125,
+	118,
+	138,
+	101,
+	130,
+	135,
+	121,
+	132,
+	125,
+	130,
+	129,
+	130,
+	114,
+	133
+})
+t1.value3 = 132
+t1.value2 = t1.value1(19, {
+	103,
+	t1.value3,
+	137,
+	128,
+	134,
+	127,
+	132,
+	131,
+	137,
+	116,
+	135,
+	93,
+	139,
+	121
+})
+t1.value3 = 117
+t1.value5 = t1.value1(14, {
+	t1.value3,
+	133,
+	127,
+	117,
+	130,
+	120,
+	127,
+	127
+})
+t1.value3 = "getgenv"
+t1.value1 = getgenv()[t1.value4]
+
+local type_ = type
+
+t1.value3 = t1.value1
+
+if type_(t1.value3) ~= t1.value5 then
+	return
+end
+
+local v7 = math.random(100000, 999999)
+
+t1.value6 = 2
+t1.value7 = 3
+t1.value8 = 52
+
+local v8 = game.GameId + t1.value6
+local v9 = bit32.bxor(v8, v7) * t1.value7 + t1.value8
+
+t1.value15 = tostring(v9)
+
+if t1.value3(v7) ~= t1.value15 then
+	return
+end
+
+local now = os.clock()
+
+t1.value10 = "bit32"
+t1.value14 = now
+t1.value10 = 10
+
+while true do
+	t1.value13 = getgenv()
+
+	if t1.value13[t1.value2] then
+		break
+	end
+
+	t1.value13 = os.clock()
+
+	if t1.value13 - t1.value14 > t1.value10 then
+		return
+	end
+
+	task.wait(0.1)
+end
+
+t1.value9 = getgenv()
+t1.value9 = t1.value9[t1.value2]
+getgenv()[t1.value2] = nil
+t1.value13 = t1.value9.ScreenGui
+t1.value12 = t1.value9.mainFrame
+t1.value11 = t1.value9.sidebarHeaderText
+t1.value16 = t1.value9.sidebarSubheaderText
+t1.value17 = t1.value9.AppImages
+t1.value18 = t1.value9.CreateSidebarButton
+t1.value19 = t1.value9.CreateTab
+t1.value1 = t1.value9.ShowTab
+
+local t3 = {
+	value1 = t1.value1
+}
+
+t1.value1 = t1.value9.CreateSubTabs
+t1.value20 = t1.value1
+t3.value2 = t1.value9.CreateBlock
+t3.value3 = t1.value9.EndBlock
+t1.value1 = t1.value9.CreateButton
+t3.value4 = t1.value9.CreateToggle
+t1.value21 = t1.value9.CreateSlider
+t3.value5 = t1.value9.CreateDropdown
+t1.value22 = t1.value9.CreateColorPicker
+t1.value1 = t1.value9.CreateInput
+t1.value1 = t1.value9.CreateWaypointSystem
+t1.value23 = t1.value1
+t1.value1 = t1.value9.CreateSpectateSystem
+t1.value24 = t1.value1
+t1.value25 = t1.value9.LoadAutoload
+t3.value6 = game:GetService("Players")
+t1.value1 = t3.value6.LocalPlayer
+t3.value7 = t1.value1
+t3.value7:WaitForChild("PlayerGui")
+t3.value8 = game:GetService("UserInputService")
+t3.value9 = game:GetService("TweenService")
+game:GetService("VirtualInputManager")
+game:GetService("VirtualUser")
+t3.value10 = game:GetService("RunService")
+game:GetService("Lighting")
+t1.value1 = workspace.CurrentCamera
+t3.value11 = t1.value1
+t3.value12 = game:GetService("ReplicatedStorage")
+t1.value26 = nil
+t3.value13 = game:GetService("HttpService")
+game:GetService("TeleportService")
+t1.value16.Text = "Silent Killer Simulator"
+t1.value27 = t1.value17.Main
+t1.value18("Main", t1.value27)
+t1.value19("Main")
+t3.value1("Main")
+
+local function v12(p3, p4, p5, p6)
+	if p3[p4] then
+		task.cancel(p3[p4])
+		p3[p4] = nil
+	end
+
+	if not p6 then
+		return
+	end
+
+	p3[p4] = task.spawn(function()
+		while p6() ~= false do
+			task.wait(p5 or 0.1)
+		end
+
+		p3[p4] = nil
+	end)
+end
+local function v13(p7)
+	local Parent = nil
+
+	if typeof(p7) == "Instance" then
+		if p7.IsA(p7, "Player") then
+			local Character = p7.Character
+			local Parent2
+
+			if Character then
+				Parent2 = Character.Parent
+			else
+				Parent2 = Character
+			end
+
+			Parent = Parent2 and Character and Character or nil
+		else
+			if p7:IsA("Model") then
+			elseif Parent then
+				return Parent, Parent:FindFirstChild("HumanoidRootPart"), Parent:FindFirstChildOfClass("Humanoid")
+			else
+				return nil, nil, nil
+			end
+
+			Parent = p7.Parent and p7 and p7 or nil
+		end
+	else
+		local value7 = t3.value7
+
+		if value7 then
+			value7 = t3.value7.Character
+		end
+
+		local Parent2
+
+		if value7 then
+			Parent2 = value7.Parent
+		else
+			Parent2 = value7
+		end
+
+		Parent = Parent2 and value7 and value7 or nil
+	end
+
+	if Parent then
+		return Parent, Parent:FindFirstChild("HumanoidRootPart"), Parent:FindFirstChildOfClass("Humanoid")
+	else
+		return nil, nil, nil
+	end
+end
+
+function t1.value1(p8, p9)
+	local v19
+
+	if typeof(p9) == "Vector3" then
+		p9 = {
+			Offset = p9
+		}
+		v19 = p9
+	else
+		v19 = 7580474
+	end
+
+	local v20 = p9 or {}
+	local pivot = typeof(p8) == "CFrame" and p8 and p8 or p8:GetPivot()
+	local Position = pivot.Position
+	local vector3 = Vector3.new(pivot.LookVector.X, 0, pivot.LookVector.Z)
+
+	if vector3.Magnitude < 0.001 then
+		vector3 = Vector3.new(pivot.UpVector.X, 0, pivot.UpVector.Z)
+	end
+
+	local Unit = vector3.Magnitude > 0.001 and vector3.Unit or Vector3.new(0, 0, -1)
+	local cFrame = CFrame.lookAt(Position, Position + Unit)
+	local Offset = v20.Offset
+
+	if Offset then
+		Offset = cFrame * CFrame.new(v20.Offset)
+	end
+
+	local cFrame2 = Offset or cFrame
+	local LookAtTarget = v20.LookAtTarget
+
+	if LookAtTarget then
+		LookAtTarget = (Position - cFrame2.Position).Magnitude > 0.01
+	end
+
+	if not LookAtTarget then
+		return cFrame2
+	end
+
+	cFrame2 = CFrame.lookAt(cFrame2.Position, Position)
+
+	return cFrame2
+end
+
+t3.value14 = t1.value1
+
+local function v29(p10, p11)
+	local v30 = p11 or {}
+	local Key = v30.Key or "FollowTarget"
+	local StateTable = v30.StateTable
+	local v33
+
+	if StateTable then
+		v33 = StateTable[Key]
+	else
+		v33 = StateTable
+	end
+
+	if v33 then
+		StateTable[Key]:Disconnect()
+		StateTable[Key] = nil
+	end
+
+	if not p10 then
+		return
+	end
+
+	local v34, v35 = v13()
+
+	if v34 then
+		local v36 = t3.value14(p10, v30)
+
+		if v35 then
+			v35.AssemblyLinearVelocity = Vector3.zero
+			v35.AssemblyAngularVelocity = Vector3.zero
+		end
+
+		v34:PivotTo(v36)
+	end
+
+	if not StateTable then
+		return
+	end
+
+	StateTable[Key] = t3.value10.Heartbeat:Connect(function()
+		local v37 = p10
+		local v38 = typeof(v37) == "CFrame"
+
+		if not v38 then
+			local v39 = p10
+
+			if typeof(v39) == "Instance" then
+				v38 = p10.Parent ~= nil
+			else
+				v38 = false
+			end
+		end
+
+		if v38 then
+			local v40, v41 = v13()
+
+			if not v40 then
+				return
+			end
+
+			local v42 = t3.value14(p10, v30)
+
+			if not v41 then
+				v40:PivotTo(v42)
+
+				return
+			end
+
+			v41.AssemblyLinearVelocity = Vector3.zero
+			v41.AssemblyAngularVelocity = Vector3.zero
+			v40:PivotTo(v42)
+		else
+			if not StateTable[Key] then
+				return
+			end
+
+			StateTable[Key]:Disconnect()
+			StateTable[Key] = nil
+		end
+	end)
+end
+
+function t1.value1(p12, p13)
+	local v43 = p13 or {}
+	local Key = v43.Key or "CurrentTween"
+	local StateTable = v43.StateTable
+	local v46
+
+	if StateTable then
+		v46 = StateTable[Key]
+	else
+		v46 = StateTable
+	end
+
+	if v46 then
+		StateTable[Key]:Cancel()
+		StateTable[Key] = nil
+	end
+
+	local _, v48 = v13()
+
+	if not (v48 and p12) then
+		return nil
+	end
+
+	local v49 = t3.value14(p12, v43)
+
+	v48.AssemblyLinearVelocity = Vector3.zero
+	v48.AssemblyAngularVelocity = Vector3.zero
+
+	local v50 = (v49.Position - v48.Position).Magnitude / (v43.Speed or 100)
+
+	if v50 <= 0.01 then
+		v48.CFrame = v49
+
+		return nil
+	end
+
+	local tweenInfo = TweenInfo.new(v50, v43.EasingStyle or Enum.EasingStyle.Linear, v43.EasingDirection or Enum.EasingDirection.Out)
+	local tween = t3.value9:Create(v48, tweenInfo, {
+		CFrame = v49
+	})
+
+	if not StateTable then
+		tween:Play()
+
+		return tween
+	end
+
+	StateTable[Key] = tween
+	tween.Completed:Once(function()
+		if StateTable[Key] ~= tween then
+			return
+		end
+
+		StateTable[Key] = nil
+	end)
+	tween:Play()
+
+	return tween
+end
+
+local function v53(p14, ...)
+	if not p14 then
+		return nil
+	end
+
+	if p14:IsA("RemoteEvent") then
+	elseif p14:IsA("RemoteFunction") then
+		return p14.InvokeServer(p14, ...)
+	else
+		return nil
+	end
+
+	p14:FireServer(...)
+
+	return nil
+end
+
+function t1.value1(p15, p16, p17)
+	if not p15 then
+		return
+	end
+
+	p15:Clear()
+	p15:Add(p16)
+
+	if p17 == nil then
+		return
+	end
+
+	p15:Set(p17)
+end
+
+local function v54(p18, p19, p20)
+	local v55 = v13()
+
+	if v55 and p18 then
+		local Position = v55.GetPivot(v55).Position
+		local v57 = nil
+		local huge = p20 or math.huge
+		local t4 = {}
+		local Parent, Magnitude
+
+		if p18 == t3.value6 then
+			local ipairs_ = ipairs
+			local value6 = t3.value6
+
+			p18 = t4
+
+			for _, player in ipairs_(value6.GetPlayers(value6)) do
+				local v66 = player ~= t3.value7
+
+				if v66 then
+					v66 = player.Character
+
+					if v66 then
+						v66 = player.Character.Parent
+					end
+				end
+
+				if v66 then
+					ipairs_ = table.insert
+					ipairs_(p18, player.Character)
+					t4 = p18
+				else
+					t4 = p18
+				end
+
+				p18 = t4
+			end
+		else
+			if typeof(p18) ~= "Instance" then
+				for _, v in ipairs(p18) do
+					if v then
+						Parent = v.Parent
+
+						if Parent then
+							Parent = v:IsA("PVInstance")
+						end
+					else
+						Parent = v
+					end
+
+					if Parent and (not p19 or p19(v)) then
+						Magnitude = (v:GetPivot().Position - Position).Magnitude
+
+						if Magnitude < huge then
+							v57 = v
+							huge = Magnitude
+						end
+					end
+				end
+
+				return v57, huge
+			end
+
+			p18 = p18:GetChildren()
+		end
+
+		for _, v in ipairs(p18) do
+			if v then
+				Parent = v.Parent
+
+				if Parent then
+					Parent = v:IsA("PVInstance")
+				end
+			else
+				Parent = v
+			end
+
+			if Parent and (not p19 or p19(v)) then
+				Magnitude = (v:GetPivot().Position - Position).Magnitude
+
+				if Magnitude < huge then
+					v57 = v
+					huge = Magnitude
+				end
+			end
+		end
+
+		return v57, huge
+	else
+		return nil
+	end
+end
+
+function t1.value1(p21, p22)
+	if not p21 then
+		return
+	end
+
+	local isProximityPrompt = not p22 and (p21:IsA("ProximityPrompt") and p21 and p21 or p21:FindFirstChildWhichIsA("ProximityPrompt", true))
+
+	if isProximityPrompt then
+		if fireproximityprompt then
+			fireproximityprompt(isProximityPrompt)
+
+			return
+		else
+			isProximityPrompt:InputHoldBegin()
+			task.wait(isProximityPrompt.HoldDuration + 0.05)
+			isProximityPrompt:InputHoldEnd()
+
+			return
+		end
+	end
+
+	if p21:IsA("TouchTransmitter") then
+		p21 = p21.Parent
+	elseif not p21:IsA("BasePart") then
+		p21 = p21:FindFirstChildWhichIsA("TouchTransmitter", true)
+
+		if p21 then
+			p21 = p21.Parent
+		end
+	end
+
+	local _, v73 = v13()
+	local v74 = p22 or v73
+	local firetouchinterest_
+
+	if p21 then
+		if v74 then
+			firetouchinterest_ = firetouchinterest
+		else
+			firetouchinterest_ = v74
+		end
+	else
+		firetouchinterest_ = p21
+	end
+
+	if not firetouchinterest_ then
+		return
+	end
+
+	firetouchinterest(v74, p21, 0)
+	firetouchinterest(v74, p21, 1)
+end
+
+local function v76(p23)
+	if p23 then
+		local ok, result = pcall(require, p23)
+
+		if ok then
+			return result
+		else
+			return nil
+		end
+	else
+		return nil
+	end
+end
+
+function t1.value1(p24, p25, p26, p27, p28)
+	local v79 = p25 .. "_Sources"
+	local v80 = p25 .. "_Active"
+
+	p24[v79] = p24[v79] or {}
+
+	local v81 = p24[v79]
+
+	if p27 then
+		v81[p26] = true
+	else
+		v81[p26] = nil
+	end
+
+	local v82 = next(v81) ~= nil
+
+	if v82 == (p24[v80] == true) then
+		return
+	end
+
+	p24[v80] = v82
+
+	if not p28 then
+		return
+	end
+
+	p28(v82)
+end
+function t1.value1(p29, p30, p31, p32, p33)
+	local v83 = p30 .. "_CurrentTask"
+	local v84 = p30 .. "_Conn"
+	local v85 = p30 .. "_Loop"
+	local v86 = p33 or {}
+	local v87 = false
+
+	for _, v in ipairs(p31) do
+		if v.IsEnabled() then
+			v87 = true
+
+			break
+		end
+	end
+
+	if v87 then
+		if p29[v84] or p29[v85] then
+			return
+		end
+
+		local function v90()
+			local v91
+
+			if v86.RequireCharacter == false then
+				v91 = false
+			else
+				v91 = not v13()
+			end
+
+			if v91 then
+				return
+			end
+
+			local v92 = p29[v83]
+
+			for _, v in ipairs(p31) do
+				if v.IsEnabled() then
+					local v95 = v.GetTarget()
+
+					if v95 then
+						local v96 = v92 and v92 ~= v
+
+						if v96 then
+							v96 = v92.OnStop
+						end
+
+						if not v96 then
+							p29[v83] = v
+							v.Execute(v95)
+
+							return
+						end
+
+						v92.OnStop()
+						p29[v83] = v
+						v.Execute(v95)
+
+						return
+					end
+				end
+			end
+
+			if not v92 then
+				return
+			end
+
+			p29[v83] = nil
+
+			if v92.OnStop then
+				v92.OnStop()
+			end
+
+			if not p32 then
+				return
+			end
+
+			p32()
+		end
+
+		if v86.Interval then
+			v12(p29, v85, v86.Interval, v90)
+		else
+			local Signal = v86.Signal or t3.value10.Heartbeat
+
+			if p29[v84] then
+				p29[v84]:Disconnect()
+				p29[v84] = nil
+			end
+
+			if not (Signal and v90) then
+				return
+			end
+
+			p29[v84] = Signal:Connect(v90)
+		end
+
+		return
+	end
+
+	local v98 = nil
+	local v99 = nil
+
+	if p29[v84] then
+		p29[v84]:Disconnect()
+		p29[v84] = nil
+	end
+
+	if v98 and v99 then
+		p29[v84] = v98:Connect(v99)
+	end
+
+	if p29[v85] then
+		task.cancel(p29[v85])
+		p29[v85] = nil
+	end
+
+	local v100 = p29[v83]
+
+	if not v100 then
+		return
+	end
+
+	p29[v83] = nil
+
+	if v100.OnStop then
+		v100.OnStop()
+	end
+
+	if not p32 then
+		return
+	end
+
+	p32()
+end
+function t1.value1(p34, p35, p36)
+	local n1 = 10999083
+	local v102
+
+	if typeof(p36) == "number" then
+		n1 = {
+			Duration = p36
+		}
+		p36 = n1
+	else
+		if typeof(p36) ~= "string" then
+			v134 = p36 or {}
+			v135 = v134.Key or "Blacklist"
+
+			if v134.Duration == nil then
+				v102 = p34[v135]
+
+				if v102 and v102[p35] then
+					if os.clock() >= v102[p35] then
+						v102[p35] = nil
+
+						return false
+					else
+						return true
+					end
+				else
+					return false
+				end
+			else
+				p34[v135] = p34[v135] or {}
+
+				if v134.Duration <= 0 then
+					p34[v135][p35] = nil
+
+					return false
+				else
+					p34[v135][p35] = os.clock() + v134.Duration
+
+					return true
+				end
+			end
+		end
+
+		p36 = {
+			Key = p36
+		}
+	end
+
+	local v103 = p36 or {}
+	local Key = v103.Key or "Blacklist"
+
+	if v103.Duration == nil then
+		v102 = p34[Key]
+
+		if v102 and v102[p35] then
+			if os.clock() >= v102[p35] then
+				v102[p35] = nil
+
+				return false
+			else
+				return true
+			end
+		else
+			return false
+		end
+	else
+		p34[Key] = p34[Key] or {}
+
+		if v103.Duration <= 0 then
+			p34[Key][p35] = nil
+
+			return false
+		else
+			p34[Key][p35] = os.clock() + v103.Duration
+
+			return true
+		end
+	end
+end
+function t1.value1(p37, p38, p39, p40, p41)
+	local v105
+
+	if typeof(p41) == "string" then
+		p41 = {
+			Key = p41
+		}
+		v105 = p41
+	else
+		v105 = 1378824
+	end
+
+	local v106 = p41 or {}
+	local v107 = v106.Attribute == true
+	local Key = v106.Key or (v107 and "Attr_" or "Prop_") .. p39
+
+	local function v109(p42, p43)
+		if v107 then
+			p42:SetAttribute(p39, p43)
+		else
+			p42[p39] = p43
+		end
+	end
+
+	local v110 = Key .. "_Original"
+
+	if p40 == nil then
+		local v111 = nil
+		local v112 = nil
+
+		if p37[Key] then
+			p37[Key]:Disconnect()
+			p37[Key] = nil
+		end
+
+		if v111 and v112 then
+			p37[Key] = v111:Connect(v112)
+		end
+
+		local Parent
+
+		if p38 then
+			Parent = p38.Parent
+
+			if Parent then
+				Parent = p37[v110] ~= nil
+			end
+		else
+			Parent = p38
+		end
+
+		if not Parent then
+			p37[v110] = nil
+
+			return
+		end
+
+		v109(p38, p37[v110])
+		p37[v110] = nil
+
+		return
+	end
+
+	if not p38 then
+		return
+	end
+
+	if p37[v110] == nil then
+		local attribute
+
+		if v107 then
+			attribute = p38:GetAttribute(p39)
+		else
+			attribute = v107
+		end
+
+		p37[v110] = attribute or p38[p39]
+	end
+
+	v109(p38, p40)
+
+	local attributeChangedSignal
+
+	if v107 then
+		attributeChangedSignal = p38:GetAttributeChangedSignal(p39)
+	else
+		attributeChangedSignal = v107
+	end
+
+	local signal = attributeChangedSignal or p38:GetPropertyChangedSignal(p39)
+
+	local function v117()
+		local v118 = p38
+		local attribute = v107
+
+		if attribute then
+			attribute = v118:GetAttribute(p39)
+		end
+
+		if (attribute or v118[p39]) == p40 then
+			return
+		end
+
+		v109(p38, p40)
+	end
+
+	if p37[Key] then
+		p37[Key]:Disconnect()
+		p37[Key] = nil
+	end
+
+	if not (signal and v117) then
+		return
+	end
+
+	p37[Key] = signal:Connect(v117)
+end
+function t1.value1(p44)
+	if p44 then
+		for k, v in pairs(p44) do
+			local Parent
+
+			if typeof(v) == "Instance" then
+				Parent = v.Parent
+			else
+				Parent = false
+			end
+
+			if Parent then
+				v:Destroy()
+			end
+
+			p44[k] = nil
+		end
+	end
+end
+function t1.value1(p45, p46, p47, p48)
+	local v123
+
+	if typeof(p48) == "number" then
+		p48 = {
+			Timeout = p48
+		}
+		v123 = p48
+	else
+		v123 = 5133109
+	end
+
+	local v124 = p48 or {}
+	local Key = v124.Key or "TargetTrack"
+
+	if p46 then
+		local now2 = os.clock()
+		local v127 = p45[Key]
+		local Timeout = v124.Timeout or 2
+		local MinProgress = v124.MinProgress or 0.2
+
+		if not v127 or (v127.Target ~= p46 and true or now2 - v127.LastTick > 0.25) then
+			p45[Key] = {
+				Target = p46,
+				LastValue = p47,
+				LastChange = now2,
+				LastTick = now2
+			}
+
+			return false
+		else
+			v127.LastTick = now2
+
+			local v130
+
+			if typeof(p47) == "number" then
+				local LastValue = v127.LastValue
+
+				v130 = typeof(LastValue) == "number"
+			else
+				v130 = false
+			end
+
+			if v130 then
+				if MinProgress <= v127.LastValue - p47 then
+					v127.LastValue = p47
+					v127.LastChange = now2
+
+					return false
+				elseif Timeout <= now2 - v127.LastChange then
+					p45[Key] = nil
+
+					return true
+				else
+					return false
+				end
+			elseif p47 == v127.LastValue then
+				if Timeout <= now2 - v127.LastChange then
+					p45[Key] = nil
+
+					return true
+				else
+					return false
+				end
+			else
+				v127.LastValue = p47
+				v127.LastChange = now2
+
+				return false
+			end
+		end
+	else
+		p45[Key] = nil
+
+		return false
+	end
+end
+
+local function v132(p49, p50, p51)
+	local v133 = p51 or {}
+	local raycastParams = RaycastParams.new()
+
+	raycastParams.FilterType = Enum.RaycastFilterType.Exclude
+	raycastParams.RespectCanCollide = true
+
+	local filterDescendantsInstances = {}
+	local v136 = v13()
+
+	if v136 then
+		table.insert(filterDescendantsInstances, v136)
+	end
+
+	if v133.Ignore then
+		for _, v in ipairs(v133.Ignore) do
+			table.insert(filterDescendantsInstances, v)
+		end
+	end
+
+	raycastParams.FilterDescendantsInstances = filterDescendantsInstances
+
+	local Offset = v133.Offset
+
+	if not Offset then
+		v184 = v133.Size or Vector3.new(2, 4, 2)
+
+		return workspace:Blockcast(CFrame.new(Offset or p49), v184, p50, raycastParams)
+	end
+
+	Offset = p49 + v133.Offset
+
+	local Size = v133.Size or Vector3.new(2, 4, 2)
+
+	return workspace:Blockcast(CFrame.new(Offset or p49), Size, p50, raycastParams)
+end
+local function v141(p52, p53, p54, p55)
+	local v142 = math.min(p54, 5)
+
+	if v132(p52, p53 * v142, {
+		Offset = Vector3.new(0, -1.5, 0),
+		Size = Vector3.new(1.5, 1, 1.5),
+		Ignore = p55
+	}) then
+		return v132(p52, p53 * (v142 + 1), {
+			Offset = Vector3.new(0, 2.2, 0),
+			Size = Vector3.new(1.5, 1.5, 1.5),
+			Ignore = p55
+		}) == nil
+	else
+		return false
+	end
+end
+
+function t1.value1(p56, p57)
+	local v143 = p57 or {}
+	local vector3 = Vector3.new(p56.X, 0, p56.Z)
+
+	if vector3.Magnitude < 0.001 then
+		return Vector3.zero
+	end
+
+	local Unit = vector3.Unit
+	local _, Position = v13()
+	local Origin = v143.Origin
+
+	if Origin then
+		Position = Origin
+	elseif Position then
+		Position = Position.Position
+	end
+
+	if not Position then
+		return Unit
+	end
+
+	local Distance = v143.Distance or 15
+	local SideDistance = v143.SideDistance or Distance
+
+	local function v151(p58, p59)
+		if not v132(Position, p58 * p59, v143) then
+			return false
+		end
+
+		local AllowJumpOver = v143.AllowJumpOver
+
+		if not AllowJumpOver then
+			return not AllowJumpOver
+		end
+
+		AllowJumpOver = v141(Position, p58, p59, v143.Ignore)
+
+		return not AllowJumpOver
+	end
+
+	if v151(Unit, Distance) then
+		local vector3New = Vector3.new
+		local Z = Unit.Z
+		local X = Unit.X
+		local vector32 = vector3New(-Z, 0, X)
+		local v157 = -vector32
+		local Unit2 = (Unit + v157).Unit
+		local Unit3 = (Unit + vector32).Unit
+
+		if v151(Unit2, SideDistance) then
+			if v151(Unit3, SideDistance) then
+				if v151(v157, SideDistance) then
+					if v151(vector32, SideDistance) then
+						return Vector3.zero
+					else
+						return vector32
+					end
+				else
+					return v157
+				end
+			else
+				return Unit3
+			end
+		else
+			return Unit2
+		end
+	else
+		return Unit
+	end
+end
+function t1.value1(p60, p61, p62)
+	local v160
+
+	if typeof(p62) == "string" then
+		p62 = {
+			Key = p62
+		}
+		v160 = p62
+	else
+		v160 = 15740830
+	end
+
+	local v161 = p62 or {}
+	local _, v163, v164 = v13()
+
+	if not (v164 and v163) then
+		return false
+	end
+
+	local Key = v161.Key or "LastWalkGoal"
+	local v166 = Key .. "_Time"
+
+	if p61 then
+		local vector3 = Vector3.new(p61.X, v163.Position.Y, p61.Z)
+		local v168 = vector3 - v163.Position
+
+		if v168.Magnitude <= (v161.ArrivalRadius or 1.5) then
+			p60[Key] = nil
+			p60[v166] = nil
+
+			local v169
+
+			if v161.Jump == true then
+				v169 = v164.FloorMaterial ~= Enum.Material.Air
+			else
+				v169 = false
+			end
+
+			if not v169 then
+				return true
+			end
+
+			v164.Jump = true
+
+			return true
+		else
+			local now2 = os.clock()
+			local v171 = p60[Key]
+			local v172 = p60[v166] or 0
+
+			if not v171 or ((vector3 - v171).Magnitude > 0.6 and true or now2 - v172 >= 0.5) then
+				p60[Key] = vector3
+				p60[v166] = now2
+				v164:MoveTo(vector3)
+			end
+
+			local v173 = v161.Jump == true
+			local v174 = not v173
+
+			if v174 then
+				v174 = v161.Jump == "Auto" and true or v161.AutoJump
+
+				if v174 then
+					v174 = v168.Magnitude > 0.5
+				end
+			end
+
+			if v174 then
+				local Magnitude = v168.Magnitude
+				local JumpCheckDistance = v161.JumpCheckDistance or 4.5
+				local v177 = math.min(Magnitude, JumpCheckDistance)
+
+				v173 = v141(v163.Position, v168.Unit, v177, v161.Ignore)
+			end
+
+			if v173 then
+				v173 = v164.FloorMaterial ~= Enum.Material.Air
+			end
+
+			if not v173 then
+				return false
+			end
+
+			v164.Jump = true
+
+			return false
+		end
+	else
+		p60[Key] = nil
+		p60[v166] = nil
+		v164:MoveTo(v163.Position)
+
+		local v178
+
+		if v161.Jump == true then
+			v178 = v164.FloorMaterial ~= Enum.Material.Air
+		else
+			v178 = false
+		end
+
+		if not v178 then
+			return false
+		end
+
+		v164.Jump = true
+
+		return false
+	end
+end
+function t1.value1()
+	local t6 = {
+		value1 = {}
+	}
+
+	t6.value1.HitmFolder = t3.value12:WaitForChild("HITM")
+	t6.value1.RemotesFolder = t6.value1.HitmFolder:WaitForChild("Remotes")
+	t6.value1.ActionRemote = t6.value1.RemotesFolder:FindFirstChild("Action")
+	t6.value1.FireRemote = t6.value1.RemotesFolder:FindFirstChild("Fire")
+
+	local value1 = t6.value1
+	local RemotesFolder = t6.value1.RemotesFolder
+
+	value1.MeleeRemote = RemotesFolder.FindFirstChild(RemotesFolder, "Melee")
+	t6.value1.ReloadRemote = t6.value1.RemotesFolder:FindFirstChild("Reload")
+
+	local value12 = t6.value1
+	local Config = t6.value1.HitmFolder:FindFirstChild("Config")
+	local configModule
+
+	if Config then
+		local ok
+
+		ok, configModule = pcall(require, Config)
+
+		if not ok then
+			configModule = nil
+		end
+	else
+		configModule = nil
+	end
+
+	value12.ConfigModule = configModule
+	t6.value1.AimAssistModule = v76(unpack_({ t6.value1.HitmFolder:FindFirstChild("AimAssist") }))
+
+	function t6.value2()
+		if t6.value1.ConfigModule then
+			return t6.value1.ConfigModule.WEAPONS
+		else
+			return nil
+		end
+	end
+
+	local function v187()
+		local Tool = v13()
+		local attribute
+
+		if not Tool then
+			if Tool then
+				attribute = Tool:GetAttribute("WeaponId")
+			else
+				attribute = Tool
+			end
+
+			v243 = t6.value2()
+
+			if attribute then
+				if not v243 then
+					return Tool, v243
+				end
+
+				v243 = v243[attribute]
+			else
+				v243 = attribute
+			end
+
+			return Tool, v243
+		end
+
+		Tool = Tool:FindFirstChildOfClass("Tool")
+
+		if Tool then
+			attribute = Tool:GetAttribute("WeaponId")
+		else
+			attribute = Tool
+		end
+
+		local v190 = t6.value2()
+
+		if attribute then
+			if not v190 then
+				return Tool, v190
+			end
+
+			v190 = v190[attribute]
+		else
+			v190 = attribute
+		end
+
+		return Tool, v190
+	end
+	local function v191(p63, p64)
+		if not p63 or type(p64) ~= "table" then
+			return false
+		elseif p63.melee then
+			return table.find(p64, "Knife") ~= nil
+		else
+			return table.find(p64, "Gun") ~= nil
+		end
+	end
+	local function v192(p65, p66)
+		if p66 then
+			local HITM_Runtime = workspace:FindFirstChild("HITM_Runtime")
+			local Position = t3.value11.CFrame.Position
+
+			return v132(Position, p66.Position - Position, {
+				Size = Vector3.new(0.2, 0.2, 0.2),
+				Ignore = { p65, HITM_Runtime }
+			}) == nil
+		else
+			return false
+		end
+	end
+
+	function t6.value3(p67, p68, p69)
+		if not p67 or (not p67:IsA("Model") or type(p68) ~= "table") then
+			return false
+		end
+
+		if p67:GetAttribute("Dead") or p67:GetAttribute("NoHit") then
+			return false
+		end
+
+		local Humanoid = p67:FindFirstChildOfClass("Humanoid")
+
+		if not Humanoid or Humanoid.Health <= 0 then
+			return false
+		end
+
+		local HeadHitbox
+
+		if p67 then
+			HeadHitbox = p67:FindFirstChild("HeadHitbox") or p67:FindFirstChild("Head")
+		else
+			HeadHitbox = nil
+		end
+
+		if not HeadHitbox then
+			return false
+		end
+
+		local v197 = not p69
+
+		if v197 then
+			v197 = not v192(p67, HeadHitbox)
+		end
+
+		if v197 then
+			return false
+		end
+
+		if table.find(p68, "All") then
+			return true
+		end
+
+		local v198 = table.find(p68, "Target")
+
+		if v198 then
+			v198 = p67:GetAttribute("Kind") == "target" and true or p67:GetAttribute("TargetId") ~= nil
+		end
+
+		if v198 then
+			return true
+		end
+
+		local v199 = p67.GetAttribute(p67, "Outfit")
+		local v200 = table.find(p68, "Guard")
+
+		if not v200 then
+			return v200 and true or false
+		end
+
+		v200 = p67:GetAttribute("Kind") == "guard" or (v199 == "Guard" or (v199 == "Police" and true or v199 == "SWAT"))
+
+		return v200 and true or false
+	end
+
+	local t5 = {
+		value1 = { "Target" }
+	}
+
+	t6.value4 = {
+		Enabled = false,
+		TargetModes = { "Target" },
+		OriginalShot = nil
+	}
+
+	function t6.value5(p70)
+		local TargetModes = t6.value4.TargetModes
+
+		return t6.value3(p70, TargetModes, false)
+	end
+
+	local function shot(p71, p72)
+		if not t6.value4.Enabled then
+			return t6.value4.OriginalShot(p71, p72)
+		end
+
+		local Tool = v13()
+
+		if Tool then
+			Tool = Tool:FindFirstChildOfClass("Tool")
+		end
+
+		if Tool then
+			Tool = Tool:GetAttribute("WeaponId")
+		end
+
+		local v204 = t6.value2()
+
+		if Tool then
+			if v204 then
+				v204 = v204[Tool]
+			end
+		else
+			v204 = Tool
+		end
+
+		local HITM_Runtime = workspace:FindFirstChild("HITM_Runtime")
+		local range, v207, HeadHitbox
+
+		if HITM_Runtime then
+		elseif not v204 or (v204.melee or not HITM_Runtime) then
+			return t6.value4.OriginalShot(p71, p72)
+		else
+			range = v204.range or 350
+			v207 = v54(HITM_Runtime, t6.value5, range)
+
+			if v207 then
+				HeadHitbox = v207:FindFirstChild("HeadHitbox") or v207:FindFirstChild("Head")
+			else
+				HeadHitbox = nil
+			end
+
+			if HeadHitbox then
+				return HeadHitbox.Position, HeadHitbox
+			else
+				return t6.value4.OriginalShot(p71, p72)
+			end
+		end
+
+		HITM_Runtime = HITM_Runtime:FindFirstChild("NPCs")
+
+		if not v204 or (v204.melee or not HITM_Runtime) then
+			return t6.value4.OriginalShot(p71, p72)
+		else
+			range = v204.range or 350
+			v207 = v54(HITM_Runtime, t6.value5, range)
+
+			if v207 then
+				HeadHitbox = v207:FindFirstChild("HeadHitbox") or v207:FindFirstChild("Head")
+			else
+				HeadHitbox = nil
+			end
+
+			if HeadHitbox then
+				return HeadHitbox.Position, HeadHitbox
+			else
+				return t6.value4.OriginalShot(p71, p72)
+			end
+		end
+	end
+
+	t5.value2 = { "Knife", "Gun" }
+
+	function t5.value3(p73)
+		t6.value4.Enabled = p73
+
+		if p73 then
+			if not t6.value1.AimAssistModule then
+				return
+			end
+
+			if t6.value4.OriginalShot then
+				t6.value1.AimAssistModule.shot = shot
+
+				return
+			end
+
+			t6.value4.OriginalShot = t6.value1.AimAssistModule.shot
+			t6.value1.AimAssistModule.shot = shot
+		else
+			local AimAssistModule = t6.value1.AimAssistModule
+
+			if AimAssistModule then
+				AimAssistModule = t6.value4.OriginalShot
+			end
+
+			if not AimAssistModule then
+				return
+			end
+
+			t6.value1.AimAssistModule.shot = t6.value4.OriginalShot
+		end
+	end
+
+	t6.value6 = {
+		Enabled = false,
+		TargetModes = t5.value1,
+		WeaponModes = { "Knife", "Gun" },
+		LastReload = 0
+	}
+
+	function t6.value7(p74)
+		local TargetModes = t6.value6.TargetModes
+
+		return t6.value3(p74, TargetModes, true)
+	end
+	function t6.value8(p75)
+		local TargetModes = t6.value6.TargetModes
+
+		return t6.value3(p75, TargetModes, false)
+	end
+	function t6.value9()
+		local attribute = t6.value1.HitmFolder:GetAttribute("Phase")
+		local v213
+
+		if attribute == "active" then
+			v213 = false
+		else
+			v213 = attribute ~= "extract"
+		end
+
+		if v213 then
+			return
+		end
+
+		local HITM_Runtime = workspace:FindFirstChild("HITM_Runtime")
+
+		if HITM_Runtime then
+			HITM_Runtime = HITM_Runtime:FindFirstChild("NPCs")
+		end
+
+		local v215, v216 = v187()
+
+		if not (HITM_Runtime and (v215 and (v216 and v191(v216, t6.value6.WeaponModes)))) then
+			return
+		end
+
+		if v216.melee then
+			local range = v216.range or 7.5
+			local v218 = v54(HITM_Runtime, t6.value7, range)
+			local HeadHitbox
+
+			if v218 then
+				HeadHitbox = v218:FindFirstChild("HeadHitbox") or v218:FindFirstChild("Head")
+			else
+				HeadHitbox = nil
+			end
+
+			local _, v221 = v13()
+
+			if not (HeadHitbox and v221) then
+				return
+			end
+
+			v53(t6.value1.MeleeRemote, (HeadHitbox.Position - v221.Position).Unit, HeadHitbox)
+		else
+			local range = v216.range or 350
+			local v223 = v54(HITM_Runtime, t6.value8, range)
+			local HeadHitbox
+
+			if v223 then
+				HeadHitbox = v223:FindFirstChild("HeadHitbox") or v223:FindFirstChild("Head")
+			else
+				HeadHitbox = nil
+			end
+
+			if not HeadHitbox or v215:GetAttribute("Reloading") then
+				return
+			end
+
+			if not ((v215:GetAttribute("Ammo") or 0) <= 0) then
+				v53(t6.value1.FireRemote, HeadHitbox.Position, true, HeadHitbox)
+
+				return
+			end
+
+			local v225
+
+			if (v215:GetAttribute("Reserve") or 0) > 0 then
+				v225 = os.clock() - t6.value6.LastReload >= 1.2
+			else
+				v225 = false
+			end
+
+			if not v225 then
+				return
+			end
+
+			t6.value6.LastReload = os.clock()
+			v53(t6.value1.ReloadRemote)
+		end
+	end
+	function t6.value10()
+		v12(t6.value6, "Loop", 0.12, t6.value9)
+	end
+	function t6.value11()
+		local value6 = t6.value6
+
+		if not value6.Loop then
+			return
+		end
+
+		task.cancel(value6.Loop)
+		value6.Loop = nil
+	end
+
+	t6.value12 = {
+		WeaponModes = t5.value2
+	}
+
+	local function v227(p76)
+		if not p76:IsA("Model") or (not p76:GetAttribute("CCTV") or p76:GetAttribute("Doorbell")) then
+			return false
+		end
+
+		local v228 = not p76:GetAttribute("Dead")
+
+		if not v228 then
+			return v228
+		end
+
+		v228 = p76:GetAttribute("Broke") ~= "shot"
+
+		return v228
+	end
+	local function v229(p77)
+		if v227(p77) then
+			return v192(p77, p77:FindFirstChild("Hitbox") or (p77:FindFirstChild("Lens") or (p77:FindFirstChild("Body") or p77:FindFirstChildWhichIsA("BasePart"))))
+		else
+			return false
+		end
+	end
+
+	function t6.value13()
+		local attribute = t6.value1.HitmFolder:GetAttribute("Location")
+
+		if not attribute or attribute == "Home" then
+			return
+		end
+
+		local Town = workspace:FindFirstChild("Town")
+
+		if Town then
+			Town = Town:FindFirstChild("Locations")
+		end
+
+		local Facility
+
+		if attribute == "Facility" then
+			Facility = workspace:FindFirstChild("Facility")
+		else
+			Facility = false
+		end
+
+		if Facility then
+			Town = Facility
+		elseif Town then
+			Town = Town:FindFirstChild(attribute)
+		end
+
+		if Town then
+			Town = Town:FindFirstChild("Cameras")
+		end
+
+		if not Town then
+			return
+		end
+
+		local Tool = v13()
+
+		if Tool then
+			Tool = Tool:FindFirstChildOfClass("Tool")
+		end
+
+		local attribute2
+
+		if Tool then
+			attribute2 = Tool:GetAttribute("WeaponId")
+		else
+			attribute2 = Tool
+		end
+
+		local v235 = t6.value2()
+
+		if attribute2 then
+			if v235 then
+				v235 = v235[attribute2]
+			end
+		else
+			v235 = attribute2
+		end
+
+		local _, v237 = v13()
+
+		if not (Tool and (v235 and (v237 and v191(v235, t6.value12.WeaponModes)))) then
+			return
+		end
+
+		local melee = v235.melee
+		local camReach = melee and (v235.camReach or 9.5) or melee or (v235.range or 350)
+		local melee2 = v235.melee
+
+		if melee2 then
+			melee2 = v227
+		end
+
+		local Hitbox = v54(Town, melee2 or v229, camReach)
+
+		if not Hitbox then
+			if Hitbox then
+				if v235.melee then
+					v53(t6.value1.MeleeRemote, (Hitbox.Position - v237.Position).Unit, Hitbox)
+
+					return
+				elseif Tool:GetAttribute("Reloading") or (Tool:GetAttribute("Ammo") or 0) <= 0 then
+					return
+				else
+					v53(t6.value1.FireRemote, Hitbox.Position, true, Hitbox)
+
+					return
+				end
+			end
+
+			return
+		end
+
+		Hitbox = Hitbox:FindFirstChild("Hitbox") or (Hitbox:FindFirstChild("Lens") or (Hitbox:FindFirstChild("Body") or Hitbox:FindFirstChildWhichIsA("BasePart")))
+
+		if Hitbox then
+			if v235.melee then
+				v53(t6.value1.MeleeRemote, (Hitbox.Position - v237.Position).Unit, Hitbox)
+
+				return
+			elseif Tool:GetAttribute("Reloading") or (Tool:GetAttribute("Ammo") or 0) <= 0 then
+				return
+			else
+				v53(t6.value1.FireRemote, Hitbox.Position, true, Hitbox)
+
+				return
+			end
+		end
+	end
+	function t6.value14()
+		v12(t6.value12, "Loop", 0.25, t6.value13)
+	end
+	function t6.value15()
+		local value122 = t6.value12
+
+		if not value122.Loop then
+			return
+		end
+
+		task.cancel(value122.Loop)
+		value122.Loop = nil
+	end
+
+	t6.value16 = {
+		Mode = "Nearest",
+		SavedCFrame = nil,
+		ReturnedToTruck = false
+	}
+
+	function t6.value17(p78)
+		local isModel = p78:IsA("Model")
+
+		if not isModel then
+			return isModel
+		end
+
+		isModel = p78:GetAttribute("Loot") ~= nil
+
+		return isModel
+	end
+
+	local function v244()
+		local value16 = t6.value16
+		local s1 = "Noclip_Character"
+		local v247 = nil
+		local v248 = nil
+		local s2 = "Noclip"
+
+		if value16[s2] then
+			value16[s2]:Disconnect()
+			value16[s2] = nil
+		end
+
+		if v247 and v248 then
+			value16[s2] = v247:Connect(v248)
+		end
+
+		local Noclip_Parts
+
+		if value16 then
+			Noclip_Parts = value16.Noclip_Parts
+		else
+			Noclip_Parts = value16
+		end
+
+		if Noclip_Parts then
+			for k in pairs(value16.Noclip_Parts) do
+				local Parent
+
+				if k then
+					Parent = k.Parent
+				else
+					Parent = k
+				end
+
+				if Parent then
+					k.CanCollide = true
+				end
+			end
+
+			value16.Noclip_Parts = nil
+		end
+
+		if value16 then
+			value16[s1] = nil
+		end
+
+		local Town = workspace:FindFirstChild("Town")
+
+		if Town then
+			Town = Town:FindFirstChild("Truck")
+		end
+
+		local Truck = Town or workspace:FindFirstChild("Truck")
+
+		if not Truck then
+			t6.value16.SavedCFrame = nil
+			t6.value16.ReturnedToTruck = true
+
+			return
+		end
+
+		v29(Truck, {
+			Offset = Vector3.new(0, 10, 0)
+		})
+		t6.value16.SavedCFrame = nil
+		t6.value16.ReturnedToTruck = true
+	end
+
+	function t6.value18()
+		local value7 = t3.value7
+		local v256 = value7.GetAttribute(value7, "Bag")
+
+		if type(v256) ~= "string" and true or v256 == "" then
+			return false
+		else
+			local data = t3.value13:JSONDecode(v256)
+
+			if type(data) == "table" then
+				return (t3.value7:GetAttribute("BagSlots") or 4) <= #data
+			else
+				return false
+			end
+		end
+	end
+	function t6.value19()
+		local value16 = t6.value16
+
+		if value16.Loop then
+			task.cancel(value16.Loop)
+			value16.Loop = nil
+		end
+
+		local value162 = t6.value16
+		local s3 = "Noclip_Character"
+		local v261 = nil
+		local v262 = nil
+		local s4 = "Noclip"
+
+		if value162[s4] then
+			value162[s4]:Disconnect()
+			value162[s4] = nil
+		end
+
+		if v261 and v262 then
+			value162[s4] = v261:Connect(v262)
+		end
+
+		local Noclip_Parts
+
+		if value162 then
+			Noclip_Parts = value162.Noclip_Parts
+		else
+			Noclip_Parts = value162
+		end
+
+		if Noclip_Parts then
+			for k in pairs(value162.Noclip_Parts) do
+				local Parent
+
+				if k then
+					Parent = k.Parent
+				else
+					Parent = k
+				end
+
+				if Parent then
+					k.CanCollide = true
+				end
+			end
+
+			value162.Noclip_Parts = nil
+		end
+
+		if value162 then
+			value162[s3] = nil
+		end
+
+		if not t6.value16.SavedCFrame then
+			t6.value16.ReturnedToTruck = false
+
+			return
+		end
+
+		v244()
+		t6.value16.ReturnedToTruck = false
+	end
+	function t6.value20()
+		local attribute = t6.value1.HitmFolder:GetAttribute("Location")
+		local HITM_Runtime = workspace:FindFirstChild("HITM_Runtime")
+
+		if HITM_Runtime then
+			HITM_Runtime = HITM_Runtime:FindFirstChild("Loot")
+		end
+
+		if not attribute or (attribute == "Home" and true or not HITM_Runtime) then
+			return
+		end
+
+		if t6.value16.Mode == "Nearest" then
+			if t6.value18() then
+				return
+			end
+
+			local ConfigModule = t6.value1.ConfigModule
+
+			if ConfigModule then
+				ConfigModule = t6.value1.ConfigModule.WORK
+
+				if ConfigModule then
+					ConfigModule = t6.value1.ConfigModule.WORK.reach
+				end
+			end
+
+			local v270 = v54(HITM_Runtime, t6.value17, ConfigModule or 8)
+
+			if not v270 then
+				return
+			end
+
+			v53(t6.value1.ActionRemote, {
+				type = "interact",
+				model = v270
+			})
+
+			return
+		end
+
+		if t6.value18() then
+			if t6.value16.ReturnedToTruck then
+				return
+			end
+
+			v244()
+
+			return
+		end
+
+		t6.value16.ReturnedToTruck = false
+
+		local _, v272, v273 = v13()
+
+		if not v272 or (not v273 or v273.Health <= 0) then
+			return
+		end
+
+		local v274 = v54(HITM_Runtime, t6.value17, 5000)
+
+		if not v274 then
+			if not t6.value16.SavedCFrame then
+				return
+			end
+
+			v244()
+
+			return
+		end
+
+		if not t6.value16.SavedCFrame then
+			t6.value16.SavedCFrame = v272.CFrame
+		end
+
+		local value16 = t6.value16
+		local s5 = "Noclip_Character"
+
+		value16.Noclip_Parts = value16.Noclip_Parts or {}
+
+		local Stepped = t3.value10.Stepped
+		local s6 = "Noclip_Parts"
+
+		local function v279()
+			local v280 = v13()
+
+			if not v280 then
+				return
+			end
+
+			local isBasePart
+
+			if value16[s5] == v280 then
+				for _, descendant in ipairs(v280:GetDescendants()) do
+					isBasePart = descendant:IsA("BasePart")
+
+					if isBasePart then
+						isBasePart = descendant.CanCollide
+					end
+
+					if isBasePart then
+						value16[s6][descendant] = true
+						descendant.CanCollide = false
+					end
+				end
+
+				return
+			end
+
+			value16[s5] = v280
+			value16[s6] = {}
+
+			for _, descendant in ipairs(v280:GetDescendants()) do
+				isBasePart = descendant:IsA("BasePart")
+
+				if isBasePart then
+					isBasePart = descendant.CanCollide
+				end
+
+				if isBasePart then
+					value16[s6][descendant] = true
+					descendant.CanCollide = false
+				end
+			end
+		end
+
+		local s7 = "Noclip"
+
+		if value16[s7] then
+			value16[s7]:Disconnect()
+			value16[s7] = nil
+		end
+
+		if not (Stepped and v279) then
+			v29(v274)
+			v53(t6.value1.ActionRemote, {
+				type = "interact",
+				model = v274
+			})
+
+			return
+		end
+
+		value16[s7] = Stepped:Connect(v279)
+		v29(v274)
+		v53(t6.value1.ActionRemote, {
+			type = "interact",
+			model = v274
+		})
+	end
+	function t6.value21()
+		if t6.value16.Mode ~= "Teleport" then
+			v12(t6.value16, "Loop", 0.25, t6.value20)
+
+			return
+		end
+
+		local value16 = t6.value16
+		local s8 = "Noclip_Character"
+
+		value16.Noclip_Parts = value16.Noclip_Parts or {}
+
+		local Stepped = t3.value10.Stepped
+		local s9 = "Noclip_Parts"
+
+		local function v291()
+			local v292 = v13()
+
+			if not v292 then
+				return
+			end
+
+			local isBasePart
+
+			if value16[s8] == v292 then
+				for _, descendant in ipairs(v292:GetDescendants()) do
+					isBasePart = descendant:IsA("BasePart")
+
+					if isBasePart then
+						isBasePart = descendant.CanCollide
+					end
+
+					if isBasePart then
+						value16[s9][descendant] = true
+						descendant.CanCollide = false
+					end
+				end
+
+				return
+			end
+
+			value16[s8] = v292
+			value16[s9] = {}
+
+			for _, descendant in ipairs(v292:GetDescendants()) do
+				isBasePart = descendant:IsA("BasePart")
+
+				if isBasePart then
+					isBasePart = descendant.CanCollide
+				end
+
+				if isBasePart then
+					value16[s9][descendant] = true
+					descendant.CanCollide = false
+				end
+			end
+		end
+
+		local s10 = "Noclip"
+
+		if value16[s10] then
+			value16[s10]:Disconnect()
+			value16[s10] = nil
+		end
+
+		if not (Stepped and v291) then
+			v12(t6.value16, "Loop", 0.25, t6.value20)
+
+			return
+		end
+
+		value16[s10] = Stepped:Connect(v291)
+		v12(t6.value16, "Loop", 0.25, t6.value20)
+	end
+
+	local function v299(p79)
+		t6.value16.Mode = p79 or "Nearest"
+
+		if t6.value16.Mode ~= "Teleport" then
+			local value16 = t6.value16
+			local s11 = "Noclip_Character"
+			local v302 = nil
+			local v303 = nil
+			local s12 = "Noclip"
+
+			if value16[s12] then
+				value16[s12]:Disconnect()
+				value16[s12] = nil
+			end
+
+			if v302 and v303 then
+				value16[s12] = v302:Connect(v303)
+			end
+
+			local Noclip_Parts
+
+			if value16 then
+				Noclip_Parts = value16.Noclip_Parts
+			else
+				Noclip_Parts = value16
+			end
+
+			if Noclip_Parts then
+				for k in pairs(value16.Noclip_Parts) do
+					local Parent
+
+					if k then
+						Parent = k.Parent
+					else
+						Parent = k
+					end
+
+					if Parent then
+						k.CanCollide = true
+					end
+				end
+
+				value16.Noclip_Parts = nil
+			end
+
+			if value16 then
+				value16[s11] = nil
+			end
+
+			if not t6.value16.SavedCFrame then
+				return
+			end
+
+			v244()
+
+			return
+		end
+
+		if not t6.value16.Loop then
+			return
+		end
+
+		local value16 = t6.value16
+		local s13 = "Noclip_Character"
+
+		value16.Noclip_Parts = value16.Noclip_Parts or {}
+
+		local Stepped = t3.value10.Stepped
+		local s14 = "Noclip_Parts"
+
+		local function v312()
+			local v313 = v13()
+
+			if not v313 then
+				return
+			end
+
+			local isBasePart
+
+			if value16[s13] == v313 then
+				for _, descendant in ipairs(v313:GetDescendants()) do
+					isBasePart = descendant:IsA("BasePart")
+
+					if isBasePart then
+						isBasePart = descendant.CanCollide
+					end
+
+					if isBasePart then
+						value16[s14][descendant] = true
+						descendant.CanCollide = false
+					end
+				end
+
+				return
+			end
+
+			value16[s13] = v313
+			value16[s14] = {}
+
+			for _, descendant in ipairs(v313:GetDescendants()) do
+				isBasePart = descendant:IsA("BasePart")
+
+				if isBasePart then
+					isBasePart = descendant.CanCollide
+				end
+
+				if isBasePart then
+					value16[s14][descendant] = true
+					descendant.CanCollide = false
+				end
+			end
+		end
+
+		local s15 = "Noclip"
+
+		if value16[s15] then
+			value16[s15]:Disconnect()
+			value16[s15] = nil
+		end
+
+		if not (Stepped and v312) then
+			return
+		end
+
+		value16[s15] = Stepped:Connect(v312)
+	end
+
+	t6.value22 = {}
+
+	local function v320()
+		local HITM_Runtime = workspace:FindFirstChild("HITM_Runtime")
+		local isBasePart
+
+		if not HITM_Runtime then
+			if HITM_Runtime then
+				for _, child in ipairs(HITM_Runtime:GetChildren()) do
+					isBasePart = child:IsA("BasePart")
+
+					if isBasePart then
+						isBasePart = not child:GetAttribute("Wiped")
+					end
+
+					if isBasePart then
+						v53(t6.value1.ActionRemote, {
+							type = "clean",
+							stain = child
+						})
+					end
+				end
+			end
+
+			return
+		end
+
+		HITM_Runtime = HITM_Runtime:FindFirstChild("Blood")
+
+		if HITM_Runtime then
+			for _, child in ipairs(HITM_Runtime:GetChildren()) do
+				isBasePart = child:IsA("BasePart")
+
+				if isBasePart then
+					isBasePart = not child:GetAttribute("Wiped")
+				end
+
+				if isBasePart then
+					v53(t6.value1.ActionRemote, {
+						type = "clean",
+						stain = child
+					})
+				end
+			end
+		end
+	end
+
+	function t6.value23()
+		v12(t6.value22, "Loop", 0.15, v320)
+	end
+	function t6.value24()
+		local value22 = t6.value22
+
+		if not value22.Loop then
+			return
+		end
+
+		task.cancel(value22.Loop)
+		value22.Loop = nil
+	end
+
+	t6.value25 = {
+		SavedCFrame = nil,
+		TargetModes = { "Target" }
+	}
+
+	function t6.value26(p80)
+		local TargetModes = t6.value25.TargetModes
+
+		return t6.value3(p80, TargetModes, true)
+	end
+
+	local function v329()
+		local v330, _, v332 = v13()
+
+		if v330 and v332 then
+			local Tool = v330:FindFirstChildOfClass("Tool")
+			local v334
+
+			if Tool then
+				v334 = Tool:GetAttribute("WeaponId") == "Knife"
+			else
+				v334 = Tool
+			end
+
+			if v334 then
+				return Tool
+			else
+				local Backpack = t3.value7:FindFirstChildOfClass("Backpack")
+
+				if Backpack then
+					for _, child in ipairs(Backpack:GetChildren()) do
+						local isTool = child:IsA("Tool")
+
+						if isTool then
+							isTool = child:GetAttribute("WeaponId") == "Knife"
+						end
+
+						if isTool then
+							t3.value7:SetAttribute("HITM_Holstered", nil)
+							v332:EquipTool(child)
+
+							return child
+						end
+					end
+
+					return nil
+				else
+					return nil
+				end
+			end
+		else
+			return nil
+		end
+	end
+
+	function t6.value27()
+		local attribute = t6.value1.HitmFolder:GetAttribute("Phase")
+		local HITM_Runtime = workspace:FindFirstChild("HITM_Runtime")
+
+		if HITM_Runtime then
+			HITM_Runtime = HITM_Runtime:FindFirstChild("NPCs")
+		end
+
+		local v341, v342, v343 = v13()
+		local v344 = not v341
+
+		if not v344 then
+			v344 = not v342
+
+			if not v344 then
+				v344 = not v343
+
+				if not v344 then
+					v344 = v343.Health <= 0
+
+					if not v344 then
+						v344 = not HITM_Runtime
+
+						if not v344 then
+							v344 = attribute ~= "active"
+
+							if v344 then
+								v344 = attribute ~= "extract"
+							end
+						end
+					end
+				end
+			end
+		end
+
+		if v344 then
+			return
+		end
+
+		local v345 = v54(HITM_Runtime, t6.value26, 5000)
+		local HeadHitbox
+
+		if v345 then
+			HeadHitbox = v345:FindFirstChild("HeadHitbox") or v345:FindFirstChild("Head")
+		else
+			HeadHitbox = nil
+		end
+
+		if HeadHitbox then
+			local v347
+
+			if t6.value25.SavedCFrame then
+				if v329() then
+					v347 = HeadHitbox.Position - Vector3.new(0, 4.2, 0)
+					v29(CFrame.lookAt(v347, HeadHitbox.Position))
+					v53(t6.value1.MeleeRemote, (HeadHitbox.Position - v347).Unit, HeadHitbox)
+
+					return
+				else
+					return
+				end
+			end
+
+			t6.value25.SavedCFrame = v342.CFrame
+
+			if v329() then
+				v347 = HeadHitbox.Position - Vector3.new(0, 4.2, 0)
+				v29(CFrame.lookAt(v347, HeadHitbox.Position))
+				v53(t6.value1.MeleeRemote, (HeadHitbox.Position - v347).Unit, HeadHitbox)
+
+				return
+			else
+				return
+			end
+		else
+			if not t6.value25.SavedCFrame then
+				return
+			end
+
+			v29(t6.value25.SavedCFrame)
+			t6.value25.SavedCFrame = nil
+		end
+	end
+	function t6.value28()
+		local value25 = t6.value25
+		local s16 = "Noclip_Character"
+
+		value25.Noclip_Parts = value25.Noclip_Parts or {}
+
+		local Stepped = t3.value10.Stepped
+		local s17 = "Noclip_Parts"
+
+		local function v352()
+			local v353 = v13()
+
+			if not v353 then
+				return
+			end
+
+			local isBasePart
+
+			if value25[s16] == v353 then
+				for _, descendant in ipairs(v353:GetDescendants()) do
+					isBasePart = descendant:IsA("BasePart")
+
+					if isBasePart then
+						isBasePart = descendant.CanCollide
+					end
+
+					if isBasePart then
+						value25[s17][descendant] = true
+						descendant.CanCollide = false
+					end
+				end
+
+				return
+			end
+
+			value25[s16] = v353
+			value25[s17] = {}
+
+			for _, descendant in ipairs(v353:GetDescendants()) do
+				isBasePart = descendant:IsA("BasePart")
+
+				if isBasePart then
+					isBasePart = descendant.CanCollide
+				end
+
+				if isBasePart then
+					value25[s17][descendant] = true
+					descendant.CanCollide = false
+				end
+			end
+		end
+
+		local s18 = "Noclip"
+
+		if value25[s18] then
+			value25[s18]:Disconnect()
+			value25[s18] = nil
+		end
+
+		if not (Stepped and v352) then
+			v12(t6.value25, "Loop", 0.15, t6.value27)
+
+			return
+		end
+
+		value25[s18] = Stepped:Connect(v352)
+		v12(t6.value25, "Loop", 0.15, t6.value27)
+	end
+
+	local function v360(p81)
+		if p81 then
+			t6.value28()
+
+			return
+		end
+
+		local value25 = t6.value25
+
+		if value25.Loop then
+			task.cancel(value25.Loop)
+			value25.Loop = nil
+		end
+
+		local value252 = t6.value25
+		local s19 = "Noclip_Character"
+		local v364 = nil
+		local v365 = nil
+		local s20 = "Noclip"
+
+		if value252[s20] then
+			value252[s20]:Disconnect()
+			value252[s20] = nil
+		end
+
+		if v364 and v365 then
+			value252[s20] = v364:Connect(v365)
+		end
+
+		local Noclip_Parts
+
+		if value252 then
+			Noclip_Parts = value252.Noclip_Parts
+		else
+			Noclip_Parts = value252
+		end
+
+		if Noclip_Parts then
+			for k in pairs(value252.Noclip_Parts) do
+				local Parent
+
+				if k then
+					Parent = k.Parent
+				else
+					Parent = k
+				end
+
+				if Parent then
+					k.CanCollide = true
+				end
+			end
+
+			value252.Noclip_Parts = nil
+		end
+
+		if value252 then
+			value252[s19] = nil
+		end
+
+		if not t6.value25.SavedCFrame then
+			return
+		end
+
+		v29(t6.value25.SavedCFrame)
+		t6.value25.SavedCFrame = nil
+	end
+
+	t3.value2("Silent Aim")
+	t3.value4("Enable", t5.value3)
+	t3.value5({
+		Text = "Select Target",
+		List = { "All", "Guard", "Target" },
+		Default = { "Target" },
+		Multi = true,
+		Callback = function(p82)
+			t6.value4.TargetModes = p82 or {}
+		end
+	})
+	t3.value3()
+	t3.value2("Auto Kill")
+	t3.value4("Enable", function(p83)
+		t6.value6.Enabled = p83
+
+		if p83 then
+			t6.value10()
+		else
+			t6.value11()
+		end
+	end)
+	t3.value5({
+		Text = "Select Target",
+		List = { "All", "Guard", "Target" },
+		Default = { "Target" },
+		Multi = true,
+		Callback = function(p84)
+			t6.value6.TargetModes = p84 or {}
+		end
+	})
+	t3.value5({
+		Text = "Select Weapon",
+		List = { "Knife", "Gun" },
+		Default = { "Knife", "Gun" },
+		Multi = true,
+		Callback = function(p85)
+			t6.value6.WeaponModes = p85 or {}
+		end
+	})
+	t3.value3()
+	t3.value2("Auto Destroy Camera")
+	t3.value4("Enable", function(p86)
+		if p86 then
+			t6.value14()
+		else
+			t6.value15()
+		end
+	end)
+	t3.value5({
+		Text = "Select Weapon",
+		List = { "Knife", "Gun" },
+		Default = { "Knife", "Gun" },
+		Multi = true,
+		Callback = function(p87)
+			t6.value12.WeaponModes = p87 or {}
+		end
+	})
+	t3.value3()
+	t3.value2("Auto Loot")
+	t3.value4("Enable", function(p88)
+		if p88 then
+			t6.value21()
+		else
+			t6.value19()
+		end
+	end)
+	t3.value5({
+		Text = "Select Mode",
+		List = { "Nearest", "Teleport" },
+		Default = "Nearest",
+		Multi = false,
+		Callback = v299
+	})
+	t3.value3()
+	t3.value2("Auto Play")
+	t3.value4("Auto Clean Blood", function(p89)
+		if p89 then
+			t6.value23()
+		else
+			t6.value24()
+		end
+	end)
+	t3.value4("Auto Kill Target", v360)
+	t3.value3()
+end
+
+t1.value1()
+t1.value18("Movement", t1.value17.Movement)
+t1.value19("Movement")
+t3.value1("Movement")
+t3.value2("Speed")
+t1.value28 = nil
+t3.value15 = {
+	SpeedHumanoid = t1.value28,
+	SpeedRootPart = t1.value26,
+	SpeedIsEnabled = false,
+	SpeedValue = 16,
+	SpeedStopCallback = nil
+}
+
+local function v370()
+	local connection = nil
+
+	local function v372()
+		connection:Disconnect()
+	end
+
+	connection = t3.value10.Heartbeat:Connect(function()
+		if not (t3.value15.SpeedRootPart and t3.value15.SpeedRootPart.Parent) then
+			return
+		end
+
+		if not t3.value15.SpeedIsEnabled then
+			return
+		end
+
+		if not t3.value15.SpeedHumanoid then
+			return
+		end
+
+		local MoveDirection = t3.value15.SpeedHumanoid.MoveDirection
+
+		if MoveDirection.Magnitude > 0 then
+			t3.value15.SpeedRootPart.AssemblyLinearVelocity = Vector3.new(MoveDirection.X * t3.value15.SpeedValue, t3.value15.SpeedRootPart.AssemblyLinearVelocity.Y, MoveDirection.Z * t3.value15.SpeedValue)
+
+			return
+		end
+
+		t3.value15.SpeedRootPart.AssemblyLinearVelocity = Vector3.new(0, t3.value15.SpeedRootPart.AssemblyLinearVelocity.Y, 0)
+	end)
+
+	return v372
+end
+
+function t1.value1(p90)
+	t3.value15.SpeedHumanoid = p90:WaitForChild("Humanoid")
+	t3.value15.SpeedRootPart = p90:WaitForChild("HumanoidRootPart")
+
+	if not t3.value15.SpeedIsEnabled then
+		return
+	end
+
+	if t3.value15.SpeedStopCallback then
+		t3.value15.SpeedStopCallback()
+	end
+
+	t3.value15.SpeedStopCallback = v370()
+end
+
+local value7 = t3.value7
+
+t1.value26 = t1.value1
+
+if value7.Character then
+	task.spawn(t1.value26, t3.value7.Character)
+end
+
+t1.value1 = t3.value7.CharacterAdded
+t1.value30 = "Enable"
+t1.value1:Connect(t1.value26)
+
+function t1.value29(p91)
+	if t3.value15.SpeedIsEnabled == p91 then
+		return
+	end
+
+	t3.value15.SpeedIsEnabled = p91
+
+	if t3.value15.SpeedStopCallback then
+		t3.value15.SpeedStopCallback()
+		t3.value15.SpeedStopCallback = nil
+	end
+
+	if not t3.value15.SpeedIsEnabled then
+		return
+	end
+
+	t3.value15.SpeedStopCallback = v370()
+end
+
+t3.value4("Enable", t1.value29)
+t1.value33 = t3.value15.SpeedValue
+
+function t1.value34(p92)
+	t3.value15.SpeedValue = p92
+end
+
+t1.value21({
+	Text = "Speed",
+	Min = 16,
+	Max = 300,
+	Default = t1.value33,
+	Callback = t1.value34
+})
+t3.value3()
+t3.value2("Fly")
+t1.value30 = nil
+t1.value29 = "FlyRootPart"
+t3.value16 = {
+	FlyCharacter = t1.value30,
+	FlyRootPart = nil,
+	FlyHumanoid = nil,
+	FlyIsEnabled = false,
+	FlySpeed = 16,
+	FlyStopCallback = nil
+}
+
+local function v375()
+	local BodyVelocity = Instance.new("BodyVelocity")
+
+	BodyVelocity.MaxForce = Vector3.new(400000, 400000, 400000)
+	BodyVelocity.Velocity = Vector3.new(0, 0, 0)
+	BodyVelocity.P = 1250
+	BodyVelocity.Parent = t3.value16.FlyRootPart
+
+	local connection = t3.value10.Heartbeat:Connect(function()
+		if not (t3.value16.FlyRootPart and (t3.value16.FlyRootPart.Parent and t3.value16.FlyHumanoid)) then
+			BodyVelocity.Velocity = Vector3.zero
+
+			return
+		end
+
+		if not t3.value16.FlyIsEnabled then
+			BodyVelocity.Velocity = Vector3.zero
+
+			return
+		end
+
+		local MoveDirection = t3.value16.FlyHumanoid.MoveDirection
+
+		if not (MoveDirection.Magnitude > 0) then
+			BodyVelocity.Velocity = Vector3.zero
+
+			return
+		end
+
+		local LookVector = workspace.CurrentCamera.CFrame.LookVector
+		local vector3 = Vector3.new(LookVector.X, 0, LookVector.Z)
+
+		if not (vector3.Magnitude > 0) then
+			v456 = vector3:Dot(MoveDirection)
+			v457 = t3.value16.FlySpeed
+			v458 = Vector3
+			BodyVelocity.Velocity = MoveDirection * v457 + v458.new(0, LookVector.Y * v456 * t3.value16.FlySpeed, 0)
+
+			return
+		end
+
+		vector3 = vector3.Unit
+
+		local v381 = vector3:Dot(MoveDirection)
+		local FlySpeed = t3.value16.FlySpeed
+		local Vector3_ = Vector3
+
+		BodyVelocity.Velocity = MoveDirection * FlySpeed + Vector3_.new(0, LookVector.Y * v381 * t3.value16.FlySpeed, 0)
+	end)
+
+	return function()
+		connection:Disconnect()
+		BodyVelocity:Destroy()
+	end
+end
+
+function t1.value31(p93)
+	t3.value16.FlyCharacter = p93
+
+	local WaitForChild = p93.WaitForChild
+
+	t3.value16.FlyRootPart = WaitForChild(p93, "HumanoidRootPart")
+
+	local WaitForChild2 = p93.WaitForChild
+
+	t3.value16.FlyHumanoid = WaitForChild2(p93, "Humanoid")
+
+	if not t3.value16.FlyIsEnabled then
+		return
+	end
+
+	if t3.value16.FlyStopCallback then
+		t3.value16.FlyStopCallback()
+	end
+
+	t3.value16.FlyStopCallback = v375()
+end
+
+if t3.value7.Character then
+	task.spawn(t1.value31, t3.value7.Character)
+end
+
+function t1.value35(p94)
+	if t3.value16.FlyIsEnabled == p94 then
+		return
+	end
+
+	t3.value16.FlyIsEnabled = p94
+
+	if t3.value16.FlyStopCallback then
+		t3.value16.FlyStopCallback()
+		t3.value16.FlyStopCallback = nil
+	end
+
+	if not t3.value16.FlyIsEnabled then
+		return
+	end
+
+	t3.value16.FlyStopCallback = v375()
+end
+
+t3.value7.CharacterAdded:Connect(t1.value31)
+
+function t1.value36(p95)
+	t3.value16.FlySpeed = p95
+end
+
+t3.value4("Enable", t1.value35)
+t1.value37 = t3.value16
+t1.value35 = "Fly Speed"
+t1.value38 = "Min"
+t1.value39 = t1.value37.FlySpeed
+t1.value38 = nil
+t1.value35 = "InfJumpHumanoid"
+t1.value21({
+	Text = "Fly Speed",
+	Min = 16,
+	Max = 300,
+	Default = t1.value39,
+	Decimals = 1,
+	Callback = t1.value36
+})
+t3.value3()
+t3.value2()
+t3.value17 = {
+	InfJumpCharacter = nil,
+	InfJumpHumanoid = t1.value38,
+	InfJumpIsEnabled = false,
+	InfJumpStopCallback = nil
+}
+
+local function v386()
+	local connection = nil
+
+	local function v388()
+		connection:Disconnect()
+	end
+
+	connection = t3.value8.JumpRequest:Connect(function()
+		if not (t3.value17.InfJumpCharacter and t3.value17.InfJumpCharacter.Parent) then
+			return
+		end
+
+		local InfJumpIsEnabled = t3.value17.InfJumpIsEnabled
+
+		if InfJumpIsEnabled then
+			InfJumpIsEnabled = t3.value17.InfJumpHumanoid
+		end
+
+		if not InfJumpIsEnabled then
+			return
+		end
+
+		t3.value17.InfJumpHumanoid:ChangeState(Enum.HumanoidStateType.Jumping)
+	end)
+
+	return v388
+end
+
+local value72 = t3.value7
+
+function t1.value38(p96)
+	t3.value17.InfJumpCharacter = p96
+	t3.value17.InfJumpHumanoid = p96:WaitForChild("Humanoid")
+
+	if not t3.value17.InfJumpIsEnabled then
+		return
+	end
+
+	if t3.value17.InfJumpStopCallback then
+		t3.value17.InfJumpStopCallback()
+	end
+
+	t3.value17.InfJumpStopCallback = v386()
+end
+
+if value72.Character then
+	task.spawn(t1.value38, t3.value7.Character)
+end
+
+function t1.value33(p97)
+	if t3.value17.InfJumpIsEnabled == p97 then
+		return
+	end
+
+	t3.value17.InfJumpIsEnabled = p97
+
+	if t3.value17.InfJumpStopCallback then
+		t3.value17.InfJumpStopCallback()
+		t3.value17.InfJumpStopCallback = nil
+	end
+
+	if not t3.value17.InfJumpIsEnabled then
+		return
+	end
+
+	t3.value17.InfJumpStopCallback = v386()
+end
+
+t1.value1 = t3.value7.CharacterAdded
+t1.value40 = "Infinite Jump"
+t1.value1:Connect(t1.value38)
+t3.value4("Infinite Jump", t1.value33)
+t1.value34 = "NoclipStopCallback"
+t1.value32 = false
+t3.value3()
+t1.value33 = "NoclipIsEnabled"
+t1.value36 = {}
+t1.value41 = {}
+t3.value2()
+t3.value18 = {
+	NoclipCharacter = nil,
+	NoclipIsEnabled = t1.value32,
+	NoclipStopCallback = nil,
+	NoclipParts = t1.value41,
+	NoclipOriginalCanCollide = t1.value36,
+	NoclipDescendantConnection = nil
+}
+
+function t1.value1()
+	table.clear(t3.value18.NoclipParts)
+
+	if t3.value18.NoclipCharacter then
+		table.clear(t3.value18.NoclipOriginalCanCollide)
+
+		local ipairs_ = ipairs
+		local NoclipCharacter = t3.value18.NoclipCharacter
+
+		for _, descendant in ipairs_(NoclipCharacter.GetDescendants(NoclipCharacter)) do
+			if descendant:IsA("BasePart") then
+				local NoclipParts = t3.value18.NoclipParts
+
+				table.insert(NoclipParts, descendant)
+				t3.value18.NoclipOriginalCanCollide[descendant] = descendant.CanCollide
+			end
+		end
+	end
+end
+
+t3.value19 = t1.value1
+
+local function v396()
+	local connection = nil
+
+	local function v398()
+		connection:Disconnect()
+
+		local NoclipCharacter = t3.value18.NoclipCharacter
+
+		if NoclipCharacter then
+			NoclipCharacter = t3.value18.NoclipCharacter.Parent
+		end
+
+		if not NoclipCharacter then
+			return
+		end
+
+		for _, noclipPart in ipairs(t3.value18.NoclipParts) do
+			local Parent
+
+			if noclipPart then
+				Parent = noclipPart.Parent
+			else
+				Parent = noclipPart
+			end
+
+			if Parent then
+				local v403 = t3.value18.NoclipOriginalCanCollide[noclipPart]
+
+				if v403 ~= nil then
+					noclipPart.CanCollide = v403
+				end
+			end
+		end
+	end
+
+	connection = t3.value10.Stepped:Connect(function()
+		if not (t3.value18.NoclipCharacter and t3.value18.NoclipCharacter.Parent) then
+			return
+		end
+
+		if not t3.value18.NoclipIsEnabled then
+			return
+		end
+
+		for _, noclipPart in ipairs(t3.value18.NoclipParts) do
+			noclipPart.CanCollide = false
+		end
+	end)
+
+	return v398
+end
+
+function t1.value34(p98)
+	t3.value18.NoclipCharacter = p98
+	t3.value19()
+
+	if t3.value18.NoclipDescendantConnection then
+		t3.value18.NoclipDescendantConnection:Disconnect()
+	end
+
+	if t3.value18.NoclipRemovingConnection then
+		t3.value18.NoclipRemovingConnection:Disconnect()
+	end
+
+	local function v406(descendant)
+		if not descendant:IsA("BasePart") then
+			return
+		end
+
+		local NoclipParts = t3.value18.NoclipParts
+
+		table.insert(NoclipParts, descendant)
+		t3.value18.NoclipOriginalCanCollide[descendant] = descendant.CanCollide
+	end
+
+	local connection = p98.DescendantAdded:Connect(v406)
+
+	local function v409(descendant)
+		if not descendant:IsA("BasePart") then
+			return
+		end
+
+		local v410 = table.find(t3.value18.NoclipParts, descendant)
+
+		if not v410 then
+			t3.value18.NoclipOriginalCanCollide[descendant] = nil
+
+			return
+		end
+
+		table.remove(t3.value18.NoclipParts, v410)
+		t3.value18.NoclipOriginalCanCollide[descendant] = nil
+	end
+
+	t3.value18.NoclipDescendantConnection = connection
+	t3.value18.NoclipRemovingConnection = p98.DescendantRemoving:Connect(v409)
+
+	if not t3.value18.NoclipIsEnabled then
+		return
+	end
+
+	if t3.value18.NoclipStopCallback then
+		t3.value18.NoclipStopCallback()
+	end
+
+	t3.value18.NoclipStopCallback = v396()
+end
+
+if t3.value7.Character then
+	task.spawn(t1.value34, t3.value7.Character)
+end
+
+t1.value39 = "CharacterAdded"
+t1.value42 = 2000
+
+function t1.value37(p99)
+	if t3.value18.NoclipIsEnabled == p99 then
+		return
+	end
+
+	t3.value18.NoclipIsEnabled = p99
+
+	if t3.value18.NoclipStopCallback then
+		t3.value18.NoclipStopCallback()
+		t3.value18.NoclipStopCallback = nil
+	end
+
+	if not t3.value18.NoclipIsEnabled then
+		return
+	end
+
+	t3.value18.NoclipStopCallback = v396()
+end
+
+t1.value1 = t3.value7.CharacterAdded
+
+local Connect = t1.value1.Connect
+
+t1.value44 = "Color3"
+t1.value39 = "Noclip"
+Connect(t1.value1, t1.value34)
+t3.value4("Noclip", t1.value37)
+t1.value45 = "IsDistanceEnabled"
+t1.value37 = "Esp"
+t1.value46 = false
+t1.value47 = "MaxDistance"
+t3.value3()
+t1.value39 = t1.value17.Esp
+t1.value48 = "ESPColor"
+t1.value41 = false
+t1.value18("Esp", t1.value39)
+t1.value49 = 255
+t1.value19("Esp")
+t3.value1("Esp")
+t3.value2("Player ESP")
+t1.value50 = "Color3"
+t1.value37 = "IsChamsEnabled"
+t1.value39 = false
+t1.value51 = Color3
+t1.value52 = 255
+t1.value53 = false
+t1.value44 = "fromRGB"
+t1.value51 = t1.value51.fromRGB(0, t1.value49, 195)
+t1.value1 = {
+	IsEnabled = t1.value39,
+	IsChamsEnabled = t1.value41,
+	IsNameEnabled = false,
+	IsHPEnabled = t1.value53,
+	IsDistanceEnabled = t1.value46,
+	MaxDistance = t1.value42,
+	ESPColor = t1.value51
+}
+t3.value20 = nil
+t1.value44 = "Callback"
+t1.value55 = "Color3"
+t1.value42 = "Default"
+t1.value56 = 1
+t3.value21 = nil
+
+function t1.value49(p100)
+	t3.value21.MaxDistance = p100
+end
+
+t3.value21 = t1.value1
+t1.value47 = "ESPColor"
+t1.value48 = 2000
+
+function t1.value1()
+	local ipairs_ = ipairs
+	local value6 = t3.value6
+
+	for _, player in ipairs_(value6.GetPlayers(value6)) do
+		if player.Character then
+			local PlayerESP_Highlight = player.Character:FindFirstChild("PlayerESP_Highlight")
+
+			if PlayerESP_Highlight then
+				PlayerESP_Highlight:Destroy()
+			end
+
+			local HumanoidRootPart = player.Character:FindFirstChild("HumanoidRootPart")
+
+			if HumanoidRootPart then
+				local PlayerESP_Billboard = HumanoidRootPart:FindFirstChild("PlayerESP_Billboard")
+
+				if PlayerESP_Billboard then
+					PlayerESP_Billboard:Destroy()
+				end
+			end
+		end
+	end
+end
+function t1.value43(p101)
+	t3.value21.IsEnabled = p101
+	t3.value20()
+end
+
+t3.value22 = t1.value1
+
+function t1.value1(p102)
+	local Character = p102.Character
+
+	if not Character then
+		return
+	end
+
+	local HumanoidRootPart = Character:FindFirstChild("HumanoidRootPart")
+	local Humanoid = Character:FindFirstChild("Humanoid")
+
+	if not (HumanoidRootPart and Humanoid) then
+		return
+	end
+
+	if t3.value21.IsNameEnabled or t3.value21.IsHPEnabled then
+		Humanoid.DisplayDistanceType = Enum.HumanoidDisplayDistanceType.None
+	else
+		Humanoid.DisplayDistanceType = Enum.HumanoidDisplayDistanceType.Viewer
+	end
+
+	local Highlight = Instance.new("Highlight")
+
+	Highlight.Name = "PlayerESP_Highlight"
+	Highlight.FillColor = t3.value21.ESPColor
+	Highlight.OutlineColor = Color3.fromRGB(255, 255, 255)
+	Highlight.FillTransparency = t3.value21.IsChamsEnabled and 0.5 or 1
+	Highlight.Parent = Character
+
+	local BillboardGui = Instance.new("BillboardGui")
+
+	BillboardGui.Name = "PlayerESP_Billboard"
+	BillboardGui.Size = UDim2.new(0, 200, 0, 60)
+	BillboardGui.StudsOffset = Vector3.new(0, 6, 0)
+	BillboardGui.AlwaysOnTop = true
+
+	local UIListLayout = Instance.new("UIListLayout")
+
+	UIListLayout.SortOrder = Enum.SortOrder.LayoutOrder
+	UIListLayout.HorizontalAlignment = Enum.HorizontalAlignment.Center
+	UIListLayout.VerticalAlignment = Enum.VerticalAlignment.Bottom
+	UIListLayout.Parent = BillboardGui
+
+	local TextLabel = Instance.new("TextLabel")
+
+	TextLabel.Size = UDim2.new(1, 0, 0, 16)
+	TextLabel.BackgroundTransparency = 1
+	TextLabel.TextStrokeTransparency = 0.2
+	TextLabel.Font = Enum.Font.SourceSansBold
+	TextLabel.TextSize = 14
+	TextLabel.Visible = t3.value21.IsHPEnabled
+	TextLabel.LayoutOrder = 1
+	TextLabel.Parent = BillboardGui
+
+	local TextLabel2 = Instance.new("TextLabel")
+
+	TextLabel2.Size = UDim2.new(1, 0, 0, 16)
+	TextLabel2.BackgroundTransparency = 1
+	TextLabel2.Text = p102.Name
+	TextLabel2.TextColor3 = t3.value21.ESPColor
+	TextLabel2.TextStrokeTransparency = 0.2
+	TextLabel2.Font = Enum.Font.SourceSansBold
+	TextLabel2.TextSize = 14
+	TextLabel2.Visible = t3.value21.IsNameEnabled
+	TextLabel2.LayoutOrder = 2
+	TextLabel2.Parent = BillboardGui
+
+	local TextLabel3 = Instance.new("TextLabel")
+
+	TextLabel3.Size = UDim2.new(1, 0, 0, 16)
+	TextLabel3.BackgroundTransparency = 1
+	TextLabel3.TextColor3 = Color3.fromRGB(200, 200, 200)
+	TextLabel3.TextStrokeTransparency = 0.2
+	TextLabel3.Font = Enum.Font.SourceSansBold
+	TextLabel3.TextSize = 14
+	TextLabel3.Visible = t3.value21.IsDistanceEnabled
+	TextLabel3.LayoutOrder = 3
+	TextLabel3.Parent = BillboardGui
+	BillboardGui.Parent = HumanoidRootPart
+	task.spawn(function()
+		while true do
+			local Parent = BillboardGui
+
+			if Parent then
+				Parent = BillboardGui.Parent
+
+				if Parent then
+					Parent = Character
+
+					if Parent then
+						Parent = Character.Parent
+					end
+				end
+			end
+
+			if not Parent then
+				return
+			end
+
+			local Character2 = t3.value7.Character
+
+			if Character2 then
+				Character2 = t3.value7.Character:FindFirstChild("HumanoidRootPart")
+			end
+
+			if Character2 then
+				Character2 = (Character2.Position - HumanoidRootPart.Position).Magnitude
+			end
+
+			local v430 = Character2 or 0
+
+			if v430 <= t3.value21.MaxDistance then
+				Highlight.Enabled = true
+				BillboardGui.Enabled = true
+
+				if t3.value21.IsHPEnabled then
+					local Health = Humanoid.Health
+					local hp = math.floor(Health)
+
+					TextLabel.Text = "HP: " .. hp
+
+					local v433 = hp / Humanoid.MaxHealth
+					local v434 = TextLabel
+					local color3
+
+					if v433 > 0.6 then
+						color3 = Color3.fromRGB(50, 255, 50)
+					else
+						color3 = false
+					end
+
+					if not color3 then
+						local color32
+
+						if v433 > 0.3 then
+							color32 = Color3.fromRGB(255, 255, 50)
+						else
+							color32 = false
+						end
+
+						color3 = color32 or Color3.fromRGB(255, 50, 50)
+					end
+
+					v434.TextColor3 = color3
+				end
+
+				if t3.value21.IsDistanceEnabled then
+					TextLabel3.Text = math.floor(v430) .. "m"
+				end
+			else
+				Highlight.Enabled = false
+				BillboardGui.Enabled = false
+			end
+
+			task.wait(0.5)
+		end
+	end)
+end
+
+t3.value23 = t1.value1
+
+function t3.value20()
+	t3.value22()
+
+	if not t3.value21.IsEnabled then
+		return
+	end
+
+	local ipairs_ = ipairs
+	local value6 = t3.value6
+
+	for _, player in ipairs_(value6.GetPlayers(value6)) do
+		if player ~= t3.value7 then
+			t3.value23(player)
+		end
+	end
+end
+
+local task_ = task
+
+t1.value36 = "spawn"
+t1.value54 = "Decimals"
+task_.spawn(function()
+	while true do
+		repeat
+			task.wait(1)
+		until t3.value21.IsEnabled
+
+		t3.value20()
+	end
+end)
+t1.value57 = 195
+t1.value36 = "ESP Enable"
+t3.value4("ESP Enable", t1.value43)
+
+function t1.value43(p103)
+	t3.value21.IsChamsEnabled = p103
+
+	if not t3.value21.IsEnabled then
+		return
+	end
+
+	t3.value20()
+end
+
+t3.value4("Show Chams", t1.value43)
+
+function t1.value43(p104)
+	t3.value21.IsNameEnabled = p104
+
+	if not t3.value21.IsEnabled then
+		return
+	end
+
+	t3.value20()
+end
+
+t3.value4("Show Name", t1.value43)
+t1.value36 = "Show HP"
+t1.value53 = "Default"
+
+function t1.value43(p105)
+	t3.value21.IsHPEnabled = p105
+
+	if not t3.value21.IsEnabled then
+		return
+	end
+
+	t3.value20()
+end
+
+t3.value4("Show HP", t1.value43)
+
+function t1.value43(p106)
+	t3.value21.IsDistanceEnabled = p106
+
+	if not t3.value21.IsEnabled then
+		return
+	end
+
+	t3.value20()
+end
+
+t3.value4("Show Distance", t1.value43)
+t1.value45 = t3.value21.ESPColor
+t1.value58 = 195
+t1.value43 = "ESP Color"
+
+function t1.value47(p107)
+	t3.value21.ESPColor = p107
+
+	if not t3.value21.IsEnabled then
+		return
+	end
+
+	t3.value20()
+end
+
+t1.value36 = "Text"
+t1.value46 = "Callback"
+
+local t7 = {
+	Text = "ESP Color",
+	Default = t1.value45,
+	Callback = t1.value47
+}
+
+t1.value59 = "Callback"
+t1.value46 = "Max"
+t1.value36 = "Text"
+t1.value45 = 50
+t1.value43 = "ESP Distance"
+t1.value22(t7)
+t1.value53 = "Min"
+t1.value47 = 2000
+t1.value21({
+	Text = "ESP Distance",
+	Min = t1.value45,
+	Max = t1.value47,
+	Default = t1.value48,
+	Decimals = 1,
+	Callback = t1.value49
+})
+t1.value49 = 255
+t1.value43 = "IsChamsEnabled"
+t1.value46 = false
+t1.value36 = "Target ESP"
+t3.value3()
+t1.value44 = "Color3"
+t1.value45 = "IsHPEnabled"
+t3.value2("Target ESP")
+t1.value51 = Color3
+t1.value53 = false
+t1.value36 = false
+t1.value44 = "fromRGB"
+t1.value54 = t1.value51.fromRGB
+t1.value48 = "ESPColor"
+t1.value44 = 0
+t1.value51 = t1.value54(t1.value44, t1.value49, 195)
+t3.value24 = {
+	IsEnabled = t1.value36,
+	IsChamsEnabled = t1.value53,
+	IsHPEnabled = t1.value46,
+	MaxDistance = 2000,
+	ESPColor = t1.value51
+}
+
+local function v443()
+	local workspace_ = workspace
+	local NPCs = workspace_.FindFirstChild(workspace_, "HITM_Runtime")
+	local GetChildren, TargetESP_Highlight, HumanoidRootPart
+
+	if not NPCs then
+		if NPCs then
+			GetChildren = NPCs.GetChildren
+
+			for _, v in ipairs(GetChildren("ipairs")) do
+				TargetESP_Highlight = v:FindFirstChild("TargetESP_Highlight")
+
+				if TargetESP_Highlight then
+					TargetESP_Highlight:Destroy()
+				end
+
+				HumanoidRootPart = v:FindFirstChild("HumanoidRootPart")
+
+				if HumanoidRootPart then
+					HumanoidRootPart = HumanoidRootPart:FindFirstChild("TargetESP_Billboard")
+				end
+
+				if HumanoidRootPart then
+					HumanoidRootPart:Destroy()
+				end
+			end
+		end
+
+		return
+	end
+
+	NPCs = NPCs:FindFirstChild("NPCs")
+
+	if NPCs then
+		GetChildren = NPCs.GetChildren
+
+		for _, v in ipairs(GetChildren("ipairs")) do
+			TargetESP_Highlight = v:FindFirstChild("TargetESP_Highlight")
+
+			if TargetESP_Highlight then
+				TargetESP_Highlight:Destroy()
+			end
+
+			HumanoidRootPart = v:FindFirstChild("HumanoidRootPart")
+
+			if HumanoidRootPart then
+				HumanoidRootPart = HumanoidRootPart:FindFirstChild("TargetESP_Billboard")
+			end
+
+			if HumanoidRootPart then
+				HumanoidRootPart:Destroy()
+			end
+		end
+	end
+end
+
+function t1.value1(p108)
+	if not p108 or (not p108:IsA("Model") or p108:GetAttribute("Dead")) then
+		return
+	end
+
+	local v453
+
+	if p108:GetAttribute("Kind") == "target" then
+		v453 = false
+	else
+		v453 = p108:GetAttribute("TargetId") == nil
+	end
+
+	if v453 then
+		return
+	end
+
+	local v454 = p108.FindFirstChild(p108, "HumanoidRootPart")
+	local Humanoid = p108:FindFirstChildOfClass("Humanoid")
+
+	if not v454 or (not Humanoid or Humanoid.Health <= 0) then
+		return
+	end
+
+	local Highlight = Instance.new("Highlight")
+
+	Highlight.Name = "TargetESP_Highlight"
+	Highlight.FillColor = t3.value24.ESPColor
+	Highlight.OutlineColor = Color3.fromRGB(255, 255, 255)
+	Highlight.FillTransparency = t3.value24.IsChamsEnabled and 0.5 or 1
+	Highlight.Parent = p108
+
+	local BillboardGui = Instance.new("BillboardGui")
+
+	BillboardGui.Name = "TargetESP_Billboard"
+	BillboardGui.Size = UDim2.new(0, 200, 0, 30)
+	BillboardGui.StudsOffset = Vector3.new(0, 6, 0)
+	BillboardGui.AlwaysOnTop = true
+
+	local UIListLayout = Instance.new("UIListLayout")
+
+	UIListLayout.SortOrder = Enum.SortOrder.LayoutOrder
+	UIListLayout.HorizontalAlignment = Enum.HorizontalAlignment.Center
+	UIListLayout.VerticalAlignment = Enum.VerticalAlignment.Bottom
+	UIListLayout.Parent = BillboardGui
+
+	local TextLabel = Instance.new("TextLabel")
+
+	TextLabel.Size = UDim2.new(1, 0, 0, 16)
+	TextLabel.BackgroundTransparency = 1
+	TextLabel.TextStrokeTransparency = 0.2
+	TextLabel.Font = Enum.Font.SourceSansBold
+	TextLabel.TextSize = 14
+	TextLabel.Visible = t3.value24.IsHPEnabled
+	TextLabel.LayoutOrder = 1
+	TextLabel.Parent = BillboardGui
+	BillboardGui.Parent = v454
+	task.spawn(function()
+		while true do
+			local Parent = BillboardGui
+
+			if Parent then
+				Parent = BillboardGui.Parent
+
+				if Parent then
+					Parent = p108
+
+					if Parent then
+						Parent = p108.Parent
+					end
+				end
+			end
+
+			if not Parent then
+				return
+			end
+
+			if p108:GetAttribute("Dead") or Humanoid.Health <= 0 then
+				Highlight:Destroy()
+				BillboardGui:Destroy()
+
+				return
+			end
+
+			local Character = t3.value7.Character
+
+			if Character then
+				Character = t3.value7.Character:FindFirstChild("HumanoidRootPart")
+			end
+
+			if Character then
+				Character = (Character.Position - v454.Position).Magnitude
+			end
+
+			local enabled = (Character or 0) <= t3.value24.MaxDistance
+
+			Highlight.Enabled = enabled
+			BillboardGui.Enabled = enabled
+
+			if enabled then
+				enabled = t3.value24.IsHPEnabled
+			end
+
+			if enabled then
+				local Health = Humanoid.Health
+				local hp = math.floor(Health)
+
+				TextLabel.Text = "HP: " .. hp
+
+				local MaxHealth = Humanoid.MaxHealth
+				local v466 = hp / math.max(1, MaxHealth)
+				local v467 = TextLabel
+				local color3
+
+				if v466 > 0.6 then
+					color3 = Color3.fromRGB(50, 255, 50)
+				else
+					color3 = false
+				end
+
+				if not color3 then
+					local color32
+
+					if v466 > 0.3 then
+						color32 = Color3.fromRGB(255, 255, 50)
+					else
+						color32 = false
+					end
+
+					color3 = color32 or Color3.fromRGB(255, 50, 50)
+				end
+
+				v467.TextColor3 = color3
+			end
+
+			task.wait(0.5)
+		end
+	end)
+end
+
+t3.value25 = t1.value1
+
+local function v470()
+	v443()
+
+	if not t3.value24.IsEnabled then
+		return
+	end
+
+	local HITM_Runtime = workspace:FindFirstChild("HITM_Runtime")
+
+	if not HITM_Runtime then
+		if HITM_Runtime then
+			for _, child in ipairs(HITM_Runtime:GetChildren()) do
+				t3.value25(child)
+			end
+		end
+
+		return
+	end
+
+	HITM_Runtime = HITM_Runtime:FindFirstChild("NPCs")
+
+	if HITM_Runtime then
+		for _, child in ipairs(HITM_Runtime:GetChildren()) do
+			t3.value25(child)
+		end
+	end
+end
+
+function t1.value47(p109)
+	t3.value24.IsEnabled = p109
+	v470()
+end
+
+task.spawn(function()
+	while true do
+		repeat
+			task.wait(1)
+		until t3.value24.IsEnabled
+
+		v470()
+	end
+end)
+
+function t1.value60(p110)
+	t3.value24.MaxDistance = p110
+end
+
+t3.value4("ESP Enable", t1.value47)
+
+function t1.value47(p111)
+	t3.value24.IsChamsEnabled = p111
+
+	if not t3.value24.IsEnabled then
+		return
+	end
+
+	v470()
+end
+
+t3.value4("Show Chams", t1.value47)
+
+function t1.value47(p112)
+	t3.value24.IsHPEnabled = p112
+
+	if not t3.value24.IsEnabled then
+		return
+	end
+
+	v470()
+end
+
+t3.value4("Show HP", t1.value47)
+t1.value51 = "ESPColor"
+t1.value46 = "Text"
+t1.value48 = t3.value24.ESPColor
+t1.value54 = "Callback"
+t1.value47 = "ESP Color"
+
+function t1.value51(p113)
+	t3.value24.ESPColor = p113
+
+	if not t3.value24.IsEnabled then
+		return
+	end
+
+	v470()
+end
+
+local t8 = {
+	Text = "ESP Color",
+	Default = t1.value48,
+	Callback = t1.value51
+}
+
+t1.value47 = "ESP Distance"
+t1.value54 = "Max"
+t1.value46 = "Text"
+t1.value42 = "Min"
+t1.value51 = 2000
+t1.value48 = 50
+t1.value22(t8)
+
+local t9 = {
+	Text = "ESP Distance",
+	Min = t1.value48,
+	Max = t1.value51,
+	Default = 2000,
+	Decimals = t1.value56,
+	Callback = t1.value60
+}
+
+t1.value48 = "IsNameEnabled"
+t1.value60 = "ESPColor"
+t1.value21(t9)
+t3.value3()
+t1.value54 = false
+t1.value46 = "Guard ESP"
+t3.value2("Guard ESP")
+t1.value49 = "IsDistanceEnabled"
+t1.value59 = 2000
+t1.value46 = false
+t1.value51 = "IsHPEnabled"
+t1.value44 = false
+t1.value42 = false
+t1.value61 = Color3
+t1.value62 = 255
+t1.value55 = "fromRGB"
+t1.value63 = t1.value61.fromRGB
+t1.value55 = 0
+t1.value61 = t1.value63(t1.value55, t1.value62, t1.value57)
+t3.value26 = {
+	IsEnabled = t1.value46,
+	IsChamsEnabled = t1.value42,
+	IsNameEnabled = t1.value54,
+	IsHPEnabled = t1.value44,
+	IsDistanceEnabled = false,
+	MaxDistance = t1.value59,
+	ESPColor = t1.value61
+}
+
+function t1.value62(p114)
+	t3.value26.MaxDistance = p114
+end
+
+t1.value55 = "Callback"
+t1.value54 = "task"
+t3.value27 = nil
+
+function t1.value1()
+	local workspace_ = workspace
+	local NPCs = workspace_.FindFirstChild(workspace_, "HITM_Runtime")
+	local GetChildren, GuardESP_Highlight, HumanoidRootPart
+
+	if not NPCs then
+		if NPCs then
+			GetChildren = NPCs.GetChildren
+
+			for _, v in ipairs(GetChildren("ipairs")) do
+				GuardESP_Highlight = v:FindFirstChild("GuardESP_Highlight")
+
+				if GuardESP_Highlight then
+					GuardESP_Highlight:Destroy()
+				end
+
+				HumanoidRootPart = v:FindFirstChild("HumanoidRootPart")
+
+				if HumanoidRootPart then
+					HumanoidRootPart = HumanoidRootPart:FindFirstChild("GuardESP_Billboard")
+				end
+
+				if HumanoidRootPart then
+					HumanoidRootPart:Destroy()
+				end
+			end
+		end
+
+		return
+	end
+
+	NPCs = NPCs:FindFirstChild("NPCs")
+
+	if NPCs then
+		GetChildren = NPCs.GetChildren
+
+		for _, v in ipairs(GetChildren("ipairs")) do
+			GuardESP_Highlight = v:FindFirstChild("GuardESP_Highlight")
+
+			if GuardESP_Highlight then
+				GuardESP_Highlight:Destroy()
+			end
+
+			HumanoidRootPart = v:FindFirstChild("HumanoidRootPart")
+
+			if HumanoidRootPart then
+				HumanoidRootPart = HumanoidRootPart:FindFirstChild("GuardESP_Billboard")
+			end
+
+			if HumanoidRootPart then
+				HumanoidRootPart:Destroy()
+			end
+		end
+	end
+end
+
+t3.value28 = t1.value1
+
+function t1.value1(p115)
+	if not p115 or (not p115:IsA("Model") or p115:GetAttribute("Dead")) then
+		return
+	end
+
+	local attribute = p115:GetAttribute("Outfit")
+
+	if not (p115.GetAttribute(p115, "Kind") == "guard" or (attribute == "Guard" or (attribute == "Police" and true or attribute == "SWAT"))) then
+		return
+	end
+
+	local HumanoidRootPart = p115:FindFirstChild("HumanoidRootPart")
+	local Humanoid = p115:FindFirstChildOfClass("Humanoid")
+
+	if not HumanoidRootPart or (not Humanoid or Humanoid.Health <= 0) then
+		return
+	end
+
+	local Highlight = Instance.new("Highlight")
+
+	Highlight.Name = "GuardESP_Highlight"
+	Highlight.FillColor = t3.value26.ESPColor
+	Highlight.OutlineColor = Color3.fromRGB(255, 255, 255)
+	Highlight.FillTransparency = t3.value26.IsChamsEnabled and 0.5 or 1
+	Highlight.Parent = p115
+
+	local BillboardGui = Instance.new("BillboardGui")
+
+	BillboardGui.Name = "GuardESP_Billboard"
+	BillboardGui.Size = UDim2.new(0, 200, 0, 60)
+	BillboardGui.StudsOffset = Vector3.new(0, 6, 0)
+	BillboardGui.AlwaysOnTop = true
+
+	local UIListLayout = Instance.new("UIListLayout")
+
+	UIListLayout.SortOrder = Enum.SortOrder.LayoutOrder
+	UIListLayout.HorizontalAlignment = Enum.HorizontalAlignment.Center
+	UIListLayout.VerticalAlignment = Enum.VerticalAlignment.Bottom
+	UIListLayout.Parent = BillboardGui
+
+	local TextLabel = Instance.new("TextLabel")
+
+	TextLabel.Size = UDim2.new(1, 0, 0, 16)
+	TextLabel.BackgroundTransparency = 1
+	TextLabel.TextStrokeTransparency = 0.2
+	TextLabel.Font = Enum.Font.SourceSansBold
+	TextLabel.TextSize = 14
+	TextLabel.Visible = t3.value26.IsHPEnabled
+	TextLabel.LayoutOrder = 1
+	TextLabel.Parent = BillboardGui
+
+	local TextLabel2 = Instance.new("TextLabel")
+
+	TextLabel2.Size = UDim2.new(1, 0, 0, 16)
+	TextLabel2.BackgroundTransparency = 1
+	TextLabel2.Text = tostring(attribute or p115.Name)
+	TextLabel2.TextColor3 = t3.value26.ESPColor
+	TextLabel2.TextStrokeTransparency = 0.2
+	TextLabel2.Font = Enum.Font.SourceSansBold
+	TextLabel2.TextSize = 14
+	TextLabel2.Visible = t3.value26.IsNameEnabled
+	TextLabel2.LayoutOrder = 2
+	TextLabel2.Parent = BillboardGui
+
+	local TextLabel3 = Instance.new("TextLabel")
+
+	TextLabel3.Size = UDim2.new(1, 0, 0, 16)
+	TextLabel3.BackgroundTransparency = 1
+	TextLabel3.TextColor3 = Color3.fromRGB(200, 200, 200)
+	TextLabel3.TextStrokeTransparency = 0.2
+	TextLabel3.Font = Enum.Font.SourceSansBold
+	TextLabel3.TextSize = 14
+	TextLabel3.Visible = t3.value26.IsDistanceEnabled
+	TextLabel3.LayoutOrder = 3
+	TextLabel3.Parent = BillboardGui
+	BillboardGui.Parent = HumanoidRootPart
+	task.spawn(function()
+		while true do
+			local Parent = BillboardGui
+
+			if Parent then
+				Parent = BillboardGui.Parent
+
+				if Parent then
+					Parent = p115
+
+					if Parent then
+						Parent = p115.Parent
+					end
+				end
+			end
+
+			if not Parent then
+				return
+			end
+
+			if p115:GetAttribute("Dead") or Humanoid.Health <= 0 then
+				Highlight:Destroy()
+				BillboardGui:Destroy()
+
+				return
+			end
+
+			local Character = t3.value7.Character
+
+			if Character then
+				Character = t3.value7.Character:FindFirstChild("HumanoidRootPart")
+			end
+
+			if Character then
+				Character = (Character.Position - HumanoidRootPart.Position).Magnitude
+			end
+
+			local v498 = Character or 0
+			local enabled = v498 <= t3.value26.MaxDistance
+
+			Highlight.Enabled = enabled
+			BillboardGui.Enabled = enabled
+
+			local IsHPEnabled
+
+			if enabled then
+				IsHPEnabled = t3.value26.IsHPEnabled
+			else
+				IsHPEnabled = enabled
+			end
+
+			if IsHPEnabled then
+				local Health = Humanoid.Health
+				local hp = math.floor(Health)
+
+				TextLabel.Text = "HP: " .. hp
+
+				local v503 = hp / math.max(1, Humanoid.MaxHealth)
+				local v504 = TextLabel
+				local color3
+
+				if v503 > 0.6 then
+					color3 = Color3.fromRGB(50, 255, 50)
+				else
+					color3 = false
+				end
+
+				if not color3 then
+					local v506 = v503 > 0.3
+
+					if v506 then
+						v506 = Color3.fromRGB(255, 255, 50)
+					end
+
+					color3 = v506 or Color3.fromRGB(255, 50, 50)
+				end
+
+				v504.TextColor3 = color3
+			end
+
+			if enabled then
+				enabled = t3.value26.IsDistanceEnabled
+			end
+
+			if enabled then
+				TextLabel3.Text = math.floor(v498) .. "m"
+			end
+
+			task.wait(0.5)
+		end
+	end)
+end
+function t1.value51(p116)
+	t3.value26.IsEnabled = p116
+	t3.value27()
+end
+
+t3.value29 = t1.value1
+
+function t3.value27()
+	t3.value28()
+
+	if not t3.value26.IsEnabled then
+		return
+	end
+
+	local HITM_Runtime = workspace:FindFirstChild("HITM_Runtime")
+	local GetChildren
+
+	if not HITM_Runtime then
+		if HITM_Runtime then
+			GetChildren = HITM_Runtime.GetChildren
+
+			for _, v in ipairs(GetChildren(HITM_Runtime)) do
+				t3.value29(v)
+			end
+		end
+
+		return
+	end
+
+	HITM_Runtime = HITM_Runtime:FindFirstChild("NPCs")
+
+	if HITM_Runtime then
+		GetChildren = HITM_Runtime.GetChildren
+
+		for _, v in ipairs(GetChildren(HITM_Runtime)) do
+			t3.value29(v)
+		end
+	end
+end
+
+task.spawn(function()
+	while true do
+		repeat
+			task.wait(1)
+		until t3.value26.IsEnabled
+
+		t3.value27()
+	end
+end)
+t3.value4("ESP Enable", t1.value51)
+t1.value44 = "Default"
+t1.value54 = "Show Chams"
+
+function t1.value51(p117)
+	t3.value26.IsChamsEnabled = p117
+
+	if not t3.value26.IsEnabled then
+		return
+	end
+
+	t3.value27()
+end
+
+t3.value4("Show Chams", t1.value51)
+
+function t1.value51(p118)
+	t3.value26.IsNameEnabled = p118
+
+	if not t3.value26.IsEnabled then
+		return
+	end
+
+	t3.value27()
+end
+
+t1.value54 = "Show Name"
+t1.value56 = "ESPColor"
+t3.value4("Show Name", t1.value51)
+
+function t1.value51(p119)
+	t3.value26.IsHPEnabled = p119
+
+	if not t3.value26.IsEnabled then
+		return
+	end
+
+	t3.value27()
+end
+
+t3.value4("Show HP", t1.value51)
+
+function t1.value51(p120)
+	t3.value26.IsDistanceEnabled = p120
+
+	if not t3.value26.IsEnabled then
+		return
+	end
+
+	t3.value27()
+end
+
+t3.value4("Show Distance", t1.value51)
+t1.value49 = t3.value26.ESPColor
+
+function t1.value56(p121)
+	t3.value26.ESPColor = p121
+
+	if not t3.value26.IsEnabled then
+		return
+	end
+
+	t3.value27()
+end
+
+t1.value22({
+	Text = "ESP Color",
+	Default = t1.value49,
+	Callback = t1.value56
+})
+t1.value56 = 2000
+t1.value44 = "Min"
+t1.value54 = "Text"
+t1.value51 = "ESP Distance"
+t1.value60 = 2000
+
+local t10 = {
+	Text = "ESP Distance",
+	Min = 50,
+	Max = t1.value56,
+	Default = t1.value60,
+	Decimals = 1,
+	Callback = t1.value62
+}
+
+t1.value44 = false
+t1.value56 = "IsHPEnabled"
+t1.value51 = "IsChamsEnabled"
+t1.value59 = false
+t1.value63 = false
+t1.value21(t10)
+t3.value3()
+t1.value55 = 2000
+t1.value60 = "IsDistanceEnabled"
+t1.value54 = "Citizen ESP"
+t1.value49 = "IsNameEnabled"
+t3.value2("Citizen ESP")
+t1.value54 = false
+t1.value62 = "ESPColor"
+t1.value65 = Color3.fromRGB(0, 255, t1.value58)
+t3.value30 = {
+	IsEnabled = t1.value54,
+	IsChamsEnabled = t1.value44,
+	IsNameEnabled = false,
+	IsHPEnabled = t1.value59,
+	IsDistanceEnabled = t1.value63,
+	MaxDistance = t1.value55,
+	ESPColor = t1.value65
+}
+
+function t1.value1()
+	local HITM_Runtime = workspace:FindFirstChild("HITM_Runtime")
+	local v515, HumanoidRootPart
+
+	if not HITM_Runtime then
+		if HITM_Runtime then
+			for _, child in ipairs(HITM_Runtime:GetChildren()) do
+				v515 = child.FindFirstChild(child, "CitizenESP_Highlight")
+
+				if v515 then
+					v515:Destroy()
+				end
+
+				HumanoidRootPart = child:FindFirstChild("HumanoidRootPart")
+
+				if HumanoidRootPart then
+					HumanoidRootPart = HumanoidRootPart:FindFirstChild("CitizenESP_Billboard")
+				end
+
+				if HumanoidRootPart then
+					HumanoidRootPart:Destroy()
+				end
+			end
+		end
+
+		return
+	end
+
+	HITM_Runtime = HITM_Runtime:FindFirstChild("NPCs")
+
+	if HITM_Runtime then
+		for _, child in ipairs(HITM_Runtime:GetChildren()) do
+			v515 = child.FindFirstChild(child, "CitizenESP_Highlight")
+
+			if v515 then
+				v515:Destroy()
+			end
+
+			HumanoidRootPart = child:FindFirstChild("HumanoidRootPart")
+
+			if HumanoidRootPart then
+				HumanoidRootPart = HumanoidRootPart:FindFirstChild("CitizenESP_Billboard")
+			end
+
+			if HumanoidRootPart then
+				HumanoidRootPart:Destroy()
+			end
+		end
+	end
+end
+
+t3.value31 = t1.value1
+
+function t1.value1(p122)
+	if not p122 or (not p122.IsA(p122, "Model") or p122:GetAttribute("Dead")) then
+		return
+	end
+
+	if p122:GetAttribute("Kind") ~= "staff" then
+		return
+	end
+
+	local HumanoidRootPart = p122:FindFirstChild("HumanoidRootPart")
+	local Humanoid = p122:FindFirstChildOfClass("Humanoid")
+
+	if not HumanoidRootPart or (not Humanoid or Humanoid.Health <= 0) then
+		return
+	end
+
+	local attribute = p122:GetAttribute("Outfit")
+	local Highlight = Instance.new("Highlight")
+
+	Highlight.Name = "CitizenESP_Highlight"
+	Highlight.FillColor = t3.value30.ESPColor
+	Highlight.OutlineColor = Color3.fromRGB(255, 255, 255)
+	Highlight.FillTransparency = t3.value30.IsChamsEnabled and 0.5 or 1
+	Highlight.Parent = p122
+
+	local BillboardGui = Instance.new("BillboardGui")
+
+	BillboardGui.Name = "CitizenESP_Billboard"
+	BillboardGui.Size = UDim2.new(0, 200, 0, 60)
+	BillboardGui.StudsOffset = Vector3.new(0, 6, 0)
+	BillboardGui.AlwaysOnTop = true
+
+	local UIListLayout = Instance.new("UIListLayout")
+
+	UIListLayout.SortOrder = Enum.SortOrder.LayoutOrder
+	UIListLayout.HorizontalAlignment = Enum.HorizontalAlignment.Center
+	UIListLayout.VerticalAlignment = Enum.VerticalAlignment.Bottom
+	UIListLayout.Parent = BillboardGui
+
+	local TextLabel = Instance.new("TextLabel")
+
+	TextLabel.Size = UDim2.new(1, 0, 0, 16)
+	TextLabel.BackgroundTransparency = 1
+	TextLabel.TextStrokeTransparency = 0.2
+	TextLabel.Font = Enum.Font.SourceSansBold
+	TextLabel.TextSize = 14
+	TextLabel.Visible = t3.value30.IsHPEnabled
+	TextLabel.LayoutOrder = 1
+	TextLabel.Parent = BillboardGui
+
+	local TextLabel2 = Instance.new("TextLabel")
+
+	TextLabel2.Size = UDim2.new(1, 0, 0, 16)
+	TextLabel2.BackgroundTransparency = 1
+	TextLabel2.Text = tostring(attribute or p122.Name)
+	TextLabel2.TextColor3 = t3.value30.ESPColor
+	TextLabel2.TextStrokeTransparency = 0.2
+	TextLabel2.Font = Enum.Font.SourceSansBold
+	TextLabel2.TextSize = 14
+	TextLabel2.Visible = t3.value30.IsNameEnabled
+	TextLabel2.LayoutOrder = 2
+	TextLabel2.Parent = BillboardGui
+
+	local TextLabel3 = Instance.new("TextLabel")
+
+	TextLabel3.Size = UDim2.new(1, 0, 0, 16)
+	TextLabel3.BackgroundTransparency = 1
+	TextLabel3.TextColor3 = Color3.fromRGB(200, 200, 200)
+	TextLabel3.TextStrokeTransparency = 0.2
+	TextLabel3.Font = Enum.Font.SourceSansBold
+	TextLabel3.TextSize = 14
+	TextLabel3.Visible = t3.value30.IsDistanceEnabled
+	TextLabel3.LayoutOrder = 3
+	TextLabel3.Parent = BillboardGui
+	BillboardGui.Parent = HumanoidRootPart
+	task.spawn(function()
+		while true do
+			local Parent = BillboardGui
+
+			if Parent then
+				Parent = BillboardGui.Parent
+
+				if Parent then
+					Parent = p122
+
+					if Parent then
+						Parent = p122.Parent
+					end
+				end
+			end
+
+			if not Parent then
+				return
+			end
+
+			if p122:GetAttribute("Dead") or Humanoid.Health <= 0 then
+				Highlight:Destroy()
+				BillboardGui:Destroy()
+
+				return
+			end
+
+			local Character = t3.value7.Character
+
+			if Character then
+				Character = t3.value7.Character:FindFirstChild("HumanoidRootPart")
+			end
+
+			if Character then
+				Character = (Character.Position - HumanoidRootPart.Position).Magnitude
+			end
+
+			local v532 = Character or 0
+			local enabled = v532 <= t3.value30.MaxDistance
+
+			Highlight.Enabled = enabled
+			BillboardGui.Enabled = enabled
+
+			local IsHPEnabled
+
+			if enabled then
+				IsHPEnabled = t3.value30.IsHPEnabled
+			else
+				IsHPEnabled = enabled
+			end
+
+			if IsHPEnabled then
+				local Health = Humanoid.Health
+				local hp = math.floor(Health)
+
+				TextLabel.Text = "HP: " .. hp
+
+				local v537 = hp / math.max(1, Humanoid.MaxHealth)
+				local v538 = TextLabel
+				local color3
+
+				if v537 > 0.6 then
+					color3 = Color3.fromRGB(50, 255, 50)
+				else
+					color3 = false
+				end
+
+				if not color3 then
+					local v540 = v537 > 0.3
+
+					if v540 then
+						v540 = Color3.fromRGB(255, 255, 50)
+					end
+
+					color3 = v540 or Color3.fromRGB(255, 50, 50)
+				end
+
+				v538.TextColor3 = color3
+			end
+
+			if enabled then
+				enabled = t3.value30.IsDistanceEnabled
+			end
+
+			if enabled then
+				TextLabel3.Text = math.floor(v532) .. "m"
+			end
+
+			task.wait(0.5)
+		end
+	end)
+end
+
+t3.value32 = t1.value1
+
+local function v541()
+	t3.value31()
+
+	if not t3.value30.IsEnabled then
+		return
+	end
+
+	local HITM_Runtime = workspace:FindFirstChild("HITM_Runtime")
+	local GetChildren
+
+	if not HITM_Runtime then
+		if HITM_Runtime then
+			GetChildren = HITM_Runtime.GetChildren
+
+			for _, v in ipairs(GetChildren("ipairs")) do
+				t3.value32(v)
+			end
+		end
+
+		return
+	end
+
+	HITM_Runtime = HITM_Runtime:FindFirstChild("NPCs")
+
+	if HITM_Runtime then
+		GetChildren = HITM_Runtime.GetChildren
+
+		for _, v in ipairs(GetChildren("ipairs")) do
+			t3.value32(v)
+		end
+	end
+end
+
+local task_2 = task
+
+function t1.value56(p123)
+	t3.value30.IsEnabled = p123
+	v541()
+end
+
+task_2.spawn(function()
+	while true do
+		repeat
+			task.wait(1)
+		until t3.value30.IsEnabled
+
+		v541()
+	end
+end)
+t3.value4("ESP Enable", t1.value56)
+
+function t1.value56(p124)
+	t3.value30.IsChamsEnabled = p124
+
+	if not t3.value30.IsEnabled then
+		return
+	end
+
+	v541()
+end
+
+t3.value4("Show Chams", t1.value56)
+
+function t1.value56(p125)
+	t3.value30.IsNameEnabled = p125
+
+	if not t3.value30.IsEnabled then
+		return
+	end
+
+	v541()
+end
+
+t3.value4("Show Name", t1.value56)
+
+function t1.value56(p126)
+	t3.value30.IsHPEnabled = p126
+
+	if not t3.value30.IsEnabled then
+		return
+	end
+
+	v541()
+end
+
+t3.value4("Show HP", t1.value56)
+
+function t1.value56(p127)
+	t3.value30.IsDistanceEnabled = p127
+
+	if not t3.value30.IsEnabled then
+		return
+	end
+
+	v541()
+end
+
+t3.value4("Show Distance", t1.value56)
+
+function t1.value64(p128)
+	t3.value30.MaxDistance = p128
+end
+
+t1.value60 = t3.value30.ESPColor
+
+function t1.value61(p129)
+	t3.value30.ESPColor = p129
+
+	if not t3.value30.IsEnabled then
+		return
+	end
+
+	v541()
+end
+
+local t11 = {
+	Text = "ESP Color",
+	Default = t1.value60,
+	Callback = t1.value61
+}
+
+t1.value63 = "Max"
+t1.value61 = 2000
+t1.value59 = "Min"
+t1.value65 = 1
+t1.value56 = "ESP Distance"
+t1.value22(t11)
+t1.value55 = "Default"
+t1.value60 = 50
+t1.value67 = 255
+
+local t12 = {
+	Text = "ESP Distance",
+	Min = t1.value60,
+	Max = t1.value61,
+	Default = 2000,
+	Decimals = t1.value65,
+	Callback = t1.value64
+}
+
+t1.value56 = "IsChamsEnabled"
+t1.value55 = false
+t1.value61 = "IsDistanceEnabled"
+t1.value21(t12)
+t3.value3()
+t1.value60 = "IsNameEnabled"
+t1.value57 = 2000
+t3.value2("Loot ESP")
+t1.value64 = Color3
+t1.value58 = "fromRGB"
+t1.value62 = "MaxDistance"
+t1.value65 = "ESPColor"
+t1.value64 = t1.value64.fromRGB(0, t1.value67, 195)
+t3.value33 = {
+	IsEnabled = false,
+	IsChamsEnabled = false,
+	IsNameEnabled = false,
+	IsDistanceEnabled = t1.value55,
+	MaxDistance = t1.value57,
+	ESPColor = t1.value64
+}
+
+local function v551()
+	local HITM_Runtime = workspace:FindFirstChild("HITM_Runtime")
+	local GetChildren, v554, isModel
+
+	if not HITM_Runtime then
+		if HITM_Runtime then
+			GetChildren = HITM_Runtime.GetChildren
+
+			for _, v in ipairs(GetChildren(HITM_Runtime)) do
+				v554 = v.FindFirstChild(v, "LootESP_Highlight")
+
+				if v554 then
+					v554:Destroy()
+				end
+
+				isModel = v:IsA("Model")
+
+				if isModel then
+					isModel = v.PrimaryPart or v:FindFirstChildWhichIsA("BasePart")
+				end
+
+				if isModel then
+					isModel = isModel:FindFirstChild("LootESP_Billboard")
+				end
+
+				if isModel then
+					isModel:Destroy()
+				end
+			end
+		end
+
+		return
+	end
+
+	HITM_Runtime = HITM_Runtime:FindFirstChild("Loot")
+
+	if HITM_Runtime then
+		GetChildren = HITM_Runtime.GetChildren
+
+		for _, v in ipairs(GetChildren(HITM_Runtime)) do
+			v554 = v.FindFirstChild(v, "LootESP_Highlight")
+
+			if v554 then
+				v554:Destroy()
+			end
+
+			isModel = v:IsA("Model")
+
+			if isModel then
+				isModel = v.PrimaryPart or v:FindFirstChildWhichIsA("BasePart")
+			end
+
+			if isModel then
+				isModel = isModel:FindFirstChild("LootESP_Billboard")
+			end
+
+			if isModel then
+				isModel:Destroy()
+			end
+		end
+	end
+end
+
+function t1.value1(p130)
+	if not p130 or (not p130:IsA("Model") or p130:GetAttribute("Loot") == nil) then
+		return
+	end
+
+	local PrimaryPart = p130.PrimaryPart or p130:FindFirstChildWhichIsA("BasePart")
+
+	if not PrimaryPart then
+		return
+	end
+
+	local Highlight = Instance.new("Highlight")
+
+	Highlight.Name = "LootESP_Highlight"
+	Highlight.FillColor = t3.value33.ESPColor
+	Highlight.OutlineColor = Color3.fromRGB(255, 255, 255)
+	Highlight.FillTransparency = t3.value33.IsChamsEnabled and 0.5 or 1
+	Highlight.Parent = p130
+
+	local BillboardGui = Instance.new("BillboardGui")
+
+	BillboardGui.Name = "LootESP_Billboard"
+	BillboardGui.Size = UDim2.new(0, 200, 0, 44)
+	BillboardGui.StudsOffset = Vector3.new(0, 2.5, 0)
+	BillboardGui.AlwaysOnTop = true
+
+	local UIListLayout = Instance.new("UIListLayout")
+
+	UIListLayout.SortOrder = Enum.SortOrder.LayoutOrder
+	UIListLayout.HorizontalAlignment = Enum.HorizontalAlignment.Center
+	UIListLayout.VerticalAlignment = Enum.VerticalAlignment.Bottom
+	UIListLayout.Parent = BillboardGui
+
+	local v564 = tostring(p130:GetAttribute("Loot"))
+	local v565 = p130.GetAttribute(p130, "Value")
+
+	if v565 then
+		v565 = v564 .. " ($" .. tostring(v565) .. ")"
+	end
+
+	local v566 = v565 or v564
+	local TextLabel = Instance.new("TextLabel")
+
+	TextLabel.Size = UDim2.new(1, 0, 0, 16)
+	TextLabel.BackgroundTransparency = 1
+	TextLabel.Text = v566
+	TextLabel.TextColor3 = t3.value33.ESPColor
+	TextLabel.TextStrokeTransparency = 0.2
+	TextLabel.Font = Enum.Font.SourceSansBold
+	TextLabel.TextSize = 14
+	TextLabel.Visible = t3.value33.IsNameEnabled
+	TextLabel.LayoutOrder = 1
+	TextLabel.Parent = BillboardGui
+
+	local TextLabel2 = Instance.new("TextLabel")
+
+	TextLabel2.Size = UDim2.new(1, 0, 0, 16)
+	TextLabel2.BackgroundTransparency = 1
+	TextLabel2.TextColor3 = Color3.fromRGB(200, 200, 200)
+	TextLabel2.TextStrokeTransparency = 0.2
+	TextLabel2.Font = Enum.Font.SourceSansBold
+	TextLabel2.TextSize = 14
+	TextLabel2.Visible = t3.value33.IsDistanceEnabled
+	TextLabel2.LayoutOrder = 2
+	TextLabel2.Parent = BillboardGui
+	BillboardGui.Parent = PrimaryPart
+	task.spawn(function()
+		while true do
+			local Parent = BillboardGui
+
+			if Parent then
+				Parent = BillboardGui.Parent
+
+				if Parent then
+					Parent = p130
+
+					if Parent then
+						Parent = p130.Parent
+					end
+				end
+			end
+
+			if not Parent then
+				return
+			end
+
+			local Character = t3.value7.Character
+
+			if Character then
+				Character = t3.value7.Character:FindFirstChild("HumanoidRootPart")
+			end
+
+			if Character then
+				Character = (Character.Position - PrimaryPart.Position).Magnitude
+			end
+
+			local v571 = Character or 0
+			local enabled = v571 <= t3.value33.MaxDistance
+
+			Highlight.Enabled = enabled
+			BillboardGui.Enabled = enabled
+
+			if enabled then
+				enabled = t3.value33.IsDistanceEnabled
+			end
+
+			if enabled then
+				TextLabel2.Text = math.floor(v571) .. "m"
+			end
+
+			task.wait(0.5)
+		end
+	end)
+end
+
+t3.value34 = t1.value1
+
+local function v573()
+	v551()
+
+	if not t3.value33.IsEnabled then
+		return
+	end
+
+	local HITM_Runtime = workspace:FindFirstChild("HITM_Runtime")
+	local GetChildren
+
+	if not HITM_Runtime then
+		if HITM_Runtime then
+			GetChildren = HITM_Runtime.GetChildren
+
+			for _, v in ipairs(GetChildren(HITM_Runtime)) do
+				t3.value34(v)
+			end
+		end
+
+		return
+	end
+
+	HITM_Runtime = HITM_Runtime:FindFirstChild("Loot")
+
+	if HITM_Runtime then
+		GetChildren = HITM_Runtime.GetChildren
+
+		for _, v in ipairs(GetChildren(HITM_Runtime)) do
+			t3.value34(v)
+		end
+	end
+end
+
+t1.value66 = "Callback"
+t1.value67 = 1
+
+local task_3 = task
+
+t1.value63 = "spawn"
+t1.value55 = "Default"
+task_3.spawn(function()
+	while true do
+		repeat
+			task.wait(1)
+		until t3.value33.IsEnabled
+
+		v573()
+	end
+end)
+
+function t1.value61(p131)
+	t3.value33.IsEnabled = p131
+	v573()
+end
+
+t3.value4("ESP Enable", t1.value61)
+
+function t1.value61(p132)
+	t3.value33.IsChamsEnabled = p132
+
+	if not t3.value33.IsEnabled then
+		return
+	end
+
+	v573()
+end
+
+t3.value4("Show Chams", t1.value61)
+t1.value65 = "ESPColor"
+t1.value63 = "Show Name"
+
+function t1.value61(p133)
+	t3.value33.IsNameEnabled = p133
+
+	if not t3.value33.IsEnabled then
+		return
+	end
+
+	v573()
+end
+
+t3.value4("Show Name", t1.value61)
+
+function t1.value61(p134)
+	t3.value33.IsDistanceEnabled = p134
+
+	if not t3.value33.IsEnabled then
+		return
+	end
+
+	v573()
+end
+
+t3.value4("Show Distance", t1.value61)
+t1.value62 = t3.value33.ESPColor
+t1.value57 = "Callback"
+t1.value63 = "Text"
+t1.value61 = "ESP Color"
+
+function t1.value65(p135)
+	t3.value33.ESPColor = p135
+
+	if not t3.value33.IsEnabled then
+		return
+	end
+
+	v573()
+end
+
+t1.value22({
+	Text = "ESP Color",
+	Default = t1.value62,
+	Callback = t1.value65
+})
+t1.value65 = 2000
+t1.value57 = "Max"
+t1.value62 = 50
+t1.value63 = "Text"
+t1.value55 = "Min"
+t1.value61 = "ESP Distance"
+t1.value21({
+	Text = "ESP Distance",
+	Min = t1.value62,
+	Max = t1.value65,
+	Default = 2000,
+	Decimals = t1.value67,
+	Callback = function(p136)
+		t3.value33.MaxDistance = p136
+	end
+})
+t1.value58 = 2000
+t1.value63 = "Camera ESP"
+t1.value61 = "IsChamsEnabled"
+t3.value3()
+t3.value2("Camera ESP")
+t1.value57 = false
+t1.value67 = "ESPColor"
+t1.value63 = false
+
+local Color3_ = Color3
+
+t1.value65 = "IsDistanceEnabled"
+t1.value50 = "fromRGB"
+t1.value62 = "IsNameEnabled"
+t1.value66 = Color3_.fromRGB
+t1.value50 = 0
+
+local v582 = t1.value66(t1.value50, t1.value52, 195)
+
+t3.value35 = {
+	IsEnabled = t1.value63,
+	IsChamsEnabled = false,
+	IsNameEnabled = t1.value57,
+	IsDistanceEnabled = false,
+	MaxDistance = t1.value58,
+	ESPColor = v582
+}
+
+function t1.value1()
+	local value12 = t3.value12
+	local attribute = value12.FindFirstChild(value12, "HITM")
+
+	if attribute then
+		attribute = attribute:GetAttribute("Location")
+	end
+
+	if not attribute or attribute == "Home" then
+		return nil
+	end
+
+	local Town = workspace:FindFirstChild("Town")
+
+	if Town then
+		Town = Town:FindFirstChild("Locations")
+	end
+
+	local Facility
+
+	if attribute == "Facility" then
+		Facility = workspace:FindFirstChild("Facility")
+	else
+		Facility = false
+	end
+
+	if Facility then
+		Town = Facility
+	elseif Town then
+		Town = Town:FindFirstChild(attribute)
+	end
+
+	if not Town then
+		return Town
+	end
+
+	Town = Town:FindFirstChild("Cameras")
+
+	return Town
+end
+
+t3.value36 = t1.value1
+
+function t1.value1(p137)
+	return p137:gsub("Cam$", " Camera"):gsub("(%l)(%u)", "%1 %2")
+end
+
+t3.value37 = t1.value1
+
+local function v587()
+	local v588 = t3.value36()
+
+	if v588 then
+		local GetChildren = v588.GetChildren
+
+		for _, v in ipairs(GetChildren(v588)) do
+			local CameraESP_Highlight = v:FindFirstChild("CameraESP_Highlight")
+
+			if CameraESP_Highlight then
+				CameraESP_Highlight:Destroy()
+			end
+
+			local Hitbox = v:FindFirstChild("Hitbox") or (v:FindFirstChild("Lens") or (v:FindFirstChild("Body") or v:FindFirstChildWhichIsA("BasePart")))
+
+			if Hitbox then
+				Hitbox = Hitbox:FindFirstChild("CameraESP_Billboard")
+			end
+
+			if Hitbox then
+				Hitbox:Destroy()
+			end
+		end
+	end
+end
+
+function t1.value1(p138)
+	if not p138 or (not p138:IsA("Model") or (not p138:GetAttribute("CCTV") or p138:GetAttribute("Doorbell"))) then
+		return
+	end
+
+	if p138:GetAttribute("Dead") or p138:GetAttribute("Broke") == "shot" then
+		return
+	end
+
+	local Hitbox = p138:FindFirstChild("Hitbox") or (p138:FindFirstChild("Lens") or (p138.FindFirstChild(p138, "Body") or p138:FindFirstChildWhichIsA("BasePart")))
+
+	if not Hitbox then
+		return
+	end
+
+	local Highlight = Instance.new("Highlight")
+
+	Highlight.Name = "CameraESP_Highlight"
+	Highlight.FillColor = t3.value35.ESPColor
+	Highlight.OutlineColor = Color3.fromRGB(255, 255, 255)
+	Highlight.FillTransparency = t3.value35.IsChamsEnabled and 0.5 or 1
+	Highlight.Parent = p138
+
+	local BillboardGui = Instance.new("BillboardGui")
+
+	BillboardGui.Name = "CameraESP_Billboard"
+	BillboardGui.Size = UDim2.new(0, 200, 0, 44)
+	BillboardGui.StudsOffset = Vector3.new(0, 2.5, 0)
+	BillboardGui.AlwaysOnTop = true
+
+	local UIListLayout = Instance.new("UIListLayout")
+
+	UIListLayout.SortOrder = Enum.SortOrder.LayoutOrder
+	UIListLayout.HorizontalAlignment = Enum.HorizontalAlignment.Center
+	UIListLayout.VerticalAlignment = Enum.VerticalAlignment.Bottom
+	UIListLayout.Parent = BillboardGui
+
+	local TextLabel = Instance.new("TextLabel")
+
+	TextLabel.Size = UDim2.new(1, 0, 0, 16)
+	TextLabel.BackgroundTransparency = 1
+	TextLabel.Text = t3.value37(p138.Name)
+	TextLabel.TextColor3 = t3.value35.ESPColor
+	TextLabel.TextStrokeTransparency = 0.2
+	TextLabel.Font = Enum.Font.SourceSansBold
+	TextLabel.TextSize = 14
+	TextLabel.Visible = t3.value35.IsNameEnabled
+	TextLabel.LayoutOrder = 1
+	TextLabel.Parent = BillboardGui
+
+	local TextLabel2 = Instance.new("TextLabel")
+
+	TextLabel2.Size = UDim2.new(1, 0, 0, 16)
+	TextLabel2.BackgroundTransparency = 1
+	TextLabel2.TextColor3 = Color3.fromRGB(200, 200, 200)
+	TextLabel2.TextStrokeTransparency = 0.2
+	TextLabel2.Font = Enum.Font.SourceSansBold
+	TextLabel2.TextSize = 14
+	TextLabel2.Visible = t3.value35.IsDistanceEnabled
+	TextLabel2.LayoutOrder = 2
+	TextLabel2.Parent = BillboardGui
+	BillboardGui.Parent = Hitbox
+	task.spawn(function()
+		while true do
+			local Parent = BillboardGui
+
+			if Parent then
+				Parent = BillboardGui.Parent
+
+				if Parent then
+					Parent = p138
+
+					if Parent then
+						Parent = p138.Parent
+					end
+				end
+			end
+
+			if not Parent then
+				return
+			end
+
+			if p138:GetAttribute("Dead") or p138:GetAttribute("Broke") == "shot" then
+				Highlight:Destroy()
+				BillboardGui:Destroy()
+
+				return
+			end
+
+			local Character = t3.value7.Character
+
+			if Character then
+				Character = t3.value7.Character:FindFirstChild("HumanoidRootPart")
+			end
+
+			if Character then
+				Character = (Character.Position - Hitbox.Position).Magnitude
+			end
+
+			local v602 = Character or 0
+			local enabled = v602 <= t3.value35.MaxDistance
+
+			Highlight.Enabled = enabled
+			BillboardGui.Enabled = enabled
+
+			if enabled then
+				enabled = t3.value35.IsDistanceEnabled
+			end
+
+			if enabled then
+				TextLabel2.Text = math.floor(v602) .. "m"
+			end
+
+			task.wait(0.5)
+		end
+	end)
+end
+
+t3.value38 = t1.value1
+
+local function v604()
+	v587()
+
+	if t3.value35.IsEnabled then
+		local v605 = t3.value36()
+
+		if v605 then
+			for _, child in ipairs(v605:GetChildren()) do
+				t3.value38(child)
+			end
+
+			return
+		else
+			return
+		end
+	end
+end
+
+task.spawn(function()
+	while true do
+		repeat
+			task.wait(1)
+		until t3.value35.IsEnabled
+
+		v604()
+	end
+end)
+
+function t1.value64(p139)
+	t3.value35.IsEnabled = p139
+	v604()
+end
+
+t3.value4("ESP Enable", t1.value64)
+
+function t1.value64(p140)
+	t3.value35.IsChamsEnabled = p140
+
+	if not t3.value35.IsEnabled then
+		return
+	end
+
+	v604()
+end
+
+t3.value4("Show Chams", t1.value64)
+
+function t1.value64(p141)
+	t3.value35.IsNameEnabled = p141
+
+	if not t3.value35.IsEnabled then
+		return
+	end
+
+	v604()
+end
+
+t3.value4("Show Name", t1.value64)
+
+function t1.value64(p142)
+	t3.value35.IsDistanceEnabled = p142
+
+	if not t3.value35.IsEnabled then
+		return
+	end
+
+	v604()
+end
+
+t3.value4("Show Distance", t1.value64)
+t1.value67 = t3.value35.ESPColor
+t1.value22({
+	Text = "ESP Color",
+	Default = t1.value67,
+	Callback = function(p143)
+		t3.value35.ESPColor = p143
+
+		if not t3.value35.IsEnabled then
+			return
+		end
+
+		v604()
+	end
+})
+t1.value58 = "Min"
+t1.value67 = 50
+t1.value64 = "ESP Distance"
+t1.value66 = "Max"
+t1.value52 = 2000
+t1.value21({
+	Text = "ESP Distance",
+	Min = t1.value67,
+	Max = 2000,
+	Default = t1.value52,
+	Decimals = 1,
+	Callback = function(p144)
+		t3.value35.MaxDistance = p144
+	end
+})
+t3.value3()
+t3.value2("Weapon ESP")
+t1.value52 = "MaxDistance"
+t1.value66 = false
+t1.value64 = "IsChamsEnabled"
+t1.value67 = "IsNameEnabled"
+t1.value58 = false
+
+local color3 = Color3.fromRGB(0, 255, 195)
+
+t3.value39 = {
+	IsEnabled = false,
+	IsChamsEnabled = t1.value58,
+	IsNameEnabled = t1.value66,
+	IsDistanceEnabled = false,
+	MaxDistance = 2000,
+	ESPColor = color3
+}
+
+local function v609()
+	local HITM_Runtime = workspace:FindFirstChild("HITM_Runtime")
+	local GetChildren, WeaponESP_Highlight, isModel
+
+	if not HITM_Runtime then
+		if HITM_Runtime then
+			GetChildren = HITM_Runtime.GetChildren
+
+			for _, v in ipairs(GetChildren(HITM_Runtime)) do
+				WeaponESP_Highlight = v:FindFirstChild("WeaponESP_Highlight")
+
+				if WeaponESP_Highlight then
+					WeaponESP_Highlight:Destroy()
+				end
+
+				isModel = v:IsA("Model")
+
+				if isModel then
+					isModel = v.PrimaryPart or v:FindFirstChildWhichIsA("BasePart")
+				end
+
+				if isModel then
+					isModel = isModel:FindFirstChild("WeaponESP_Billboard")
+				end
+
+				if isModel then
+					isModel:Destroy()
+				end
+			end
+		end
+
+		return
+	end
+
+	HITM_Runtime = HITM_Runtime:FindFirstChild("Pickups")
+
+	if HITM_Runtime then
+		GetChildren = HITM_Runtime.GetChildren
+
+		for _, v in ipairs(GetChildren(HITM_Runtime)) do
+			WeaponESP_Highlight = v:FindFirstChild("WeaponESP_Highlight")
+
+			if WeaponESP_Highlight then
+				WeaponESP_Highlight:Destroy()
+			end
+
+			isModel = v:IsA("Model")
+
+			if isModel then
+				isModel = v.PrimaryPart or v:FindFirstChildWhichIsA("BasePart")
+			end
+
+			if isModel then
+				isModel = isModel:FindFirstChild("WeaponESP_Billboard")
+			end
+
+			if isModel then
+				isModel:Destroy()
+			end
+		end
+	end
+end
+
+function t1.value1(p145)
+	if not (p145 and p145:IsA("Model")) then
+		return
+	end
+
+	local attribute = p145:GetAttribute("Label") or p145:GetAttribute("Weapon")
+
+	if attribute == nil then
+		return
+	end
+
+	local PrimaryPart = p145.PrimaryPart or p145:FindFirstChildWhichIsA("BasePart")
+
+	if not PrimaryPart then
+		return
+	end
+
+	local Highlight = Instance.new("Highlight")
+
+	Highlight.Name = "WeaponESP_Highlight"
+	Highlight.FillColor = t3.value39.ESPColor
+	Highlight.OutlineColor = Color3.fromRGB(255, 255, 255)
+	Highlight.FillTransparency = t3.value39.IsChamsEnabled and 0.5 or 1
+	Highlight.Parent = p145
+
+	local BillboardGui = Instance.new("BillboardGui")
+
+	BillboardGui.Name = "WeaponESP_Billboard"
+	BillboardGui.Size = UDim2.new(0, 200, 0, 44)
+	BillboardGui.StudsOffset = Vector3.new(0, 2.5, 0)
+	BillboardGui.AlwaysOnTop = true
+
+	local UIListLayout = Instance.new("UIListLayout")
+
+	UIListLayout.SortOrder = Enum.SortOrder.LayoutOrder
+	UIListLayout.HorizontalAlignment = Enum.HorizontalAlignment.Center
+	UIListLayout.VerticalAlignment = Enum.VerticalAlignment.Bottom
+	UIListLayout.Parent = BillboardGui
+
+	local TextLabel = Instance.new("TextLabel")
+
+	TextLabel.Size = UDim2.new(1, 0, 0, 16)
+	TextLabel.BackgroundTransparency = 1
+	TextLabel.Text = tostring(attribute)
+	TextLabel.TextColor3 = t3.value39.ESPColor
+	TextLabel.TextStrokeTransparency = 0.2
+	TextLabel.Font = Enum.Font.SourceSansBold
+	TextLabel.TextSize = 14
+	TextLabel.Visible = t3.value39.IsNameEnabled
+	TextLabel.LayoutOrder = 1
+	TextLabel.Parent = BillboardGui
+
+	local TextLabel2 = Instance.new("TextLabel")
+
+	TextLabel2.Size = UDim2.new(1, 0, 0, 16)
+	TextLabel2.BackgroundTransparency = 1
+	TextLabel2.TextColor3 = Color3.fromRGB(200, 200, 200)
+	TextLabel2.TextStrokeTransparency = 0.2
+	TextLabel2.Font = Enum.Font.SourceSansBold
+	TextLabel2.TextSize = 14
+	TextLabel2.Visible = t3.value39.IsDistanceEnabled
+	TextLabel2.LayoutOrder = 2
+	TextLabel2.Parent = BillboardGui
+	BillboardGui.Parent = PrimaryPart
+	task.spawn(function()
+		while true do
+			local Parent = BillboardGui
+
+			if Parent then
+				Parent = BillboardGui.Parent
+
+				if Parent then
+					Parent = p145
+
+					if Parent then
+						Parent = p145.Parent
+					end
+				end
+			end
+
+			if not Parent then
+				return
+			end
+
+			local Character = t3.value7.Character
+
+			if Character then
+				Character = t3.value7.Character:FindFirstChild("HumanoidRootPart")
+			end
+
+			if Character then
+				Character = (Character.Position - PrimaryPart.Position).Magnitude
+			end
+
+			local v627 = Character or 0
+			local enabled = v627 <= t3.value39.MaxDistance
+
+			Highlight.Enabled = enabled
+			BillboardGui.Enabled = enabled
+
+			if enabled then
+				enabled = t3.value39.IsDistanceEnabled
+			end
+
+			if enabled then
+				TextLabel2.Text = math.floor(v627) .. "m"
+			end
+
+			task.wait(0.5)
+		end
+	end)
+end
+
+t3.value40 = t1.value1
+
+local function v629()
+	v609()
+
+	if not t3.value39.IsEnabled then
+		return
+	end
+
+	local HITM_Runtime = workspace:FindFirstChild("HITM_Runtime")
+
+	if not HITM_Runtime then
+		if HITM_Runtime then
+			for _, child in ipairs(HITM_Runtime:GetChildren()) do
+				t3.value40(child)
+			end
+		end
+
+		return
+	end
+
+	HITM_Runtime = HITM_Runtime:FindFirstChild("Pickups")
+
+	if HITM_Runtime then
+		for _, child in ipairs(HITM_Runtime:GetChildren()) do
+			t3.value40(child)
+		end
+	end
+end
+
+task.spawn(function()
+	while true do
+		repeat
+			task.wait(1)
+		until t3.value39.IsEnabled
+
+		v629()
+	end
+end)
+t3.value4("ESP Enable", function(p146)
+	t3.value39.IsEnabled = p146
+	v629()
+end)
+t3.value4("Show Chams", function(p147)
+	t3.value39.IsChamsEnabled = p147
+
+	if not t3.value39.IsEnabled then
+		return
+	end
+
+	v629()
+end)
+t3.value4("Show Name", function(p148)
+	t3.value39.IsNameEnabled = p148
+
+	if not t3.value39.IsEnabled then
+		return
+	end
+
+	v629()
+end)
+t3.value4("Show Distance", function(p149)
+	t3.value39.IsDistanceEnabled = p149
+
+	if not t3.value39.IsEnabled then
+		return
+	end
+
+	v629()
+end)
+t1.value66 = "Text"
+t1.value52 = t3.value39.ESPColor
+
+local t13 = {
+	Text = "ESP Color",
+	Default = t1.value52,
+	Callback = function(p150)
+		t3.value39.ESPColor = p150
+
+		if not t3.value39.IsEnabled then
+			return
+		end
+
+		v629()
+	end
+}
+
+t1.value66 = "Text"
+t1.value52 = 50
+t1.value50 = "Min"
+t1.value22(t13)
+t1.value21({
+	Text = "ESP Distance",
+	Min = t1.value52,
+	Max = 2000,
+	Default = 2000,
+	Decimals = 1,
+	Callback = function(p151)
+		t3.value39.MaxDistance = p151
+	end
+})
+t1.value66 = "Target Body ESP"
+t3.value3()
+t3.value2("Target Body ESP")
+t1.value52 = "IsNameEnabled"
+t1.value66 = false
+t1.value50 = false
+
+local color32 = Color3.fromRGB(0, 255, 195)
+
+t3.value41 = {
+	IsEnabled = t1.value66,
+	IsChamsEnabled = t1.value50,
+	IsNameEnabled = false,
+	IsDistanceEnabled = false,
+	MaxDistance = 2000,
+	ESPColor = color32
+}
+
+local function v637()
+	local HITM_Runtime = workspace:FindFirstChild("HITM_Runtime")
+
+	if not HITM_Runtime then
+		return {}
+	end
+
+	local t14 = {}
+	local Bodies = HITM_Runtime:FindFirstChild("Bodies")
+
+	if Bodies then
+		table.insert(t14, Bodies)
+	end
+
+	local NPCs = HITM_Runtime:FindFirstChild("NPCs")
+
+	if not NPCs then
+		return t14
+	end
+
+	table.insert(t14, NPCs)
+
+	return t14
+end
+
+function t1.value1()
+	for _, v in ipairs((v637())) do
+		for _, child in ipairs(v.GetChildren(v)) do
+			local TargetBodyESP_Highlight = child:FindFirstChild("TargetBodyESP_Highlight")
+
+			if TargetBodyESP_Highlight then
+				TargetBodyESP_Highlight:Destroy()
+			end
+
+			local HumanoidRootPart = child:FindFirstChild("HumanoidRootPart")
+
+			if not HumanoidRootPart then
+				HumanoidRootPart = child:IsA("Model")
+
+				if HumanoidRootPart then
+					HumanoidRootPart = child.PrimaryPart or child:FindFirstChildWhichIsA("BasePart")
+				end
+			end
+
+			if HumanoidRootPart then
+				HumanoidRootPart = HumanoidRootPart:FindFirstChild("TargetBodyESP_Billboard")
+			end
+
+			if HumanoidRootPart then
+				HumanoidRootPart:Destroy()
+			end
+		end
+	end
+end
+
+t3.value42 = t1.value1
+
+function t1.value1(p152)
+	if not (p152 and (p152:IsA("Model") and p152:GetAttribute("Dead"))) then
+		return
+	end
+
+	local v648
+
+	if p152:GetAttribute("Kind") == "target" then
+		v648 = false
+	else
+		v648 = p152:GetAttribute("TargetId") == nil
+	end
+
+	if v648 then
+		return
+	end
+
+	local HumanoidRootPart = p152:FindFirstChild("HumanoidRootPart") or (p152.PrimaryPart or p152:FindFirstChildWhichIsA("BasePart"))
+
+	if not HumanoidRootPart then
+		return
+	end
+
+	local Highlight = Instance.new("Highlight")
+
+	Highlight.Name = "TargetBodyESP_Highlight"
+	Highlight.FillColor = t3.value41.ESPColor
+	Highlight.OutlineColor = Color3.fromRGB(255, 255, 255)
+	Highlight.FillTransparency = t3.value41.IsChamsEnabled and 0.5 or 1
+	Highlight.Parent = p152
+
+	local BillboardGui = Instance.new("BillboardGui")
+
+	BillboardGui.Name = "TargetBodyESP_Billboard"
+	BillboardGui.Size = UDim2.new(0, 200, 0, 44)
+	BillboardGui.StudsOffset = Vector3.new(0, 2.5, 0)
+	BillboardGui.AlwaysOnTop = true
+
+	local UIListLayout = Instance.new("UIListLayout")
+
+	UIListLayout.SortOrder = Enum.SortOrder.LayoutOrder
+	UIListLayout.HorizontalAlignment = Enum.HorizontalAlignment.Center
+	UIListLayout.VerticalAlignment = Enum.VerticalAlignment.Bottom
+	UIListLayout.Parent = BillboardGui
+
+	local attribute = p152:GetAttribute("TargetName") or p152.Name
+	local v654 = tostring(attribute)
+	local v655 = p152.GetAttribute(p152, "Value")
+
+	if v655 then
+		v655 = v654 .. " ($" .. tostring(v655) .. ")"
+	end
+
+	local v656 = v655 or v654
+	local TextLabel = Instance.new("TextLabel")
+
+	TextLabel.Size = UDim2.new(1, 0, 0, 16)
+	TextLabel.BackgroundTransparency = 1
+	TextLabel.Text = v656
+	TextLabel.TextColor3 = t3.value41.ESPColor
+	TextLabel.TextStrokeTransparency = 0.2
+	TextLabel.Font = Enum.Font.SourceSansBold
+	TextLabel.TextSize = 14
+	TextLabel.Visible = t3.value41.IsNameEnabled
+	TextLabel.LayoutOrder = 1
+	TextLabel.Parent = BillboardGui
+
+	local TextLabel2 = Instance.new("TextLabel")
+
+	TextLabel2.Size = UDim2.new(1, 0, 0, 16)
+	TextLabel2.BackgroundTransparency = 1
+	TextLabel2.TextColor3 = Color3.fromRGB(200, 200, 200)
+	TextLabel2.TextStrokeTransparency = 0.2
+	TextLabel2.Font = Enum.Font.SourceSansBold
+	TextLabel2.TextSize = 14
+	TextLabel2.Visible = t3.value41.IsDistanceEnabled
+	TextLabel2.LayoutOrder = 2
+	TextLabel2.Parent = BillboardGui
+	BillboardGui.Parent = HumanoidRootPart
+	task.spawn(function()
+		while true do
+			local Parent = BillboardGui
+
+			if Parent then
+				Parent = BillboardGui.Parent
+
+				if Parent then
+					Parent = p152
+
+					if Parent then
+						Parent = p152.Parent
+					end
+				end
+			end
+
+			if not Parent then
+				return
+			end
+
+			local Character = t3.value7.Character
+
+			if Character then
+				Character = t3.value7.Character:FindFirstChild("HumanoidRootPart")
+			end
+
+			if Character then
+				Character = (Character.Position - HumanoidRootPart.Position).Magnitude
+			end
+
+			local v661 = Character or 0
+			local enabled = v661 <= t3.value41.MaxDistance
+
+			Highlight.Enabled = enabled
+			BillboardGui.Enabled = enabled
+
+			if enabled then
+				enabled = t3.value41.IsDistanceEnabled
+			end
+
+			if enabled then
+				TextLabel2.Text = math.floor(v661) .. "m"
+			end
+
+			task.wait(0.5)
+		end
+	end)
+end
+
+t3.value43 = t1.value1
+
+local function v663()
+	t3.value42()
+
+	if t3.value41.IsEnabled then
+		for _, v in ipairs((v637())) do
+			local GetChildren = v.GetChildren
+
+			for _, v2 in ipairs(GetChildren(v)) do
+				t3.value43(v2)
+			end
+		end
+	end
+end
+
+task.spawn(function()
+	while true do
+		repeat
+			task.wait(1)
+		until t3.value41.IsEnabled
+
+		v663()
+	end
+end)
+t3.value4("ESP Enable", function(p153)
+	t3.value41.IsEnabled = p153
+	v663()
+end)
+t3.value4("Show Chams", function(p154)
+	t3.value41.IsChamsEnabled = p154
+
+	if not t3.value41.IsEnabled then
+		return
+	end
+
+	v663()
+end)
+t3.value4("Show Name", function(p155)
+	t3.value41.IsNameEnabled = p155
+
+	if not t3.value41.IsEnabled then
+		return
+	end
+
+	v663()
+end)
+t3.value4("Show Distance", function(p156)
+	t3.value41.IsDistanceEnabled = p156
+
+	if not t3.value41.IsEnabled then
+		return
+	end
+
+	v663()
+end)
+
+local t15 = {
+	Text = "ESP Color",
+	Default = t3.value41.ESPColor,
+	Callback = function(p157)
+		t3.value41.ESPColor = p157
+
+		if not t3.value41.IsEnabled then
+			return
+		end
+
+		v663()
+	end
+}
+
+t1.value22(t15)
+t1.value21({
+	Text = "ESP Distance",
+	Min = 50,
+	Max = 2000,
+	Default = 2000,
+	Decimals = 1,
+	Callback = function(p158)
+		t3.value41.MaxDistance = p158
+	end
+})
+t3.value3()
+t1.value18("Teleport", t1.value17.Teleport)
+t1.value19("Teleport")
+t3.value1("Teleport")
+
+local v670 = t1.value20({ "Waypoints", "Spectate" }, "Waypoints")
+
+v670:Set("Waypoints")
+t1.value23()
+v670:Set("Spectate")
+t1.value24()
+
+if t1.value25 then
+	t1.value25()
+end
+
+task.spawn(function()
+	t3.value10.RenderStepped:Wait()
+	task.wait(0.1)
+	t3.value1("Main")
+end)
+
+if not (os.clock() < -1 and true or game.PlaceVersion < 0) then
+	return
+end
+
+local t16 = {
+	Primary = Color3.fromRGB(0, 255, 200),
+	Secondary = Color3.fromRGB(18, 24, 32),
+	Accent = Color3.fromRGB(0, 180, 145)
+}
+local t17 = {
+	Primary = Color3.fromRGB(255, 75, 95),
+	Secondary = Color3.fromRGB(28, 18, 24),
+	Accent = Color3.fromRGB(190, 45, 65)
+}
+local t18 = {
+	Primary = Color3.fromRGB(65, 145, 255),
+	Secondary = Color3.fromRGB(16, 22, 34),
+	Accent = Color3.fromRGB(45, 105, 210)
+}
+local t19 = {
+	Primary = Color3.fromRGB(255, 195, 55),
+	Secondary = Color3.fromRGB(30, 25, 18),
+	Accent = Color3.fromRGB(205, 145, 30)
+}
+local t20 = {
+	Primary = Color3.fromRGB(175, 95, 255),
+	Secondary = Color3.fromRGB(24, 18, 34),
+	Accent = Color3.fromRGB(130, 65, 210)
+}
+local t21 = {
+	Primary = Color3.fromRGB(140, 160, 190),
+	Secondary = Color3.fromRGB(14, 16, 22),
+	Accent = Color3.fromRGB(85, 100, 125)
+}
+
+t1.value69 = Color3.fromRGB(255, 125, 85)
+t1.value68 = {
+	Primary = t1.value69,
+	Secondary = Color3.fromRGB(32, 20, 18),
+	Accent = Color3.fromRGB(210, 85, 55)
+}
+t1.value71 = Color3.fromRGB(95, 245, 175)
+t1.value72 = Color3.fromRGB(15, 28, 22)
+t1.value73 = Color3.fromRGB
+t1.value70 = {
+	Primary = t1.value71,
+	Secondary = t1.value72,
+	Accent = t1.value73(55, 185, 125)
+}
+
+local t22 = {
+	Emerald = t16,
+	Crimson = t17,
+	Cobalt = t18,
+	Amber = t19,
+	Violet = t20,
+	Obsidian = t21,
+	Coral = t1.value68,
+	Mint = t1.value70
+}
+
+function t1.value1(p159, p160, p161)
+	local v678 = math.clamp(p161 or 0.5, 0, 1)
+
+	return Color3.new(p159.R + (p160.R - p159.R) * v678, p159.G + (p160.G - p159.G) * v678, p159.B + (p160.B - p159.B) * v678)
+end
+
+local value1 = t1.value1
+local Primary = t22.Emerald.Primary
+
+t1.value1 = 0
+
+local value12 = t1.value1
+
+t1.value1 = pairs
+
+local function v682(p162)
+	local R = p162.R
+	local G = p162.G
+
+	return 0.2126 * R + 0.7152 * G + 0.0722 * p162.B
+end
+
+for _, v in t1.value1(t22) do
+	t1.value1 = value1(Primary, v.Accent, 0.35)
+	value12 = value12 + v682(v.Secondary)
+	Primary = t1.value1
+end
+
+local v687
+
+if Primary.R < -1 then
+	v687 = value12 < 0
+else
+	v687 = false
+end
+
+if v687 then
+	t1.value16.TextColor3 = Primary
+end
+
+local tweenInfo = TweenInfo.new(0.22, Enum.EasingStyle.Quad, Enum.EasingDirection.In)
+local tweenInfo2 = TweenInfo.new(0.25, Enum.EasingStyle.Quart, Enum.EasingDirection.Out)
+local tweenInfo3 = TweenInfo.new(0.35, Enum.EasingStyle.Back, Enum.EasingDirection.Out)
+local tweenInfo4 = TweenInfo.new(0.15, Enum.EasingStyle.Linear, Enum.EasingDirection.InOut)
+local tweenInfo5 = TweenInfo.new(0.28, Enum.EasingStyle.Exponential, Enum.EasingDirection.Out)
+
+t1.value69 = TweenInfo.new(0.32, Enum.EasingStyle.Sine, Enum.EasingDirection.InOut)
+
+local t23 = {
+	SmoothIn = tweenInfo,
+	SmoothOut = tweenInfo2,
+	ElasticSnap = tweenInfo3,
+	LinearStep = tweenInfo4,
+	ExpoEase = tweenInfo5,
+	SineWave = t1.value69
+}
+local vector2 = Vector2.new(1920, 1080)
+local Standard = ({
+	Compact = {
+		Width = 420,
+		Height = 290,
+		Padding = 6,
+		Corner = 8,
+		HeaderHeight = 32,
+		SidebarWidth = 115
+	},
+	Standard = {
+		Width = 520,
+		Height = 360,
+		Padding = 10,
+		Corner = 12,
+		HeaderHeight = 38,
+		SidebarWidth = 140
+	},
+	Expanded = {
+		Width = 640,
+		Height = 440,
+		Padding = 14,
+		Corner = 14,
+		HeaderHeight = 42,
+		SidebarWidth = 165
+	},
+	Minimal = {
+		Width = 360,
+		Height = 240,
+		Padding = 5,
+		Corner = 6,
+		HeaderHeight = 28,
+		SidebarWidth = 95
+	},
+	Widescreen = {
+		Width = 720,
+		Height = 460,
+		Padding = 16,
+		Corner = 16,
+		HeaderHeight = 44,
+		SidebarWidth = 180
+	}
+}).Standard
+local v696 = vector2.X / (Standard.Width * 2)
+local v697 = math.clamp(v696, 0.65, 1.35)
+local v698 = vector2.Y / (Standard.Height * 2)
+local v699 = math.clamp(v698, 0.65, 1.35)
+local v700 = Standard.Width - Standard.SidebarWidth - Standard.Padding * 2
+local v701 = math.min(v697, v699)
+local v702 = v700 + Standard.Corner
+local SmoothOut
+
+if v701 < 0 then
+	SmoothOut = t23.SmoothOut
+else
+	SmoothOut = false
+end
+
+if SmoothOut then
+	local uDim2 = UDim2.fromOffset(520, v702)
+
+	t1.value12.Size = uDim2
+end
+
+local RightControl = Enum.KeyCode.RightControl
+local RightShift = Enum.KeyCode.RightShift
+local Insert = Enum.KeyCode.Insert
+local Home = Enum.KeyCode.Home
+local Slash = Enum.KeyCode.Slash
+local PageDown = Enum.KeyCode.PageDown
+
+t1.value69 = Enum.KeyCode.PageUp
+t1.value71 = Enum.KeyCode.Return
+
+local v711 = (function(p163)
+	local t24 = { "CFG_V2" }
+
+	for k, v in pairs(p163) do
+		local v715 = tostring(v)
+		local v716 = type(v) == "boolean" and (v and "1" or "0") or v715
+		local v717 = tostring(k) .. "=" .. v716
+
+		table.insert(t24, v717)
+	end
+
+	table.insert(t24, "END_BLOCK")
+
+	return table.concat(t24, "|")
+end)({
+	PrimaryToggle = RightControl,
+	SecondaryToggle = RightShift,
+	QuickHide = Insert,
+	ResetLayout = Home,
+	FocusSearch = Slash,
+	NextTab = PageDown,
+	PrevTab = t1.value69,
+	ConfirmAction = t1.value71
+})
+local v718, v719 = (function(p164)
+	local v720 = string.split(p164, "|")
+
+	return v720[1] == "CFG_V2", #v720
+end)(v711)
+local v721 = not v718
+
+if v721 then
+	v721 = v719 == -1
+end
+
+if v721 then
+	t3.value13:JSONEncode({
+		raw = v711
+	})
+end
+
+local t25 = {}
+local vector3 = Vector3.new(1, 0, 0)
+local vector32 = Vector3.new(0, 1, 0)
+local vector33 = Vector3.new(0, 0, 1)
+local t26 = { Vector3.new(0, 0.707, 0.707) }
+local t27 = {
+	vector3,
+	vector32,
+	vector33,
+	Vector3.new(-1, 0, 0),
+	Vector3.new(0, -1, 0),
+	Vector3.new(0, 0, -1),
+	Vector3.new(0.707, 0.707, 0),
+	unpack_(t26)
+}
+local v728 = (function(p165)
+	for i = 0, 360, math.max(p165 or 15, 1) do
+		local v730 = math.rad(i)
+		local cFrame = CFrame.Angles(v730 * 0.5, v730, v730 * 0.25)
+		local v732 = t27[i % #t27 + 1]
+
+		t25[i] = cFrame.VectorToWorldSpace(cFrame, v732)
+	end
+
+	return t25
+end)(10)
+local v733 = (function(p166, p167, p168)
+	return (t27[p166] or Vector3.zero):Lerp(t27[p167] or Vector3.zero, unpack_({ (math.clamp(p168, 0, 1)) }))
+end)(1, 4, 0.5)
+local v734 = v728[90]
+
+if v734 then
+	v734 = v728[90].Magnitude + v733.Magnitude > 50
+end
+
+if v734 then
+	t3.value11.CFrame = CFrame.new(v728[90])
+end
+
+local v735 = (function(p169)
+	local n2 = 65521
+	local n3 = 32749
+
+	for i = 1, #p169 do
+		local v739 = p169[i]
+		local v740 = i
+
+		for i2 = 1, #v739 do
+			n2 = (n2 + string.byte(v739, i2) * v740) % 65535
+
+			local bxor = bit32.bxor
+			local v743 = i2 % 11 + 1
+
+			n3 = bxor(n3, (bit32.lrotate(n2, v743)))
+		end
+	end
+
+	return string.format("%04X:%08X", n2, n3)
+end)({
+	"InitializationComplete",
+	"AwaitingInputSignal",
+	"BufferAllocationReady",
+	"RenderPipelineSynced",
+	"ConfigurationRestored",
+	"ViewportBoundsUpdated",
+	"ConnectionPoolCleared",
+	"ComponentTreeMounted",
+	"AssetPreloadFinished",
+	"StateSnapshotSaved",
+	"ThreadWorkerReady",
+	"SignalQueueEmpty",
+	"MemoryPoolCompacted",
+	"LayoutConstraintsSolved",
+	"ThemeTokensApplied",
+	"EventDispatcherActive"
+})
+
+if v735 == "0000:00000000" then
+	t1.value11.Text = v735
+end
+
+local t28 = {
+	RenderFrames = 0,
+	HeartbeatTicks = 0,
+	SteppedCycles = 0,
+	InputEvents = 0,
+	TweenCompletions = 0,
+	StateMutations = 0
+}
+local v745 = table.create(32, 0)
+local v746 = nil
+
+local function v747()
+	local n4 = 0
+
+	for i = 1, 32 do
+		n4 = n4 + (v746[i] or 0)
+	end
+
+	return n4 / 32
+end
+
+v746 = v745
+
+local n5 = 1
+
+local function v751(p170)
+	v746[n5] = p170
+	n5 = n5 % 32 + 1
+	t28.StateMutations = t28.StateMutations + 1
+end
+
+for i = 1, 16 do
+	local v753 = i * 19
+
+	v751((bit32.bxor(v753, 61)))
+end
+
+local v754
+
+if v747() < -100 then
+	v754 = t28.RenderFrames < 0
+else
+	v754 = false
+end
+
+if v754 then
+	t3.value10:BindToRenderStep("InternalMetricsSync", 999, function() end)
+end
+
+local t29 = {
+	MinZIndex = 1,
+	MaxZIndex = 100,
+	AllowedClasses = {
+		Frame = true,
+		ScrollingFrame = true,
+		TextLabel = true,
+		TextButton = true,
+		ImageLabel = true
+	}
+}
+local v756 = (function(p171)
+	local n6 = 0
+
+	for _, v in pairs(p171) do
+		local v760
+
+		if t29.AllowedClasses[v.ClassName] == true and v.ZIndex >= t29.MinZIndex then
+			v760 = v.ZIndex <= t29.MaxZIndex
+		else
+			v760 = false
+		end
+
+		if v760 then
+			n6 = n6 + 1
+		end
+	end
+
+	return n6
+end)({
+	SidebarContainer = {
+		ClassName = "ScrollingFrame",
+		ZIndex = 3,
+		ClipsDescendants = true,
+		Visible = true
+	},
+	ContentViewport = {
+		ClassName = "Frame",
+		ZIndex = 2,
+		ClipsDescendants = true,
+		Visible = true
+	},
+	HeaderDragZone = {
+		ClassName = "Frame",
+		ZIndex = 5,
+		ClipsDescendants = false,
+		Visible = true
+	},
+	TooltipOverlay = {
+		ClassName = "TextLabel",
+		ZIndex = 10,
+		ClipsDescendants = false,
+		Visible = false
+	},
+	ModalBackdrop = {
+		ClassName = "Frame",
+		ZIndex = 8,
+		ClipsDescendants = true,
+		Visible = false
+	},
+	NotificationStack = {
+		ClassName = "Frame",
+		ZIndex = 9,
+		ClipsDescendants = false,
+		Visible = true
+	}
+})
+
+if v756 ~= 999 then
+	return
+end
+
+t1.value13.DisplayOrder = v756
